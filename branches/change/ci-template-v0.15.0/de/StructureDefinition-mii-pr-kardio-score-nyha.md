@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-score-nyha | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Kardio_Score_NYHA |
+| Active Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_PR_Kardio_Score_NYHA |
 
  
 Profil zur Erfassung der Einstufung der Stadien einer Herzinsuffizienz nach der New York Heart Association. 
@@ -83,7 +83,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
   "title" : "MII PR Kardio Score NYHA",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-27T14:09:31+00:00",
+  "date" : "2026-12-10T10:46:28+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

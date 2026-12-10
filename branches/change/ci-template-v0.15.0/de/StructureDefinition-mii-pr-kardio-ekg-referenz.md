@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-referenz | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Kardio_EKG_Referenz |
+| Draft Stand: 2026-12-10 | *Maschinenlesbarer Name*:MII_PR_Kardio_EKG_Referenz |
 
  
 Profil zur Referenzierung eines EKGs dessen Rohdaten an einem anderen Ort gespeichert werden. 
@@ -79,7 +79,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
   "title" : "MII PR Kardio EKG Referenz",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-27T14:09:31+00:00",
+  "date" : "2026-12-10T10:46:28+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

@@ -1,5 +1,5 @@
 Instance: mii-exa-kardio-ekg-geraet-mortara
-InstanceOf: MII_PR_Kardio_EKG_Geraet
+InstanceOf: MII_PR_Kardio_EKG_Geraet_VMD
 Title: "MII EXA Kardio EKG Geraet Mortara"
 Description: "Beispiel eines EKG Gerätes der Firma Mortara Instruments"
 Usage: #example

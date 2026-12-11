@@ -12,19 +12,11 @@ Description: "Profil zur Abbildung eines EKG-Kanals."
 * ^experimental = true
 * ^date = "2025-07-07"
 
-* status MS
-
-* type 1.. MS
 * type.coding 1.. MS
 * type.coding.system 1.. MS
 * type.coding.version 1.. MS
 * type.coding.code 1.. MS
-* type.coding ^slicing.discriminator.type = #value
-* type.coding ^slicing.discriminator.path = "$this"
-* type.coding ^slicing.rules = #open
-* type.coding contains geraetetyp 1..1 MS
-* type.coding[geraetetyp] from MII_VS_Kardio_Objekte_Geraete_MDC (required)
-* type.coding[geraetetyp] = $mdc#69799 // MDC_DEV_ECG_CHAN
+* type = $mdc#69799 // MDC_DEV_ECG_CHAN
 
 * property 1.. MS
 * property ^slicing.discriminator.type = #value
@@ -49,4 +41,4 @@ Description: "Profil zur Abbildung eines EKG-Kanals."
 * property[kanalbezeichnung].valueCode from MII_VS_Kardio_EKG_Kanaele_MDC (required)
 
 * parent 1.. MS
-* parent only Reference(MII_PR_Kardio_EKG_Geraet)
+* parent only Reference(MII_PR_Kardio_EKG_Geraet_VMD)

@@ -64,7 +64,7 @@ Description: "Profil zur Erfassung von Annotationen, z.B. Messergebnisse und Int
 * dataAbsentReason MS
 
 * device MS
-* device only Reference(MII_PR_Kardio_EKG_Geraet or MII_PR_Kardio_EKG_Kanal)
+* device only Reference(MII_PR_Kardio_EKG_Geraet_VMD or MII_PR_Kardio_EKG_Kanal)
 * device ^short = "EKG-Gerät bzw. -Kanal, auf das/den sich die Annotation bezieht"
 
 * derivedFrom 1.. MS

@@ -166,7 +166,7 @@
         },
         "name": "MII EXA Kardio EKG Geraet Mortara",
         "description": "Beispiel eines EKG Gerätes der Firma Mortara Instruments",
-        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet"
+        "exampleCanonical": "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd"
       },
       {
         "reference": {
@@ -434,9 +434,17 @@
       },
       {
         "reference": {
-          "reference": "StructureDefinition/mii-pr-kardio-ekg-geraet"
+          "reference": "StructureDefinition/mii-pr-kardio-ekg-geraet-mds"
         },
-        "name": "MII PR Kardio EKG Gerät",
+        "name": "MII PR Kardio EKG Gerät MDS",
+        "description": "Profil zur Abbildung eines EKG-Gerätes.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-kardio-ekg-geraet-vmd"
+        },
+        "name": "MII PR Kardio EKG Gerät VMD",
         "description": "Profil zur Abbildung eines EKG-Gerätes.",
         "exampleBoolean": false
       },

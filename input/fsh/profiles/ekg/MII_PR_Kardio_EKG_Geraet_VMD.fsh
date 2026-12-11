@@ -1,7 +1,7 @@
-Profile: MII_PR_Kardio_EKG_Geraet
-Id: mii-pr-kardio-ekg-geraet
+Profile: MII_PR_Kardio_EKG_Geraet_VMD
+Id: mii-pr-kardio-ekg-geraet-vmd
 Parent: VmdDevice
-Title: "MII PR Kardio EKG Gerät"
+Title: "MII PR Kardio EKG Gerät VMD"
 Description: "Profil zur Abbildung eines EKG-Gerätes."
 
 * insert PR_CS_VS_Version

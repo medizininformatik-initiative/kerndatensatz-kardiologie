@@ -26,7 +26,7 @@ Description: "Profil zur Referenzierung eines EKGs dessen Rohdaten an einem ande
 * date 1.. MS
 
 * author 1.. MS
-* author only Reference(MII_PR_Kardio_EKG_Geraet)
+* author only Reference(MII_PR_Kardio_EKG_Geraet_VMD)
 * author ^short = "EKG-Gerät, mit dem die Daten aufgezeichnet wurden"
 
 * context MS

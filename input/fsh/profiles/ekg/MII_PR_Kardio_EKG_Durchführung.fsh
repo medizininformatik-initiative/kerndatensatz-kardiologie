@@ -29,7 +29,7 @@ Description: "Profil zur Erfassung der Durchführung eines EKG."
 * bodySite.coding[snomed-ct] = $sct#80891009 // Heart structure (body structure)
 
 * usedReference 1.. MS
-* usedReference only Reference(MII_PR_Kardio_EKG_Geraet)
+* usedReference only Reference(MII_PR_Kardio_EKG_Geraet_VMD)
 * usedReference ^short = "Verwendetes EKG-Gerät"
 
 * report MS

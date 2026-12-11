@@ -42,7 +42,8 @@
 [MII_PR_Kardio_Diagnose_Prozedur_Nein_Unbekannt]: StructureDefinition-mii-pr-kardio-diagnose-prozedur-nein-unbekannt.html
 [MII_PR_Kardio_EKG_Annotation]: StructureDefinition-mii-pr-kardio-ekg-annotation.html
 [MII_PR_Kardio_EKG_Durchfuehrung]: StructureDefinition-mii-pr-kardio-ekg-durchfuehrung.html
-[MII_PR_Kardio_EKG_Geraet]: StructureDefinition-mii-pr-kardio-ekg-geraet.html
+[MII_PR_Kardio_EKG_Geraet_MDS]: StructureDefinition-mii-pr-kardio-ekg-geraet-mds.html
+[MII_PR_Kardio_EKG_Geraet_VMD]: StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.html
 [MII_PR_Kardio_EKG_Geraetedefinition]: StructureDefinition-mii-pr-kardio-ekg-geraetedefinition.html
 [MII_PR_Kardio_EKG_Kanal]: StructureDefinition-mii-pr-kardio-ekg-kanal.html
 [MII_PR_Kardio_EKG_Referenz]: StructureDefinition-mii-pr-kardio-ekg-referenz.html

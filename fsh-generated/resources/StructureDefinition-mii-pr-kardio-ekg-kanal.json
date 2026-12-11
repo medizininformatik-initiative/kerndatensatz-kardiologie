@@ -30,28 +30,20 @@
   "differential": {
     "element": [
       {
-        "id": "Device.status",
-        "path": "Device.status",
-        "mustSupport": true
-      },
-      {
         "id": "Device.type",
         "path": "Device.type",
-        "min": 1,
-        "mustSupport": true
+        "patternCodeableConcept": {
+          "coding": [
+            {
+              "code": "69799",
+              "system": "urn:iso:std:iso:11073:10101"
+            }
+          ]
+        }
       },
       {
         "id": "Device.type.coding",
         "path": "Device.type.coding",
-        "slicing": {
-          "discriminator": [
-            {
-              "type": "value",
-              "path": "$this"
-            }
-          ],
-          "rules": "open"
-        },
         "min": 1,
         "mustSupport": true
       },
@@ -72,22 +64,6 @@
         "path": "Device.type.coding.code",
         "min": 1,
         "mustSupport": true
-      },
-      {
-        "id": "Device.type.coding:geraetetyp",
-        "path": "Device.type.coding",
-        "sliceName": "geraetetyp",
-        "min": 1,
-        "max": "1",
-        "patternCoding": {
-          "code": "69799",
-          "system": "urn:iso:std:iso:11073:10101"
-        },
-        "mustSupport": true,
-        "binding": {
-          "strength": "required",
-          "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-objekte-geraete-mdc"
-        }
       },
       {
         "id": "Device.property",
@@ -179,7 +155,7 @@
           {
             "code": "Reference",
             "targetProfile": [
-              "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet"
+              "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd"
             ]
           }
         ],

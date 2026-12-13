@@ -57,6 +57,7 @@ Beratung:
 * Dirk Meyer zum Büschenfelde
 * Julian Saß
 * Hannes Schmidt
+* Maximilian Oremek
 
 Beratung und Organisation:
 * Karoline Buckow

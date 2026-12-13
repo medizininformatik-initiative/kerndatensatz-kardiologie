@@ -11,11 +11,11 @@
 
 [MII PR Kardio Anzahl KH Aufenthalte wg HF](StructureDefinition-mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf.md)
 
-Profil zur Erfassung des Anzahl von Krankenhausaufenthalten wegen Herzinsuffizienz in einem Zeitraum im Kontext von ACRIBiS.
+Profil zur Erfassung der Anzahl von Krankenhausaufenthalten wegen Herzinsuffizienz in einem Zeitraum im Kontext von ACRIBiS.
 
 [MII PR Kardio Atherosklerotisches Erstereignis](StructureDefinition-mii-pr-kardio-atherosklerotisches-erstereignis.md)
 
-Profil zur Erfassung des Datum des ersten atherosklerotischen Ereignisses im Kontext von ACRIBiS.
+Profil zur Erfassung der Art und des Datums des ersten atherosklerotischen Ereignisses im Kontext von ACRIBiS.
 
 [MII PR Kardio Device](StructureDefinition-mii-pr-kardio-device.md)
 
@@ -37,7 +37,11 @@ Profil zur Erfassung von Annotationen, z.B. Messergebnisse und Interpretationen,
 
 Profil zur Erfassung der Durchführung eines EKG.
 
-[MII PR Kardio EKG Gerät](StructureDefinition-mii-pr-kardio-ekg-geraet.md)
+[MII PR Kardio EKG Gerät MDS](StructureDefinition-mii-pr-kardio-ekg-geraet-mds.md)
+
+Profil zur Abbildung eines EKG-Gerätes.
+
+[MII PR Kardio EKG Gerät VMD](StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.md)
 
 Profil zur Abbildung eines EKG-Gerätes.
 

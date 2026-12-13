@@ -57,7 +57,7 @@ This structure refers to these other structures:
 
 * [MII PR Kardio EKG Durchführung (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-durchfuehrung|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-durchfuehrung.md)
 * [Patient (http://hl7.org/fhir/StructureDefinition/Patient|4.0.1)](http://hl7.org/fhir/R4/patient.html)
-* [MII PR Kardio EKG Gerät (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-geraet.md)
+* [MII PR Kardio EKG Gerät VMD (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.md)
 * [MII PR Kardio EKG Kanal (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-kanal|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-kanal.md)
 * [MII PR Kardio EKG Referenz (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-referenz|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-referenz.md)
 
@@ -103,7 +103,7 @@ This structure refers to these other structures:
 
 * [MII PR Kardio EKG Durchführung (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-durchfuehrung|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-durchfuehrung.md)
 * [Patient (http://hl7.org/fhir/StructureDefinition/Patient|4.0.1)](http://hl7.org/fhir/R4/patient.html)
-* [MII PR Kardio EKG Gerät (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-geraet.md)
+* [MII PR Kardio EKG Gerät VMD (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.md)
 * [MII PR Kardio EKG Kanal (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-kanal|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-kanal.md)
 * [MII PR Kardio EKG Referenz (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-referenz|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-referenz.md)
 
@@ -199,7 +199,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "constraint" : [{
         "key" : "mii-inv-kardio-dataabsentreason",
         "severity" : "error",
-        "human" : "If there is no Observation.value, a dataAbsentReason must be given.",
+        "human" : "Ist kein value[x] angegeben, muss ein dataAbsentReason angegeben werden.",
         "expression" : "value.exists().not() implies dataAbsentReason.exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-annotation|2027.0.0-ballot"
       }]
@@ -419,7 +419,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "short" : "EKG-Gerät bzw. -Kanal, auf das/den sich die Annotation bezieht",
       "type" : [{
         "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet|2027.0.0-ballot",
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd|2027.0.0-ballot",
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-kanal|2027.0.0-ballot"]
       }],
       "mustSupport" : true

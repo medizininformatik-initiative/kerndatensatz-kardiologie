@@ -8,7 +8,7 @@
 
 Language: de
 
-Profile: [MII PR Kardio EKG Gerät](StructureDefinition-mii-pr-kardio-ekg-geraet.md)
+Profile: [MII PR Kardio EKG Gerät VMD](StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.md)
 
 **definition**: [DeviceDefinition: manufacturer[x] = Mortara Instrument, Inc.; onlineInformation = https://www.hillrom.de/de/products/eli-380-electrocardiograph/](DeviceDefinition-mii-exa-kardio-ekg-geraetedefinition-mortara.md)
 
@@ -42,7 +42,7 @@ Profile: [MII PR Kardio EKG Gerät](StructureDefinition-mii-pr-kardio-ekg-geraet
   "resourceType" : "Device",
   "id" : "mii-exa-kardio-ekg-geraet-mortara",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd"]
   },
   "language" : "de",
   "definition" : {

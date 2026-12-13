@@ -47,21 +47,20 @@ Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html)
 
 ** Summary **
 
-Mandatory: 14 elements
- Must-Support: 16 elements
+Mandatory: 8 elements(4 nested mandatory elements)
+ Must-Support: 13 elements
  Prohibited: 1 element
 
 **Structures**
 
 This structure refers to these other structures:
 
-* [MII PR Kardio EKG Gerät (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-geraet.md)
+* [MII PR Kardio EKG Gerät VMD (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.md)
 
 **Slices**
 
 This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
 
-* The element 1 is sliced based on the value of Device.type.coding
 * The element 1 is sliced based on the value of Device.property
 
  **Schlüsselelemente-Ansicht** 
@@ -86,21 +85,20 @@ Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html)
 
 ** Summary **
 
-Mandatory: 14 elements
- Must-Support: 16 elements
+Mandatory: 8 elements(4 nested mandatory elements)
+ Must-Support: 13 elements
  Prohibited: 1 element
 
 **Structures**
 
 This structure refers to these other structures:
 
-* [MII PR Kardio EKG Gerät (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-geraet.md)
+* [MII PR Kardio EKG Gerät VMD (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.md)
 
 **Slices**
 
 This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
 
-* The element 1 is sliced based on the value of Device.type.coding
 * The element 1 is sliced based on the value of Device.property
 
  
@@ -170,26 +168,18 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "path" : "Device"
     },
     {
-      "id" : "Device.status",
-      "path" : "Device.status",
-      "mustSupport" : true
-    },
-    {
       "id" : "Device.type",
       "path" : "Device.type",
-      "min" : 1,
-      "mustSupport" : true
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "urn:iso:std:iso:11073:10101",
+          "code" : "69799"
+        }]
+      }
     },
     {
       "id" : "Device.type.coding",
       "path" : "Device.type.coding",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "value",
-          "path" : "$this"
-        }],
-        "rules" : "open"
-      },
       "min" : 1,
       "mustSupport" : true
     },
@@ -210,22 +200,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "path" : "Device.type.coding.code",
       "min" : 1,
       "mustSupport" : true
-    },
-    {
-      "id" : "Device.type.coding:geraetetyp",
-      "path" : "Device.type.coding",
-      "sliceName" : "geraetetyp",
-      "min" : 1,
-      "max" : "1",
-      "patternCoding" : {
-        "system" : "urn:iso:std:iso:11073:10101",
-        "code" : "69799"
-      },
-      "mustSupport" : true,
-      "binding" : {
-        "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-objekte-geraete-mdc|2027.0.0-ballot"
-      }
     },
     {
       "id" : "Device.property",
@@ -311,7 +285,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "min" : 1,
       "type" : [{
         "code" : "Reference",
-        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet|2027.0.0-ballot"]
+        "targetProfile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd|2027.0.0-ballot"]
       }],
       "mustSupport" : true
     }]

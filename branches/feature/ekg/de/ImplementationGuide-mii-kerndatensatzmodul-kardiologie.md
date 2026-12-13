@@ -14,7 +14,7 @@
   "name" : "MII_IG_MODUL_KARDIO_DE",
   "title" : "MII IG Modul Kardio DE",
   "status" : "draft",
-  "date" : "2026-11-27T10:31:46+00:00",
+  "date" : "2026-12-13T17:18:29+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",
@@ -973,7 +973,7 @@
       },
       "name" : "MII EXA Kardio EKG Geraet Mortara",
       "description" : "Beispiel eines EKG Gerätes der Firma Mortara Instruments",
-      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet|2027.0.0-ballot"
+      "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd|2027.0.0-ballot"
     },
     {
       "extension" : [{
@@ -1083,7 +1083,7 @@
       "reference" : {
         "reference" : "Condition/mii-exa-kardio-embolischer-gefaessverschluss"
       },
-      "name" : "MII EXA Kardio Emoblischer Gefäßverschluss",
+      "name" : "MII EXA Kardio Embolischer Gefäßverschluss",
       "description" : "Beispiel: Der Patient hat angegeben, einen embolischen Gefäßverschluss gehabt zu haben.",
       "exampleCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-diagnose|2027.0.0-ballot"
     },
@@ -1404,7 +1404,7 @@
         "reference" : "StructureDefinition/mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf"
       },
       "name" : "MII PR Kardio Anzahl KH Aufenthalte wg HF",
-      "description" : "Profil zur Erfassung des Anzahl von Krankenhausaufenthalten wegen Herzinsuffizienz in einem Zeitraum im Kontext von ACRIBiS.",
+      "description" : "Profil zur Erfassung der Anzahl von Krankenhausaufenthalten wegen Herzinsuffizienz in einem Zeitraum im Kontext von ACRIBiS.",
       "exampleBoolean" : false
     },
     {
@@ -1420,7 +1420,7 @@
         "reference" : "StructureDefinition/mii-pr-kardio-atherosklerotisches-erstereignis"
       },
       "name" : "MII PR Kardio Atherosklerotisches Erstereignis",
-      "description" : "Profil zur Erfassung des Datum des ersten  atherosklerotischen Ereignisses im Kontext von ACRIBiS.",
+      "description" : "Profil zur Erfassung der Art und des Datums des ersten atherosklerotischen Ereignisses im Kontext von ACRIBiS.",
       "exampleBoolean" : false
     },
     {
@@ -1510,12 +1510,28 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-mii-pr-kardio-ekg-geraet.html"
+        "valueUri" : "StructureDefinition-mii-pr-kardio-ekg-geraet-mds.html"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/mii-pr-kardio-ekg-geraet"
+        "reference" : "StructureDefinition/mii-pr-kardio-ekg-geraet-mds"
       },
-      "name" : "MII PR Kardio EKG Gerät",
+      "name" : "MII PR Kardio EKG Gerät MDS",
+      "description" : "Profil zur Abbildung eines EKG-Gerätes.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-kardio-ekg-geraet-vmd"
+      },
+      "name" : "MII PR Kardio EKG Gerät VMD",
       "description" : "Profil zur Abbildung eines EKG-Gerätes.",
       "exampleBoolean" : false
     },
@@ -1702,12 +1718,12 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Questionnaire-mii-qn-kardio-acribis-study-followup.html"
+        "valueUri" : "Questionnaire-mii-qst-kardio-acribis-study-followup.html"
       }],
       "reference" : {
-        "reference" : "Questionnaire/mii-qn-kardio-acribis-study-followup"
+        "reference" : "Questionnaire/mii-qst-kardio-acribis-study-followup"
       },
-      "name" : "MII QN Kardio Acribis Study FollowUp",
+      "name" : "MII QST Kardio Acribis Study FollowUp",
       "description" : "Follow-Up-Fragebogen für die ACRIBiS-Studie.",
       "exampleBoolean" : false
     },
@@ -1915,7 +1931,7 @@
       "reference" : {
         "reference" : "ValueSet/mii-vs-kardio-kardiale-deviceimplantation-koerperstelle-snomedct"
       },
-      "name" : "MII VS Kardio Kardiale Devicemimplantation Körperstelle [SNOMED CT]",
+      "name" : "MII VS Kardio Kardiale Deviceimplantation Körperstelle [SNOMED CT]",
       "description" : "Dieses Value Set bildet die Körperstellen, an denen eine Implantation eines kardialen Devices stattfindet, ab.",
       "exampleBoolean" : false
     },
@@ -1931,7 +1947,7 @@
       "reference" : {
         "reference" : "ValueSet/mii-vs-kardio-kardiale-deviceimplantation-ops"
       },
-      "name" : "MII VS Kardio Kardiale Devicemimplantation [OPS]",
+      "name" : "MII VS Kardio Kardiale Deviceimplantation [OPS]",
       "description" : "Dieses Value Set bildet die Implantation der kardialen Devices Kardioverter-Defibrillator (ICD), Herzschrittmacher zur kardialen Resynchronationstherapie (CRT) und ventrikuläre Unterstützungssysteme ab (VAD).",
       "exampleBoolean" : false
     },
@@ -1942,13 +1958,13 @@
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-mii-vs-kardio-kardiale-deviceimplantation-scnomedct.html"
+        "valueUri" : "ValueSet-mii-vs-kardio-kardiale-deviceimplantation-snomedct.html"
       }],
       "reference" : {
-        "reference" : "ValueSet/mii-vs-kardio-kardiale-deviceimplantation-scnomedct"
+        "reference" : "ValueSet/mii-vs-kardio-kardiale-deviceimplantation-snomedct"
       },
-      "name" : "MII VS Kardio Kardiale Devicemimplantation [SNOMED CT]",
-      "description" : "Dieses Value Set bildet die Implantation der kardialen Devices Kardioverter-Defibrillator (ICD), Herzschrittmacher zur kardialen Resynchronationstherapie (CRT) und ventrikuläre Unterstützungssysteme ab (VAD).",
+      "name" : "MII VS Kardio Kardiale Deviceimplantation [SNOMED CT]",
+      "description" : "Dieses Value Set bildet die Implantation der kardialen Devices Kardioverter-Defibrillator (ICD), Herzschrittmacher zur kardialen Resynchronisationstherapie (CRT) und ventrikuläre Unterstützungssysteme (VAD) ab.",
       "exampleBoolean" : false
     },
     {

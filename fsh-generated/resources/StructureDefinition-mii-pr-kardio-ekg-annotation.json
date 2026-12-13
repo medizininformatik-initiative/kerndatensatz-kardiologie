@@ -35,7 +35,7 @@
         "constraint": [
           {
             "key": "mii-inv-kardio-dataabsentreason",
-            "human": "If there is no Observation.value, a dataAbsentReason must be given.",
+            "human": "Ist kein value[x] angegeben, muss ein dataAbsentReason angegeben werden.",
             "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-annotation",
             "severity": "error",
             "expression": "value.exists().not() implies dataAbsentReason.exists()"

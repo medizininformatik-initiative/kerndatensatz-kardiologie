@@ -1,7 +1,5 @@
 -------------------------------------------------------------------------------------
-{"code" : {
-  "system" : "http://www.orpha.net"
-}, "valueSet" :null, "langs":"de", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "profile": {
+{"hierarchical" : false, "language": "de", "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet", "version": "2027.0.0-ballot", "parameters" : {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
@@ -22,61 +20,5203 @@
   {
     "name" : "defaultDisplayLanguage",
     "valueCode" : "de"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "displayLanguage",
+    "valueCode" : "de"
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
   }]
-}}####
-v: {
-  "severity" : "error",
-  "error" : "Coding has no code for system http://www.orpha.net and cannot be validated",
-  "class" : "UNKNOWN",
-  "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://www.orpha.net?vs|2025: Validate \"[http://www.orpha.net#undefined (\"undefined\")]\"",
-  "issues" : {
-  "resourceType" : "OperationOutcome",
-  "issue" : [{
-    "extension" : [{
-      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-server",
-      "valueUrl" : "https://localhost/fhir"
-    }],
-    "severity" : "warning",
-    "code" : "invalid",
-    "details" : {
-      "coding" : [{
-        "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
-        "code" : "invalid-data"
-      }],
-      "text" : "Coding has no code for system http://www.orpha.net and cannot be validated"
-    },
-    "expression" : ["Coding"]
-  }]
-}
-
-}
--------------------------------------------------------------------------------------
-{"hierarchical" : true, "valueSet" :{
-  "resourceType" : "ValueSet",
-  "compose" : {
-    "inactive" : true,
-    "include" : [{
-      "system" : "http://www.orpha.net"
-    }]
-  }
 }}####
 e: {
   "source" : localhost,
   "valueSet" : {
   "resourceType" : "ValueSet",
+  "meta" : {
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+      "valueCode" : "CC-BY-4.0"
+    },
+    {
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.base"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2027.0.0-ballot"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-base"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"]
+  },
+  "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_VS_Diagnose_Orphanet",
+  "title" : "MII VS Diagnose Orphanet",
   "status" : "active",
+  "experimental" : true,
+  "date" : "2026-09-01",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
   "expansion" : {
-    "identifier" : "urn:uuid:431e4ab6-5069-404a-bc2b-ed70752313c3",
-    "timestamp" : "2026-11-03T13:51:07.191Z",
+    "identifier" : "urn:uuid:0cf400e5-ae18-4356-b582-d85c9a7111a3",
+    "timestamp" : "2026-12-14T09:59:53.839Z",
+    "offset" : 0,
+    "parameter" : [{
+      "name" : "displayLanguage",
+      "valueCode" : "de"
+    },
+    {
+      "name" : "excludeNested",
+      "valueBoolean" : true
+    },
+    {
+      "name" : "warning-experimental",
+      "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet|2027.0.0-ballot"
+    },
+    {
+      "name" : "offset",
+      "valueInteger" : 0
+    },
+    {
+      "name" : "count",
+      "valueInteger" : 1000
+    },
+    {
+      "name" : "used-codesystem",
+      "valueUri" : "http://www.orpha.net|2025"
+    }],
+    "contains" : [{
+      "system" : "http://www.orpha.net",
+      "code" : "1002",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Bing-Horton-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "100642",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Störung des Spermien-Transportes bei Gonorrhoe"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "100932",
+      "display" : "OBSOLET: Supranukleäre Blickparese"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "100990",
+      "display" : "OBSOLET: SPG9"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "101096",
+      "display" : "OBSOLET: Anämie, aregenerative"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "101356",
+      "display" : "OBSOLET: Lissenzephalie - demyelinisierende axonale Neuropathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "101433",
+      "display" : "Urogenitale Krankheit, seltene"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "692256",
+      "display" : "AGG"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "693815",
+      "display" : "UAVM"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "693872",
+      "display" : "Arteriovenöse Fehlbildung der Harnwege"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2795",
+      "display" : "Fowler-Christmas-Chapple-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "37202",
+      "display" : "Blasenschmerz-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "83001",
+      "display" : "Urogenitale Fehlbildungen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "165704",
+      "display" : "Fehlbildung des Urogenitaltraktes, nicht-syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "182117",
+      "display" : "Urogenitale Fehlbildungen, weibliche, nichtsyndromale Formen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180065",
+      "display" : "Uterovaginale Fehlbildung, nicht-syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1916",
+      "display" : "DES-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "73217",
+      "display" : "Müller-Gang-Aplasie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180068",
+      "display" : "Partielle bilaterale Aplasie des Müllerschen Gangs"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3109",
+      "display" : "MRKH-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1092",
+      "display" : "Anomalien der Niere, Genitalien und des Mittelohrs"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "247775",
+      "display" : "Kongenitales Fehler von Uterus und Vagina"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2578",
+      "display" : "Atypisches MRKH-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "247768",
+      "display" : "WNT4-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180071",
+      "display" : "Uterus unicornis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180074",
+      "display" : "Aplasie des Müller-Ganges, komplette unilaterale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180079",
+      "display" : "Aplasie des Müller-Ganges, inkomplette unilaterale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180122",
+      "display" : "Uterus Septus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180126",
+      "display" : "Uterus, komplett septierter"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180129",
+      "display" : "Uterus, teilseptierter"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180134",
+      "display" : "Uterus bicornis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180086",
+      "display" : "Uterus bicornis, bizervikaler"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180106",
+      "display" : "Bizervikaler Uterus bicornis und blind endende Hemivagina"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180111",
+      "display" : "Bizervikaler Uterus bicornis mit offener Zervix und Vagina"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180114",
+      "display" : "Uterus bicornis, unizervikaler"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180139",
+      "display" : "Uterushypoplasie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180142",
+      "display" : "Uterusagenesie oder -aplasie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180145",
+      "display" : "Cervix uteri, Agenesie oder Aplasie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180151",
+      "display" : "Seltene Fehlbildung der Vagina"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "65681",
+      "display" : "Vaginalatresie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "96269",
+      "display" : "Vaginalaplasie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180154",
+      "display" : "Vaginalseptum"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180157",
+      "display" : "Vaginalseptum, longitudinales"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180160",
+      "display" : "Vaginalseptum, transversales"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "603515",
+      "display" : "Isolierte weibliche Hypospadie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "647794",
+      "display" : "Isolierter PUGS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "182121",
+      "display" : "Urogenitale Fehlbildungen, männliche, nichtsyndromale Formen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "48",
+      "display" : "CBAVD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2842",
+      "display" : "Penoskrotale Transposition"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "49",
+      "display" : "Penisagenesie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "227",
+      "display" : "Diphallie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "95706",
+      "display" : "Hypospadie, schwere Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "440",
+      "display" : "OBSOLET: Hypospadie, familäre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "95707",
+      "display" : "Idiopathischer Mikropenis, isolierte Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "696897",
+      "display" : "Isolierter kongenitaler Buried-Penis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "495879",
+      "display" : "Hodensack, fehlender"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "182124",
+      "display" : "Urogenitale Fehlbildungen, weibliche und männliche, nichtsyndromale Formen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "322",
+      "display" : "BEEC"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93928",
+      "display" : "Epispadie, isolierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93929",
+      "display" : "OEIS-Komplex"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93930",
+      "display" : "CEB"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "237",
+      "display" : "Urethra-Duplikation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "617",
+      "display" : "Megaureter, kongenitaler primärer"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "238642",
+      "display" : "Megaureter, primärer, adulte Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "238646",
+      "display" : "Megaureter, kongenitaler primärer, obstruktiver Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "238650",
+      "display" : "Megaureter, kongenitaler primärer, refluxierende Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "238654",
+      "display" : "Megaureter, kongenitaler primärer, nicht refluxierende und nicht obstruktive Formen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "544578",
+      "display" : "Megaureter, kongenitaler primärer, obstruktive und refluxive Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "289365",
+      "display" : "Familiärer VUR"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "435365",
+      "display" : "LUTO"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2970",
+      "display" : "Eagle-Barret-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93178",
+      "display" : "OBSOLET: Prune-Belly-Syndrom, partielles"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "105",
+      "display" : "Atresie der Urethra"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93110",
+      "display" : "PUV"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "435372",
+      "display" : "Anteriore Urethralklappen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "435743",
+      "display" : "Urachus-Anomalie, kongenitale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "488",
+      "display" : "Urachuszyste"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "431341",
+      "display" : "Offener Ductus Urachus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "431344",
+      "display" : "Urachussinus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "431347",
+      "display" : "Vesico-urachales Divertikel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "165707",
+      "display" : "Fehlbildung des Urogenitaltraktes, syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "881",
+      "display" : "45,X-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99226",
+      "display" : "Monosomie X"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99228",
+      "display" : "Monosomie X-Mosaik"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99413",
+      "display" : "Turner-Syndrom durch strukturelle Anomalien des X-Chromosoms"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138",
+      "display" : "CHARGE-Assoziation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1474",
+      "display" : "Hittner-Hirsch-Kreh-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "915",
+      "display" : "Aarskog-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1046",
+      "display" : "Waters-West-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "444941",
+      "display" : "Kaudale Regression-Sirenomelie-Spektrum"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3169",
+      "display" : "Sirenomelie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3027",
+      "display" : "Dysplasie, kaudale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1773",
+      "display" : "Dysgenesie, sakrokokzygeale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1768",
+      "display" : "Rudd-Klimek-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1850",
+      "display" : "Selig-Benacerraf-Greene-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "10",
+      "display" : "48,XXYY-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3176",
+      "display" : "Spina bifida-Hypospadie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "921",
+      "display" : "CHARGE-ähnliches Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1299",
+      "display" : "BSG-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "157788",
+      "display" : "Hypospadie - Hypertelorismus - Kolobom - Schwerhörigkeit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1974",
+      "display" : "Aarskog-ähnliches Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2211",
+      "display" : "Akro-fronto-fazio-nasales Syndrom Typ 2"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2252",
+      "display" : "Schmitt-Gillenwater-Kelly-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2261",
+      "display" : "Goldblatt-Wallis-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2353",
+      "display" : "BRSS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1251",
+      "display" : "Richieri-Costa-Guion-Almeida Rodini-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2437",
+      "display" : "Spalthand - Harnwegsanomalien - Spina bifida"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2487",
+      "display" : "Fried-Golberg-Mundel-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2491",
+      "display" : "Syndrom der Müller-Gang-Anomalien mit Extremitätenanomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2669",
+      "display" : "Braun-Bayer-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2957",
+      "display" : "Fehlbildung, präaxiale - postaxiale Polydaktylie - Hypospadie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3224",
+      "display" : "Pfeiffer-Kapferer-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3341",
+      "display" : "Torticollis - Keloid - Kryptoorchidie - Nierendysplasie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2745",
+      "display" : "Hypertelorismus-Hypospadie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "306588",
+      "display" : "OBSOLET: ADOS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "306597",
+      "display" : "OBSOLET: Opitz-Syndrom, X-chromosomales"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3411",
+      "display" : "HWW-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "85173",
+      "display" : "Intrauterine Wachstumsretardierung - metaphysäre Dysplasie - kongenitale Nebennierenhypoplasie - Genitalanomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1655",
+      "display" : "Müller-Gang-Derivate-Lymphangiektasie-Polydaktylie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "96263",
+      "display" : "48, XXXY"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "96264",
+      "display" : "49, XXXXY"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99329",
+      "display" : "48,XYYY-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "251071",
+      "display" : "Del(8)(p23.1)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "423655",
+      "display" : "ARX-bedingtes Enzephalopathie-Hirnfehlbildungs-Spektrum"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2508",
+      "display" : "ACC-Genitalfehlbildung-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "452",
+      "display" : "Lissenzephalie, X-chromosomale - Corpus-callosum-Agenesie - Genitalanomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "439897",
+      "display" : "Letales fetales zerebro-reno-urogenitales Agenesie/Hypoplasie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "500135",
+      "display" : "MARCH-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "495875",
+      "display" : "Kongenitale Agenesie der Labia majora oder des Scrotums-zerebelläre Fehlbildung-Hornhautdystrophie-Gesichtsdysmorphie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "567502",
+      "display" : "BILU-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "684305",
+      "display" : "NOCGUS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "597749",
+      "display" : "KAT6B-Gen-assoziierte Störungen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3047",
+      "display" : "Hypothyreose-Dysmorphien-postaxiale Polydaktylie-Intelligenzminderung-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "85201",
+      "display" : "Patellaaplasie-Skrotumhypoplasie-Nierenanomalien-Geischtsdysmorphien-Intelligenzminderung-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "597746",
+      "display" : "Blepharophimose-Intelligenzminderung-Syndrom, Typ SBBYS/genitopatellares Überlappungs-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "597743",
+      "display" : "SETD2-assoziierte Mikrozephalie-schwere Intelligenzminderung-multiple kongenitale Anomalien-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "84085",
+      "display" : "HAS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90771",
+      "display" : "DSD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2982",
+      "display" : "46,XX-DSD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98078",
+      "display" : "Störung der Geschlechtsentwicklung 46,XX, durch Androgenexzess"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90776",
+      "display" : "Störung der Geschlechtsentwicklung 46,XX, durch fetalen Androgenexzess"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "786",
+      "display" : "Glukokortikoid-Resistenz, generalisierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90791",
+      "display" : "CAH durch 3-beta-Hydroxysteroid-Dehydrogenase-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90794",
+      "display" : "Klassische 21-OHD CAH"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "315306",
+      "display" : "Klassische 21-OHD CAH, mit Salzverlust"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "315311",
+      "display" : "Klassische 21-OHD CAH, einfach virilisierend"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90795",
+      "display" : "CAH durch 11-beta-Hydroxylase-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "95699",
+      "display" : "CAH durch n P450-Oxidoreduktase-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "63269",
+      "display" : "Antley-Bixler-Syndrom, POR-abhängiges"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "91144",
+      "display" : "Störung der Geschlechtsentwicklung 46,XX, Androgen-induziert, maternal"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325093",
+      "display" : "46,XX-DSD induziert durch endogenes Androgen maternalen Ursprungs"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325099",
+      "display" : "46,XX-DSD induziert durch exogenes Androgen maternalen Ursprungs"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325061",
+      "display" : "46,XX-DSD induziert durch fetoplazentalen Androgenexzess"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "91",
+      "display" : "Östrogen-Mangel, kongenitaler"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325055",
+      "display" : "46,XX Störung der Gonadenentwicklung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "243",
+      "display" : "46,XX reine Gonadendysgenesie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2138",
+      "display" : "46,XX-DSD, ovotestikuläre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "393",
+      "display" : "46,XX testikuläres DSD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "444048",
+      "display" : "Ovardysgenesie-Kleinwuchs-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325109",
+      "display" : "Syndrome mit 46,XX-DSD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "991",
+      "display" : "Kennerknecht-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2855",
+      "display" : "Syndrom der XX-Gonadendysgenesie mit Schwerhörigkeit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "642945",
+      "display" : "Syndrom der XX Gonaden-Dysgenesie mit Schwerhörigkeit ohne neurologische Manifestationen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "642976",
+      "display" : "Syndrom der XX Gonaden-Dysgenesie mit Schwerhörigkeit und progredienten neurologische Manifestationen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2973",
+      "display" : "46,XX Störung der Geschlechtsentwicklung-anorektale Anomalien-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2975",
+      "display" : "46,XX-DSD-Skelettanomalien-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "85112",
+      "display" : "Palmoplantarkeratose-XX-Geschlechtsumkehr-Prädisposition für Plattenepithelkarzinom-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "137631",
+      "display" : "Lungenfibrose-Immundefekt-46,XX-Gonadendysgenesie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "139466",
+      "display" : "Geschlechtsumkehr - Nieren-, Nebennieren- und Lungendysgenesie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98085",
+      "display" : "46,XY-DSD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98087",
+      "display" : "Syndrome mit 46,XY-DSD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "893",
+      "display" : "Del(11)(p13)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1642",
+      "display" : "Distale Monosomie 9p"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1770",
+      "display" : "XY-Gonadendysgenesie mit assoziierten Anomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2983",
+      "display" : "DSD-Intelligenzminderung-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1422",
+      "display" : "Chondrodysplasie-DSD-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "847",
+      "display" : "ATR-X-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "263355",
+      "display" : "OBSOLET: ATR-X-abhängiges Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "73220",
+      "display" : "X-chromosomale Intelligenzminderung-Syndrom-hypotones Gesicht-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93970",
+      "display" : "Holmes-Gang-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93971",
+      "display" : "Chudley-Lowry-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93973",
+      "display" : "Carpenter-Waziri-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93974",
+      "display" : "Smith-Fineman-Myers-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "140",
+      "display" : "Dysplasie, kampomele"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2282",
+      "display" : "Leshima-Koeda-Inagaki-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3097",
+      "display" : "Meacham-Winn-Culler-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "220",
+      "display" : "Drash-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "347",
+      "display" : "Frasier-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "95700",
+      "display" : "Familiäre Nebennierenhypoplasie mit komplettem LH-Mangel der Hirnanhangdrüse"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168563",
+      "display" : "XY-Gonadendysgenesie - minifaszikuläre Neuropathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168593",
+      "display" : "SIDDT"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "456328",
+      "display" : "Xq28-Contiguous gene deletion-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "494433",
+      "display" : "Myelodysplasie-Infektion-Wachstumsbeschränkung-Nebennierenhypoplasie-Genitalanomalien-Enteropathie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2075",
+      "display" : "Gardner-Silengo-Wachtel-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325118",
+      "display" : "46,XY Störung der Gonadenentwicklung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "242",
+      "display" : "46,XY reine Gonadendysgenesie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "983",
+      "display" : "ETRS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "251510",
+      "display" : "46,XY PGD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325124",
+      "display" : "Anorchie, bilaterale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325345",
+      "display" : "46,XY-DSD, ovotestikuläre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325351",
+      "display" : "46,XY-DSD, endokrine"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "754",
+      "display" : "AIS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90797",
+      "display" : "Androgen-Resistenz-Syndrom, partielles"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99429",
+      "display" : "Androgen-Insensitivität, komplette"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2856",
+      "display" : "Müller-Gang, persistierender"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325357",
+      "display" : "46,XY-DSD durch Störung der Androgenproduktion"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "755",
+      "display" : "46,XY DSD durch LH-Resistenz oder LHB-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325448",
+      "display" : "46,XY DSD durch Mangel der beta-Untereinheit des luteinisierenden Hormons"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "96265",
+      "display" : "46,XY-DSD durch komplette LH-Resistenz"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "96266",
+      "display" : "46,XY-DSD durch partielle LH-Resistenz"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90783",
+      "display" : "Störung der Geschlechtsentwicklung 46,XY durch Störung der Testosteron-Biosynthese"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90786",
+      "display" : "Störung der Geschlechtsentwicklung 46,XY durch Defekt der adrenalen und testikulären Steroidogenese"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90790",
+      "display" : "CLAH"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325524",
+      "display" : "CLAH, klassische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325529",
+      "display" : "CLAH, nicht-klassische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90793",
+      "display" : "CAH durch 17-alpha-Hydroxylase-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168558",
+      "display" : "XY-Geschlechtsumkehr - Nebennierenversagen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90787",
+      "display" : "Störung der Geschlechtsentwicklung 46,XY durch testikulären Steroidogenese-Defekt"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "752",
+      "display" : "17-Keto-Reduktase-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90796",
+      "display" : "Störung der Geschlechtsentwicklung 46,XY, durch isolierten 17,20-Lyase-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325511",
+      "display" : "46,XY DSD durch Cholesterol-Synthese-Defekt"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "818",
+      "display" : "7-Dehydrocholesterinreduktase-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98086",
+      "display" : "46,XY-DSD durch Defekt des Testosteron-Stoffwechsels im peripheren Gewebe"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "753",
+      "display" : "46,XY DSD durch 5-Alpha-Reduktase 2-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "443090",
+      "display" : "Störung der Geschlechtsentwicklung 46,XY, durch Dihydrotestosteron Back-Door-Pathway-Biosynthesedefekt"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "443087",
+      "display" : "Störung der Geschlechtsentwicklung 46,XY, durch testikulären 17,20-Desmolase-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325537",
+      "display" : "46,XY DSD induziert durch mütterliche Exposition mit endokrinen Disruptoren"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "325546",
+      "display" : "DSD mit Aberrationen der Geschlechtschromosomen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1772",
+      "display" : "45,X/46,XY MGD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "199310",
+      "display" : "46,XX/46,XY Chimerismus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "182114",
+      "display" : "Urogenitaler Tumor, seltener"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98058",
+      "display" : "Harntrakttumor, seltener"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "695023",
+      "display" : "Reines Plattenepithelkarzinom des Harntrakts"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "695020",
+      "display" : "Urachuskarzinom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "498228",
+      "display" : "Cystosarcoma phyllodes der Prostata"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "598216",
+      "display" : "Transitionalzellkarzinom des Nierenbeckens und der Harnleiter"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1331",
+      "display" : "Prostatakarzinom, familiäres"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "284400",
+      "display" : "Blasenkrebs, kleinzelliger"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "363472",
+      "display" : "Tumor des Hodens und des paratestikulären Gewebes"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "363478",
+      "display" : "Adenokarzinom des paratestikulären Gewebes"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "363483",
+      "display" : "Teratom des Hodens"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "363489",
+      "display" : "Keimstrang-Stromatumor des Hodens"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "363504",
+      "display" : "Keimzelltumor des Hodens"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "842",
+      "display" : "Seminom des Hodens"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99864",
+      "display" : "OBSOLET: Seminom, klassisches"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99865",
+      "display" : "Seminom, spermatozytisches"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99866",
+      "display" : "OBSOLET: Seminom, metastatisches spermatozytisches"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "363494",
+      "display" : "Nicht-seminomatöser Keimzelltumor des Hodens"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "685010",
+      "display" : "MMTVT"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "206484",
+      "display" : "Gonadoblastom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "398043",
+      "display" : "Peniskarzinom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "398053",
+      "display" : "Adenokarzinom des Penis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "398058",
+      "display" : "Squamöses Karzinom des Penis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "404463",
+      "display" : "MSMD-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "140949",
+      "display" : "Priapismus, Low-Flow-Typ"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "101949",
+      "display" : "OBSOLET: Augenkrankheit, erworbene, seltene"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "101978",
+      "display" : "OBSOLET: Krankheit mit schwerer Reduktion der Serum-Immunglobuline aller Isotypen und deutlich reduzierten oder fehlenden B-Zellen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "101980",
+      "display" : "OBSOLET: Antikörpermangelsyndrom mit Immunglobulin-Isotypen oder Leichtketten-Mangel und normaler B-Zellzahl"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "101982",
+      "display" : "OBSOLET: Immundefekt durch Störung der Immunglobulin-Klassenwechselrekombination und somatischer Hypermutation von B-Zellen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "102025",
+      "display" : "OBSOLET: Kernhüllenkrankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "102284",
+      "display" : "OBSOLET: Multiples Dysmorphie-Syndrom mit variabler Intelligenzminderung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "102373",
+      "display" : "OBSOLET: Glomerulopathie, primäre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "103",
+      "display" : "OBSOLET: Optikusatrophie, genetisch bedingte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1034",
+      "display" : "OBSOLET: ADAM-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "103912",
+      "display" : "OBSOLET: Epithelio-exfoliative Kolitis - Schwerhörigkeit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "103916",
+      "display" : "OBSOLET: Enteropathie, autoimmune, Typ 2"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "103917",
+      "display" : "OBSOLET: Enteropathie, autoimmune, Typ 3"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1044",
+      "display" : "OBSOLET: Anämie durch Adenosintriphosphatase-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1057",
+      "display" : "OBSOLET: Intrakranielle Aneurysmen-multiple kongenitale Anomalien-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "106",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Autismus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1088",
+      "display" : "OBSOLET: Rommen-Mueller-Sybert-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108985",
+      "display" : "OBSOLET: Entwicklungsstörung der Augen, nicht-syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108987",
+      "display" : "OBSOLET: Entwicklungsstörung der Augen, syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108999",
+      "display" : "Seltene Krankheit durch toxische Effekte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "521132",
+      "display" : "Strahleninduzierte Erkrankung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "521127",
+      "display" : "Osteoradionekrose der Mandibula"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "521123",
+      "display" : "Strahleninduzierte Plexopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "454831",
+      "display" : "Akute Strahlenkrankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90021",
+      "display" : "Strahlenmyelitis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "70475",
+      "display" : "Strahlenproktitis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "164726",
+      "display" : "AML und MDS durch Strahlung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "306640",
+      "display" : "Intoxikation, seltene, durch Medizinprodukte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "565782",
+      "display" : "Methotrexat-Toxizität"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90070",
+      "display" : "OBSOLET: Methotrexat-Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "529831",
+      "display" : "Letrozol-Toxizität"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "31824",
+      "display" : "Kolchizin-Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "31828",
+      "display" : "Digitalis-Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "43117",
+      "display" : "Trizyklische Antidepressiva, akute Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "43119",
+      "display" : "Akute Vergiftung durch Arzneimittel mit membranstabilisierender Wirkung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "217064",
+      "display" : "5-Fluorouracil-Intoxikation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "293807",
+      "display" : "Gallengangdilatation, Ketamine-induzierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "466670",
+      "display" : "Blausäurevergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "464458",
+      "display" : "Paracetamol-Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "251529",
+      "display" : "Embryopathie, toxische oder Medikamenten-induzierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "485358",
+      "display" : "PTU-Embryofetopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1915",
+      "display" : "Alkoholembryopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1908",
+      "display" : "Aminopterin-Embryopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1909",
+      "display" : "Indometacin-Exposition, vorgeburtliche"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1910",
+      "display" : "Kongenitale Hypothyreose durch Jodmangel/Jodüberschuss"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1911",
+      "display" : "Fetales Kokain-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1918",
+      "display" : "Fetales Minoxidil-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1914",
+      "display" : "Embryofetopathie durch Vitamin K-Antagonisten"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1917",
+      "display" : "Methylquecksilber-Exposition, vorgeburtliche"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1920",
+      "display" : "Toluol-Exposition, vorgeburtliche"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1923",
+      "display" : "Carbimazol-Embryofetopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2305",
+      "display" : "Isotretinoin-Embryofetopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3312",
+      "display" : "Thalidomid-Embryopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "40366",
+      "display" : "Fetales Acitretin/Etretinat-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "268249",
+      "display" : "MMF-Embryopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "370068",
+      "display" : "Antiepileptika-Fetopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1906",
+      "display" : "Fetales Valproinsäure-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1912",
+      "display" : "Hydantoin-Embryopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1913",
+      "display" : "Trimethadion-Exposition, vorgeburtliche"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1919",
+      "display" : "Antiepileptika-Embryofetopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "370076",
+      "display" : "Fetales Carbamazepin-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "556508",
+      "display" : "Seltene Krankheit durch Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "570470",
+      "display" : "Rizin-Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2582",
+      "display" : "Eosinophilie-Myalgie-Syndrom durch Tryptophan-Zufuhr"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "31825",
+      "display" : "Methanol-Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "31826",
+      "display" : "Ethylenglykol-Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "31827",
+      "display" : "Paraquat-Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "35889",
+      "display" : "Opiat-Vergiftung, akute"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "60014",
+      "display" : "Argyrie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "73423",
+      "display" : "Akute Vergiftung durch Blighia sapida"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90068",
+      "display" : "Kokain-Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90069",
+      "display" : "Monochloracetat-Vergiftung, systemische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "227972",
+      "display" : "Toxic-Oil-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "247165",
+      "display" : "Feer-Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "306682",
+      "display" : "Mangan-Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "306686",
+      "display" : "Verzögerte Enzephalopathie durch CO-Intoxikation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "306692",
+      "display" : "Zyanid-induzierter Parkinsonismus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "330015",
+      "display" : "Blei-Intoxikation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "330021",
+      "display" : "Merkurialismus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "449285",
+      "display" : "Schlangenbiss-Vergiftung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1939",
+      "display" : "OBSOLET: Vergiftung durch die Martinique-Lanzenotter"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "466677",
+      "display" : "Vergiftung durch Skorpionstiche"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1137",
+      "display" : "OBSOLET: Kashani-Strom-Utley-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1139",
+      "display" : "OBSOLET: Arthrogrypose - epileptische Anfälle - neuronale Migrationsstörungen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1153",
+      "display" : "OBSOLET: Arthrogrypose, neonatale transiente"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1155",
+      "display" : "OBSOLET: Arthrogrypose infolge Muskeldystrophie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1162",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Asperger-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1167",
+      "display" : "OBSOLET: Gesichtsasymmetrie-temporäre Anfälle-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "120",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Addison-Anämie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1232",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Barrett-Ösophagus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1244",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Aortenklappe, bikuspide"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1249",
+      "display" : "OBSOLET: Binswanger-Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1250",
+      "display" : "OBSOLET: Tracheo-ösophageale Fistel mit Symphalangie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1256",
+      "display" : "OBSOLET: Blepharophimose-radioulnare Synostose-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1258",
+      "display" : "OBSOLET: Rodini-Richieri-Costa-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1306",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Dermatofibrose, disseminierte, mit Osteopoikilose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1339",
+      "display" : "OBSOLET: Grosse-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "137586",
+      "display" : "OBSOLET: HSV-Keratitis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1376",
+      "display" : "OBSOLET: Katarakt, kongenitale - Ichthyose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "137923",
+      "display" : "OBSOLET: Lymphatische Fehlbildung, zervikofaziale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138063",
+      "display" : "OBSOLET: Syndrom in Assoziation mit Pierre-Robin-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138066",
+      "display" : "OBSOLET: Pierre-Robin-Syndrom in Assoziation mit gemischen Anomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138069",
+      "display" : "OBSOLET: Saug-/Schluckstörung (nicht zurückzuführen auf Pierre Robin-Sequenz)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138072",
+      "display" : "OBSOLET: Saug-/Schluckstörung in Assoziation mit einem identifizierten Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138076",
+      "display" : "OBSOLET: Saug-/Schluckstörung mit assoziierter Chromosomenstörung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138080",
+      "display" : "OBSOLET: Saug-/Schluckstörung in Assoziation mit einem unbekannten Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138084",
+      "display" : "OBSOLET: Saug-/Schluckstörung mit assoziierter HNO- oder oesophagealer Fehlbildung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138095",
+      "display" : "OBSOLET: Saug-/Schluckstörung mit assoziierten neurologischen Anomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138101",
+      "display" : "OBSOLET: Saug-/Schluckstörung mit assoziierten suprabulbären Anomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138104",
+      "display" : "OBSOLET: Saug-/Schluckstörung mit assoziierten Basalganglien-Anomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138109",
+      "display" : "OBSOLET: Saug-/Schluckstörung mit assoziierten Anomalien der hinteren Schädelgrube"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138112",
+      "display" : "OBSOLET: Saug-/Schluckstörung mit assoziierten zerebellären Anomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138115",
+      "display" : "OBSOLET: Saug-/Schluckstörung mit assoziierter neuromuskulärer Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138118",
+      "display" : "OBSOLET: Erworbene Störung des kindlichen Ernährungsverhaltens"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "138221",
+      "display" : "OBSOLET: Saug-/Schluckstörung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "139006",
+      "display" : "OBSOLET: Sequenz oder Assoziation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "139015",
+      "display" : "OBSOLET: Chondrodysplasie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "139018",
+      "display" : "OBSOLET: Dysmorphie-Syndrom mit Knochenbeteiligung, nicht-chondrodysplastisch"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "139498",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: C282Y/C282Y Hämochromatose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "140428",
+      "display" : "OBSOLET: Eisenüberladung, hereditäre, mit neurologischer Manifestation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "140432",
+      "display" : "OBSOLET: Eisenüberladung, hereditäre, mit Anämie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "140450",
+      "display" : "OBSOLET: HMSN"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "140462",
+      "display" : "OBSOLET: Neuropathie, motorische und sensorische, axonale, hereditäre, X-chromosomal-rezessive"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "140500",
+      "display" : "OBSOLET: Ionenkanalkrankheit, neurologische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "140503",
+      "display" : "OBSOLET: Ionenkanalkrankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "141327",
+      "display" : "OBSOLET: Moran-Barroso-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "141330",
+      "display" : "OBSOLET: Degner-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1417",
+      "display" : "OBSOLET: Akaba-Hayasaka-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1420",
+      "display" : "OBSOLET: Moerman-Vandenberghe-Fryns-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1421",
+      "display" : "OBSOLET: Chondrodysplasie, letale, Typ Seller"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1428",
+      "display" : "OBSOLET: Patella-Chondromalazie, familiäre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1480",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Interventrikuläre Kommunikation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1492",
+      "display" : "OBSOLET: Ben Ari-Shuper-Mimouni-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1499",
+      "display" : "OBSOLET: Cortada-Koussef-Matsumoto-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1526",
+      "display" : "OBSOLET: Allain-Babin-Demarquez-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1530",
+      "display" : "OBSOLET: Kraniosynostose-Katarakt-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1533",
+      "display" : "OBSOLET: Lowry-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1534",
+      "display" : "OBSOLET: Imaizumi-Kuroki-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "155",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Kardiomyopathie, hypertrophe isolierte obstruktive, familiäre Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "156071",
+      "display" : "OBSOLET: Keratokonus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1562",
+      "display" : "OBSOLET: Gunal-Seber-Basaran-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1572",
+      "display" : "OBSOLET: CVID"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "157980",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Blasenkrebs"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "158029",
+      "display" : "OBSOLET: Histiozytose, seeblaue"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "158661",
+      "display" : "OBSOLET: Epidermolysis bullosa simplex, suprabasale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "158665",
+      "display" : "OBSOLET: Epidermolysis bullosa simplex, basale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1611",
+      "display" : "OBSOLET: Monosomie 20p"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1625",
+      "display" : "OBSOLET: Monosomie 4q"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "163528",
+      "display" : "OBSOLET: Lupus erythematodes, kutaner, akuter"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "163678",
+      "display" : "OBSOLET: Dysplasie, spondylometaphysäre (weitere Typen)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "163892",
+      "display" : "OBSOLET: Limbische Enzephalitis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "163895",
+      "display" : "OBSOLET: Limbische Enzephalitis, paraneoplastische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "163898",
+      "display" : "OBSOLET: Klassische paraneoplastische limbische Enzephalitis mit oder ohne intrazelluläre Antigene"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "163903",
+      "display" : "OBSOLET: Limbische Enzephalitis mit assoziierten Antikörpern gegen Zellwandantigene"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "163908",
+      "display" : "OBSOLET: VGKC-Komplex-Antikörper-Enzephalitis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "163914",
+      "display" : "OBSOLET: Limbische Enzephalitis mit neuen Zellmembran-Antigen-Antikörpern"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "163918",
+      "display" : "OBSOLET: Limbische Enzephalitis, nicht-paraneoplastische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "163924",
+      "display" : "OBSOLET: Limbische Enzephalitis, akute, nicht herpetische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "164",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Kavernom, zerebrales"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1648",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: DLB"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1651",
+      "display" : "OBSOLET: Dennis-Cohen-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "165711",
+      "display" : "Seltene Krankheiten der Abdominalchirurgie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "645793",
+      "display" : "FIP"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "693832",
+      "display" : "Angiodysplasie des Magen-Darm-Trakts"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "228113",
+      "display" : "Analfistel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1160",
+      "display" : "Chylaszites"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "49041",
+      "display" : "Idiopathische retroperitoneale Fibrose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "71273",
+      "display" : "Kompressionssyndrom der linken Nierenvene"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93292",
+      "display" : "Pankreasadenom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98039",
+      "display" : "Fehlbildung des Verdauungstrakts"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "88993",
+      "display" : "Fehlbildung der Speiseröhre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108959",
+      "display" : "Oesophageale Malformation, nicht syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1199",
+      "display" : "CEA"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2042",
+      "display" : "OBSOLET: Hypospadie - Tracheophagealfistel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "91357",
+      "display" : "Verdopplung der Speiseröhre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "100047",
+      "display" : "Isolierte Duplikationszyste des Ösophagus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "100048",
+      "display" : "Isolierte tubuläre Ösophagus-Duplikation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "91358",
+      "display" : "Ösophagusdivertikel, kongenitaler"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "645749",
+      "display" : "Angeborene Stenose der Speiseröhre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2004",
+      "display" : "LC"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "280205",
+      "display" : "LTEC0"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93938",
+      "display" : "LTEC I"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93941",
+      "display" : "LTEC IV"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93939",
+      "display" : "LTEC II"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93940",
+      "display" : "LTEC III"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2005",
+      "display" : "OBSOLET: Laryngo-tracheo-ösophageale Spalte-Pulmonale Hypoplasie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "454750",
+      "display" : "Tracheo-ösophageale Fistel, isolierte, Typ H"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "371445",
+      "display" : "Ösophagusfehlbildung, genetische syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "869",
+      "display" : "2A-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99777",
+      "display" : "Achalasie-Alakrimie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "929",
+      "display" : "Achalasie - Mikrozephalie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1305",
+      "display" : "Brunner-Winter-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "391641",
+      "display" : "Brunner-Winter-Syndrom Typ 1"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "391646",
+      "display" : "Brachydaktylie-Kleinwuchs-Mikrozephalie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "77298",
+      "display" : "MCOPS3"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99987",
+      "display" : "OBSOLET: Anophthalmie - oesophageal-genitales-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "514352",
+      "display" : "Kongenitaler Brachyösophagus-intrathorakaler Magen-Wirbelanomalien-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108961",
+      "display" : "Ösophagusfehlbildung, syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "887",
+      "display" : "VACTERL-Assoziation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "97944",
+      "display" : "Fehlbildung von Magen und Zwölffingerdarm"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108963",
+      "display" : "Gastroduodenale Fehlbildung, nicht-syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "662376",
+      "display" : "Isolierte Verdoppelung des Magens"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "662405",
+      "display" : "Isolierte Duplikationszyste des Pylorus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1203",
+      "display" : "Duodenalatresie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "199293",
+      "display" : "Mikrogastrie, kongenitale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108965",
+      "display" : "Gastroduodenale Fehlbildung, syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2538",
+      "display" : "Mikrogastrie mit Gliedmaßen-Reduktionsdefekt"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "97945",
+      "display" : "Fehlbildung, intestinale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108967",
+      "display" : "Intestinale Fehlbildungen, nicht-syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2300",
+      "display" : "Polyatresie, intestinale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1201",
+      "display" : "Apfelschalen-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1198",
+      "display" : "Kolonatresie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2301",
+      "display" : "Kurzdarm-Syndrom, kongenitales"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "662456",
+      "display" : "Verdoppelung des Dünndarms"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "662473",
+      "display" : "Isolierte Duodenalverdoppelung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "662480",
+      "display" : "Isolierte Verdoppelung des Jejunums und des Ileums"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "508410",
+      "display" : "Familiäre intestinale Malrotation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2454",
+      "display" : "OBSOLET: Stalker-Chitayat-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "662392",
+      "display" : "Verdoppelung des Dickdarms"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108969",
+      "display" : "Intestinale Fehlbildungen, syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "557866",
+      "display" : "Seltene Krankheit mit Hirschsprung-Krankheit als Hauptmerkmal"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "110",
+      "display" : "BBS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "66629",
+      "display" : "GOSHS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99803",
+      "display" : "Haddad-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "163746",
+      "display" : "PCWH"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "897",
+      "display" : "WS4"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "918",
+      "display" : "ABCD-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2150",
+      "display" : "Hirschsprung-Krankheit Typ D-Brachydaktylie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2152",
+      "display" : "Hirschsprung-Krankheit-Intelligenzminderung-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "261537",
+      "display" : "Hirschsprung-Krankheit und Intelligenzminderung durch Del(2)(q22)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "261552",
+      "display" : "Hirschsprung-Krankheit und Intelligenzminderung durch ZEB2-Genmutation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2153",
+      "display" : "Al Gazali-Donnai-Mueller-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2155",
+      "display" : "Santos-Mateus-Leal-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2464",
+      "display" : "Marfanoides-Syndrom vom Typ de Silva"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1759",
+      "display" : "Thorakoabdominale enterale Duplikation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3405",
+      "display" : "Nabelschnur-Ulzera-Darmatresie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "293864",
+      "display" : "Hypoplastischer Pankreas-Intestinalatresie-Hypoplastische Gallenblase-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "137862",
+      "display" : "Duodenale und extrahepatische Gallengangatresie - hypoplastisches Pankreas - intestinale Malrotation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "436252",
+      "display" : "CID-MIA/früh beginennde IBD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "527468",
+      "display" : "Zwerchfellhernie-Kurzdarm-Asplenie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "506307",
+      "display" : "Apfelschalenartige Intestinalatresie-Augenanomalien-Mikrozephalie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "684757",
+      "display" : "Fehlbildung des Analkanals und des Enddarms"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "96346",
+      "display" : "Anorektale Fehlbildung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "557",
+      "display" : "Nicht-syndromale ARM"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "600952",
+      "display" : "Nicht-syndromale ARM mit perinealer Fistel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "600961",
+      "display" : "Nicht-syndromale ARM mit Rektourethralfistel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "600966",
+      "display" : "Nicht-syndromale ARM mit rektobulbärer Fistel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "600975",
+      "display" : "Nicht-syndromale ARM mit rektoprostatischer Fistel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "600984",
+      "display" : "Nicht-syndromale ARM mit Blasenhalsfistel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "600993",
+      "display" : "Nicht-syndromale ARM mit vestibulärer Fistel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "600998",
+      "display" : "Nicht-syndromale Kloakenfehlbildung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "601002",
+      "display" : "Nicht-syndromale ARM ohne Fistel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "601008",
+      "display" : "Nicht-syndromale ARM mit Analstenose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "601013",
+      "display" : "Nicht-syndromale ARM mit Pouch-Kolon"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "601018",
+      "display" : "Nicht-syndromale ARM mit Rektalatresie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "601023",
+      "display" : "Nicht-syndromale ARM mit Rektumstenose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "601028",
+      "display" : "Nicht-syndromale ARM mit rektovaginaler Fistel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "601033",
+      "display" : "Nicht-syndromale ARM mit H-Fistel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "117573",
+      "display" : "Anorektale Fehlbildung, syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "567",
+      "display" : "22q11.2-Deletionssyndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "857",
+      "display" : "Analatresie mit Hand-, Fuß-und Ohranomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "195",
+      "display" : "CES"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3378",
+      "display" : "Pätau-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3380",
+      "display" : "Chromosom 18-Duplikation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "884",
+      "display" : "Isochromosom 12p, überzähliges"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2052",
+      "display" : "Kryptophthalmie-Syndaktylie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2051",
+      "display" : "Fraser-ähnliches Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1552",
+      "display" : "Currarino-Triade"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1590",
+      "display" : "Distale Monosomie 13q"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1225",
+      "display" : "Syndrom der Kraniosynostose und Radiusaplasie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1381",
+      "display" : "Karandikar-Marie-Kamble-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1436",
+      "display" : "Christian-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1756",
+      "display" : "Dipygus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1834",
+      "display" : "Blastogeneseanomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "672",
+      "display" : "Hamartom im Hypothalamusbereich - Polydaktylie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2113",
+      "display" : "CHHS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2315",
+      "display" : "JBS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2322",
+      "display" : "Kabuki-Make-up-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2408",
+      "display" : "Taubheit - Nephritis - ano-rektale Fehlbildung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2556",
+      "display" : "MCOPS7"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3138",
+      "display" : "Schinzel-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3412",
+      "display" : "Sujansky-Leonard-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "782",
+      "display" : "Axenfeld-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1831",
+      "display" : "De Hauwere-Chitty-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "75857",
+      "display" : "Terminales 6q-Deletion-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "83628",
+      "display" : "Hämangiom des unteren Körpers-urogenitale Anomalien-Myelopathie-knöcherne Fehlbildungen-anorektale und arterielle Fehlbildungen-Nierenanomalien-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2125",
+      "display" : "Steiß-Hämangiome - multiple kongenitale Fehlbildungen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93271",
+      "display" : "Kurzrippen-Polydaktylie-Syndrom Typ 3"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93293",
+      "display" : "Radiales Fehlbildungssyndrom mit Duane-Retraktionssyndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "261638",
+      "display" : "Duane-Retraktionssyndrom durch Monosomie 20q13"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "261647",
+      "display" : "Duane-Retraktionssyndrom durch Punktmutationen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "96176",
+      "display" : "Ringchromosom 13"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "96185",
+      "display" : "UPD(16)mat"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "140952",
+      "display" : "STAR-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "217266",
+      "display" : "Bifide Nase mit/ohne anorektale und renale Anomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "496751",
+      "display" : "Epiphysen-Wirbelkörper-Ohren-Nasendysplasie-Syndrom mit weiteren Fehlbildungen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93932",
+      "display" : "Opitz-Kaveggia-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "870",
+      "display" : "Trisomie 21"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2345",
+      "display" : "Halswirbelfusion, kongenitale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "611201",
+      "display" : "OGIN-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93270",
+      "display" : "Kurzrippen-Polydaktylie-Syndrom Typ 1"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "684752",
+      "display" : "ACD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "171220",
+      "display" : "Rektumduplikation, isolierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98041",
+      "display" : "Fehlbildung, viszerale: Leber, Gallengänge, Pankreas, Milz"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108971",
+      "display" : "Vizerale Fehlbildungen, nicht-syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "53035",
+      "display" : "Caroli-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2805",
+      "display" : "Pankreasagenesie, kongenitale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "675",
+      "display" : "Pankreas anularis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "674",
+      "display" : "Pankreas, akzessorisches"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "101351",
+      "display" : "Asplenie, familiäre isolierte, kongenitale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "157769",
+      "display" : "Situs inversus, inkompletter"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "101063",
+      "display" : "Situs inversus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "662388",
+      "display" : "Gallenblasen-Duplikation, isolierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2040",
+      "display" : "Fistel, broncho-biliäre kongenitale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "30391",
+      "display" : "Gallengangatresie, nicht-syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "457083",
+      "display" : "SGF"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "693869",
+      "display" : "Arteriovenöse Fehlbildung der Gallenblase"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "688523",
+      "display" : "Kavernöse Fehlbildung der Milz"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "693863",
+      "display" : "Arteriovenöse Fehlbildung der Milz"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "693826",
+      "display" : "Arteriovenöse Fehlbildung der Bauchspeicheldrüse"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108973",
+      "display" : "Vizerale Fehlbildungen, syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "294415",
+      "display" : "Ivemark II-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "52",
+      "display" : "Alagille-Watson-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "261600",
+      "display" : "Alagille-Syndrom durch Del(20)(p12)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "261619",
+      "display" : "Alagille-Watson-Syndrom durch JAG1-Gen-Punktmutationen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "261629",
+      "display" : "Alagille-Watson-Syndrom durch NOTCH2-Gen-Punktmutationen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "564",
+      "display" : "Dysencephalia splanchnocystica"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1396",
+      "display" : "OBSOLET: Zerebro-reno-digitales Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2063",
+      "display" : "SGFLD-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "97548",
+      "display" : "Isomerismus des rechten Vorhofanhangs"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "689829",
+      "display" : "Mikrophthalmie-motorische Entwicklungsverzögerung-Sprachverzögerung-Hirnanomalien-Zwerchfellhernie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "556955",
+      "display" : "Pankreasagenesie-Holoprosenzephalie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "244283",
+      "display" : "BASM-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98043",
+      "display" : "Zwerchfell- und Bauchwandfehlbildung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108977",
+      "display" : "Zwerchfell- und Bauchwandfehlbildung, nicht-syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2140",
+      "display" : "CDH"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "660",
+      "display" : "Omphalozele"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "695032",
+      "display" : "Große Omphalozele"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "695038",
+      "display" : "Omphalozele minor"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2368",
+      "display" : "Laparoschisis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "490",
+      "display" : "Zyste, omphalomesenterische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "697986",
+      "display" : "CPE"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "108979",
+      "display" : "Zwerchfell- und Bauchwandfehlbildung, syndromale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "496693",
+      "display" : "Gershoni-Baruch-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "280",
+      "display" : "Chromosom 4p- Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "85291",
+      "display" : "Wittwer-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98788",
+      "display" : "Intelligenzminderung - Dysmorphien - intrauterine Wachstumsretardierung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "199",
+      "display" : "Brachmann-de Lange-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "287",
+      "display" : "EDS, klassisches"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "230845",
+      "display" : "COL1A1-cEDS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "75501",
+      "display" : "OBSOLET: EDS X"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90309",
+      "display" : "OBSOLET: EDS I"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90318",
+      "display" : "OBSOLET: EDS II"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "373",
+      "display" : "Dysplasie-Gigantismus-Syndrom, X-chromosomales (DGSX)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1335",
+      "display" : "Cantrell-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2059",
+      "display" : "Zwerchfellhernie-Gesichtsdysmorphien-distale Gliedmaßenanomalien-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2141",
+      "display" : "Froster-Huch-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2143",
+      "display" : "DBS/FOAR-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2369",
+      "display" : "Body-Stalk-Anomalie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2470",
+      "display" : "Anophthalmie-Lungenhypoplasie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "91129",
+      "display" : "Anophthalmie-Herz- und Lungenanomalien-Intelligenzminderung-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2736",
+      "display" : "Czeizel-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2847",
+      "display" : "Perikard- und Zwerchfell-Defekt"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3164",
+      "display" : "Omphalozele-Syndrom Typ Shprintzen-Goldberg"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "209",
+      "display" : "Cutis laxa"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2078",
+      "display" : "Geroderma osteodysplastica"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2962",
+      "display" : "Cutis laxa - Hornhauttrübung - Intelligenzminderung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "293633",
+      "display" : "PYCR1-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "35664",
+      "display" : "Delta-1-Pyrrolin-5-Carboxylat-Synthetase-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3134",
+      "display" : "SCARF-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3342",
+      "display" : "ATS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "198",
+      "display" : "Okzipitalhorn-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90348",
+      "display" : "ADCL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90349",
+      "display" : "ARCL1"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90350",
+      "display" : "ARCL2"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "357058",
+      "display" : "ARCL2A"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2834",
+      "display" : "WSS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "357074",
+      "display" : "ARCL2 Typ Debré"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "357064",
+      "display" : "ARCL2, progeroider Typ"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "217335",
+      "display" : "Hohe Stirn-Spärliches Haar-Überdehnbarkeit der Haut-Skoliose-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "221145",
+      "display" : "ARCL1C"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "363705",
+      "display" : "Kranio-fazio-fronto-digitales Syndrom Cantu"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "314718",
+      "display" : "Letales Arteriopathie-Syndrom durch Fibulin-4-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "96170",
+      "display" : "Supernumerary der(22)-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "230839",
+      "display" : "EDS, klassisch-ähnliches, Typ 1"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "280403",
+      "display" : "Syndrom der Omphalozele mit Gesichtsdysmorphien, familiäre Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "314432",
+      "display" : "Spieghel-Hernie-Kryptorchismus-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "480528",
+      "display" : "Letale Hydranenzephalie-Zwerchfellhernie-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168803",
+      "display" : "Peritonealtumor, primärer"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "676030",
+      "display" : "Peritonealtumor, benigner primärer"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "71274",
+      "display" : "DPL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "676033",
+      "display" : "Gut differenzierter papillärer Mesotheltumor des Peritoneums"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "675976",
+      "display" : "Adenomatoider Tumor des Peritoneums"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168816",
+      "display" : "Inklusionszyste, multilokuläre peritoneale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168807",
+      "display" : "Peritonealtumor, maligner primärer"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "26790",
+      "display" : "Adenomuzinose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "83469",
+      "display" : "DSRCT"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168811",
+      "display" : "Mesotheliom, malignes primäres"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168829",
+      "display" : "Oberflächenkarzinom, seröses papilliäres"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "398980",
+      "display" : "OBSOLET: PPSPC"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "676036",
+      "display" : "Peritonealmesotheliom in situ"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "238593",
+      "display" : "Lipodystrophie, isolierte mesenterische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "293208",
+      "display" : "Dunbar-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "306553",
+      "display" : "Spherulozytose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "313800",
+      "display" : "ROSAH-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "438274",
+      "display" : "Mahvash-Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "696175",
+      "display" : "Abdominelles Cocoon-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "449400",
+      "display" : "IgG4-assoziierte Aortitis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "622099",
+      "display" : "SMAS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "165961",
+      "display" : "OBSOLET: Myiasis, subkutane"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "166305",
+      "display" : "OBSOLET: Krämpfe, beninge infantile, assoziiert mit milder Gastroenteritis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1664",
+      "display" : "OBSOLET: Syndrom der embryonalen Disorganisation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "166457",
+      "display" : "OBSOLET: Limbische Enzephalitis, nicht-paraneoplastische, weitere Formen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1680",
+      "display" : "OBSOLET: Little-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168486",
+      "display" : "OBSOLET: CLN10"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168491",
+      "display" : "OBSOLET: Jansky-Bielschowsky-Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "169615",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Pubertas praecox, zentrale, idiopathische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "169618",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Pubertas praecox, zentrale, sekundäre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "171201",
+      "display" : "OBSOLET: Anorektale Fehlbildung, hohe Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "171208",
+      "display" : "OBSOLET: Anorektale Fehlbildung, intermediäre Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "171215",
+      "display" : "OBSOLET: Anorektale Fehlbildung, tiefe Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "171676",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Periventrikuläre Leukomalazie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "172973",
+      "display" : "OBSOLET: Kongenitale Myopathie mit Protein-Akkumulation"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "172979",
+      "display" : "OBSOLET: Kongenitale Myopathie mit zentralständigen Kernen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "172982",
+      "display" : "OBSOLET: Kongenitale Myopathie mit Kalibervariationen der Muskelfasern"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "172985",
+      "display" : "OBSOLET: Kongenitale Myopathie mit Vakuolen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1739",
+      "display" : "OBSOLET: Trisomie 4q"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1765",
+      "display" : "OBSOLET: Dyschondrosteose-Nephritis-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "178330",
+      "display" : "OBSOLET: Heinz-Körper-Anämie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "178493",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Makulopathie, myopische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1789",
+      "display" : "OBSOLET: Van Biervliet-Hendrickx-van Ertbruggen-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1800",
+      "display" : "OBSOLET: Bazopoulou-Kyrkanidou-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180118",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Uterus arcuatus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180284",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Tumor der Brust, beninger duktaler"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "181425",
+      "display" : "OBSOLET: Hypertriglyceridämie, Major-Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1819",
+      "display" : "OBSOLET: Skelettdysplasie, epimetaphysäre dominante"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "182073",
+      "display" : "OBSOLET: Syndromale neurometabolische Krankheit mit nicht X-chromosomaler Intelligenzminderung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "182076",
+      "display" : "OBSOLET: Syndromale neurometabolische Krankheit mit X-chromosomaler Intelligenzminderung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "182214",
+      "display" : "OBSOLET: Seltene inflammatorische Augenkrankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1823",
+      "display" : "OBSOLET: Dysplasie, epiphysäre lokalisierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "183598",
+      "display" : "OBSOLET: Seltene Krankheiten des palpebralen, lakrimalen und konjunktivalen Systems, genetisch bedingt"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "183601",
+      "display" : "OBSOLET: Refraktionsanomalie, genetisch bedingte, seltene"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "183604",
+      "display" : "OBSOLET: Glaukom, genetisch bedingtes, seltenes"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "183672",
+      "display" : "OBSOLET: CVID durch TNFR-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "183716",
+      "display" : "OBSOLET: Sonstiges komplexes Syndrom mit primärem Immundefekt"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1844",
+      "display" : "OBSOLET: Skelettdysplasie Typ Azouz"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1849",
+      "display" : "OBSOLET: Ureterabgangstenose - polyzystische Nierendegeneration"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1863",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Fehlgeformtes Kniescheibengleitlager"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "189424",
+      "display" : "OBSOLET: Cushing-Syndrom, ACTH-unabhängiges, durch bilaterale Nebennierenrindenhyperplasie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "194",
+      "display" : "OBSOLET: Kolobom des Auges"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "1983",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Chronische Erschöpfung - Immundysfunktion"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2033",
+      "display" : "OBSOLET: Muskelfibrose, multifokale, mit Gefässverschluss"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2054",
+      "display" : "OBSOLET: Osteochondritis der Tarsal-/Metatarsalknochen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "206",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Crohn-Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "206473",
+      "display" : "OBSOLET: Borderline-Tumor des Ovarialepithels"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "206606",
+      "display" : "OBSOLET: Muskelerschöpfung und/oder Muskelschmerz, sonstige Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "206610",
+      "display" : "OBSOLET: Muskelerschöpfung und/oder Muskelschmerz, chronische Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "206616",
+      "display" : "OBSOLET: Neuropathie, metabolische, erworbene"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "206619",
+      "display" : "OBSOLET: Neuropathie, toxische und/oder iatrogene"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "206659",
+      "display" : "OBSOLET: Nichtdystrophe Myopathien mit Kollagen-6-Anomalie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "206713",
+      "display" : "OBSOLET: Muskelatrophie, distale spinale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "206979",
+      "display" : "OBSOLET: Myositis, granulomatöse"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "206985",
+      "display" : "OBSOLET: Myopathie, durch Pharmaka oder Toxine induziert"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "207003",
+      "display" : "OBSOLET: Myopathie, endokrine"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "207006",
+      "display" : "OBSOLET: Amyloidmyopathie, erworbene"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "207009",
+      "display" : "OBSOLET: Stäbchenkörpermyopathie, erworbene"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "208600",
+      "display" : "OBSOLET: Fibroelastom, kardiales papilläres"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "208981",
+      "display" : "OBSOLET: Polyradikuloneuropathie mit assoziierter IgG/IgM/IgA monoklonaler Gammopathie ohne bekannte Antikörper"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "209893",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: TBG-Mangel, kongenitaler"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2099",
+      "display" : "OBSOLET: Gris-Blankenship-Peterson-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "209989",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Nicht-papilläres Transitionalzellkarzinom der Harnblase,"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "210592",
+      "display" : "OBSOLET: Riesenhämangiom, infantiles"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2112",
+      "display" : "OBSOLET: Follikuläres Hamartom - Alopezie - zystische Fibrose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2120",
+      "display" : "OBSOLET: Heckenlively-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2129",
+      "display" : "OBSOLET: HIPO-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "213517",
+      "display" : "OBSOLET: Ovarialtumor, familiärer maligner"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "213574",
+      "display" : "OBSOLET: Seltene Varianten des Adenokarzinoms des Corpus uteri"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2156",
+      "display" : "OBSOLET: Wiedemann-Oldigs-Oppermann-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2161",
+      "display" : "OBSOLET: Holocardius amorphus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "217031",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Adipositas durch MC3R-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "217601",
+      "display" : "OBSOLET: Hypertrophe Kardiomyopathie durch intensives athletisches Training"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2190",
+      "display" : "OBSOLET: Hydronephrose, kongenitale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2194",
+      "display" : "OBSOLET: Anti-HLA-Hyperimmunisierung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "221106",
+      "display" : "OBSOLET: Myokymie, isolierte, des Gesichts"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2227",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Hypodontie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "225",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Diabetes, mitochondrialer"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "226310",
+      "display" : "OBSOLET: Hypothyreose, periphere"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2267",
+      "display" : "OBSOLET: Sidransky-Feinstein-Goodman-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "227786",
+      "display" : "OBSOLET: Retinopathie, gefleckte, hereditäre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "228357",
+      "display" : "OBSOLET: CLN9-Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2284",
+      "display" : "OBSOLET: T-Zell-Immundefekt, primäre Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2292",
+      "display" : "OBSOLET: Kongenitale Verkrümmung der Röhrenknochen-Kleinwuchs-Dolichomakrozephalie-okulärer Hypertelorismus-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2335",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Keratokonus, isolierter"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "235835",
+      "display" : "OBSOLET: Gefäßknochensyndrom, kongenitales, mit übermässigem Wachstum der Extremitäten"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "235838",
+      "display" : "OBSOLET: Gefäßknochensyndrom, kongenitales, mit vermindertem Wachstum der Extremitäten"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "238",
+      "display" : "OBSOLET: Verdoppelung, gastrointestinale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "238510",
+      "display" : "OBSOLET: Lymphoproliferatives Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "238616",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Alzheimer-Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "238691",
+      "display" : "OBSOLET: Hämangiom, hepatisches, kongenitales"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "238755",
+      "display" : "OBSOLET: LGMD1H"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "240266",
+      "display" : "OBSOLET: Zell-Histiozytose, systemische (nicht Langerhans)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "243377",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Insulin-abhängiger Diabetes mellitus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "243761",
+      "display" : "NICHT SELTENE KRANKHEIT IN EUROPA: Hypertension, essentielle"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2452",
+      "display" : "OBSOLET: Vaskuläre Fehllage"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2458",
+      "display" : "OBSOLET: Opitz-Reynolds-Fitzgerald-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2474",
+      "display" : "OBSOLET: Mclain-Debakian-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "247871",
+      "display" : "OBSOLET: Vitiligo-assoziierte autoimmune Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "248305",
+      "display" : "OBSOLET: Hämolytische Anämie durch Glycerinaldehyd-3-Phosphat-Dehydrogenase-Mangel"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2507",
+      "display" : "OBSOLET: Mickleson-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "250908",
+      "display" : "Seltene Tumorkrankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98057",
+      "display" : "Tumor, seltener"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3399",
+      "display" : "Keimzelltumor"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "363579",
+      "display" : "Keimzelltumor, extragonadaler"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99913",
+      "display" : "Keimzelltumor, nicht-dysgerminomatöser"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "876",
+      "display" : "Tumor des Sinus endodermalis"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "252006",
+      "display" : "Dottersacktumor, intrakranieller"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "883",
+      "display" : "Teratom, extragonadales"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "141077",
+      "display" : "Epignathus"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "141107",
+      "display" : "Teratom, nasopharyngeales"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "252018",
+      "display" : "Teratom des Zentralnervensystems"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "494421",
+      "display" : "Sakrokokzygeales Teratom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99926",
+      "display" : "Schwangerschafts-Chorionkarzinom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180226",
+      "display" : "Embryonales Karzinom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "48736",
+      "display" : "Embryonalkarzinom des Zentralnervensystems"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "289362",
+      "display" : "Embryonales Karzinom außerhalb des ZNS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180229",
+      "display" : "Polyembryom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "180234",
+      "display" : "Keimzelltumor, gemischter"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "252021",
+      "display" : "Gemischter Keimzelltumor des Zentralnervensystems"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "314613",
+      "display" : "GTS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "182127",
+      "display" : "Germinom, extragonadales"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "91352",
+      "display" : "Germinom des Zentralnervensystems"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "251995",
+      "display" : "Primärer Keimzelltumor des ZNS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "252015",
+      "display" : "Chorionkarzinom des Zentralnervensystems"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "363582",
+      "display" : "Keimzelltumor, gonadaler"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "35807",
+      "display" : "Keimzelltumor, maligner ovarieller"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99912",
+      "display" : "Dysgerminom, ovarielles"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "206538",
+      "display" : "Nicht-dysgerminomatöser Keimzellkrebs des Ovars"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "289356",
+      "display" : "NGCO"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "68347",
+      "display" : "Tumor des hämatopoetischen und lymphoiden Gewebes"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "125",
+      "display" : "BS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98292",
+      "display" : "Mastozytose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2467",
+      "display" : "Mastozytose, systemische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98848",
+      "display" : "Indolente systemische Mastozytose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98849",
+      "display" : "SM-AHN"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98850",
+      "display" : "Mastzell-Leukämie, agressive"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "158793",
+      "display" : "OBSOLET: Mastozytose, lymphoadenopathische, mit Eosinophilie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98851",
+      "display" : "Mastzell-Leukämie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "158796",
+      "display" : "OBSOLET: Mastzellleukämie, klassische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "158799",
+      "display" : "OBSOLET: Mastzellleukämie, aleukämische Variante"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "566393",
+      "display" : "Akute MCL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "566396",
+      "display" : "Chronische MCL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "158775",
+      "display" : "Schwelende systemische Mastozytose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "158778",
+      "display" : "Mastozytose des Knochenmarks, isolierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "66646",
+      "display" : "Mastozytose, kutane"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "79455",
+      "display" : "Mastozytom, multiples"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "79456",
+      "display" : "Diffuse kutane Mastozytose (DCM)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "280785",
+      "display" : "DCM, bullöse"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "280794",
+      "display" : "DCM, pseudoxanthomatöse"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "79457",
+      "display" : "Mastozytose, kutane makulopapuläre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "158766",
+      "display" : "Urtikaria pigmentosa, typische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "158769",
+      "display" : "Urtikaria pigmentosa, plaqueförmige"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "158772",
+      "display" : "Urtikaria pigmentosa, noduläre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "90389",
+      "display" : "Teleangiectasia macularis eruptiva perstans"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "66661",
+      "display" : "Mastzellsarkom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "66662",
+      "display" : "Mastozytom, extrakutanes"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "171895",
+      "display" : "Myeloische Hämopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "519",
+      "display" : "AML"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86845",
+      "display" : "AML mit Myelodysplasie-assoziierten Veränderungen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86846",
+      "display" : "Sekundäre AML"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "102379",
+      "display" : "AML und MDS durch alkylierende Agenzien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "102381",
+      "display" : "AML und MDS durch Topoisomerase Typ II-Inhibitor"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86851",
+      "display" : "Akute Hybrid-Leukämie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "530995",
+      "display" : "MPAL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "589534",
+      "display" : "MPAL mit t(9;22)(q34.1;q11.2); BCR-ABL1"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "589595",
+      "display" : "MPAL mit t(v;11q23.3); KMT2A-Rearrangement"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98836",
+      "display" : "Leukämie, akute bilineare"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98837",
+      "display" : "Leukämie, akute biphänotypische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98835",
+      "display" : "Minimal differenzierte akute myeloische Leukämie, FAB M0"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98277",
+      "display" : "AML mit rekurrenter genetischer Anomalie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "520",
+      "display" : "AML mit t(15;17)(q22;q12);(PML/RARalpha) und Varianten"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98829",
+      "display" : "AML mit anormalen Eosinophilen und inv(16)(p13q22) oder t(16;16)(p13;q22)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98831",
+      "display" : "AML mit 11q23-Anomalien"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "102724",
+      "display" : "AML mit Translokation t(8;21)(q22;q22)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "319480",
+      "display" : "AML mit somatischen CEBPA-Genmutationen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "370026",
+      "display" : "AML mit Translokation t(8;16)(p11;p13)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "402014",
+      "display" : "AML mit t(6;9)(p23;q34)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "402017",
+      "display" : "AML mit t(9;11)(p22;q23)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "402020",
+      "display" : "AML mit inv3(p21;q26.2) oder t(3;3)(p21;q26.2)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "402023",
+      "display" : "Megakaryoblastische AML mit t(1;22)(p13;q13)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "402026",
+      "display" : "AML mit somatischen NPM1-Genmutationen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "585867",
+      "display" : "Akute myeloblastische Leukämie mit t(9;22)(q34.1;q11.2)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "167714",
+      "display" : "AML, unklassifizierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "514",
+      "display" : "AML-M5"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "318",
+      "display" : "AML-M6"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "518",
+      "display" : "AMKL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "329469",
+      "display" : "Akute Megakaryoblasten-Leukämie bei Kindern ohne Trisomie 21"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99887",
+      "display" : "Akute Megakaryoblasten-Leukämie bei Kindern mit Trisomie 21"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "662934",
+      "display" : "AMKL, adulte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86843",
+      "display" : "Akute Myelodysplasie mit Myelofibrose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86849",
+      "display" : "Leukämie, akute basophile"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86850",
+      "display" : "Chlorom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98832",
+      "display" : "AML M0"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98833",
+      "display" : "AML M1"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98834",
+      "display" : "AML M2"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "517",
+      "display" : "AML-M4"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "319465",
+      "display" : "AML, familiäre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "52688",
+      "display" : "Myelodysplastische Syndrome"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "75564",
+      "display" : "AISA"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86836",
+      "display" : "Zytopenie, refraktäre mit multilineärer Dysplasie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98826",
+      "display" : "Anämie, refraktäre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98827",
+      "display" : "Myelodysplastisches Syndrom, nicht-klassifizierbares"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "508542",
+      "display" : "MYSM1-Defizienz"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86839",
+      "display" : "MDS mit überzähligen Blasten"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "100019",
+      "display" : "Anämie, refraktäre, mit Blastenexzess-1"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "100020",
+      "display" : "Anämie, refraktäre, mit Blastenexzess-2"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86841",
+      "display" : "5q-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168960",
+      "display" : "RAEB-t"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "495930",
+      "display" : "Myelodysplasie- und Leukämiesyndrom mit Monosomie 7"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98274",
+      "display" : "MPD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "488280",
+      "display" : "Dup(14)q(32)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3318",
+      "display" : "ET"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "225968",
+      "display" : "OBSOLET: Thrombozythämie, essenzielle, familiäre Form"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "521",
+      "display" : "CML"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "824",
+      "display" : "Agnogenische myeloide Metaplasie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "729",
+      "display" : "Erythrozytose, erworbene primäre"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86829",
+      "display" : "Leukämie, chronische neutrophile"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86830",
+      "display" : "CMPD-U"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168940",
+      "display" : "Leukämie, chronische eosinophile"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168956",
+      "display" : "Hypereosinophile Syndrome"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "314962",
+      "display" : "HES, sekundäres"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "314970",
+      "display" : "HES, lymphoides"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3260",
+      "display" : "Hypereosinophiles Syndrom, idiopathisches"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "314950",
+      "display" : "HES, primäres"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "420611",
+      "display" : "TMD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "480851",
+      "display" : "Hereditäre Thrombozytopenie mit früh-beginnender Myelofibrose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "675775",
+      "display" : "Schwere kongenitale Myelofibrose-Panzytopenie-Intelligenzminderung-neurologische und ophthalmische Anomalien-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98275",
+      "display" : "Myeloproliferative/Myelodysplastische Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86834",
+      "display" : "JMML"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98823",
+      "display" : "CMML"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98824",
+      "display" : "Leukämie, chronische myeloische, atypische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98825",
+      "display" : "Myeloproliferativen/Myelodysplastischen Krankheiten, nicht-klassifizierbare Mischformen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168943",
+      "display" : "Myeloische/lymphatische Neoplasie mit assoziierter Eosinophilie und Veränderungen von PDGFRA, PDGFRB oder JAK2"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168947",
+      "display" : "Myeloische/lymphatische Neoplasie mit assoziiertem PDGFRA-Gen-Rearrangement"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168950",
+      "display" : "Myeloische/lymphatische Neoplasie mit assoziiertem PDGFRB-Gen-Rearrangement"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "168953",
+      "display" : "8p11-myeloproliferatives Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "589542",
+      "display" : "Myeloische/lymphatische Neoplasie mit PCM1-JAK2"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "171898",
+      "display" : "Lymphoide Hämopathie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "3261",
+      "display" : "ALPS"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98282",
+      "display" : "Plasmazell-Tumor"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "2905",
+      "display" : "Crow-Fukase-Syndrom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "29073",
+      "display" : "Kahler-Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "85443",
+      "display" : "Leichtkettenamyloidose"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "102069",
+      "display" : "OBSOLET: Amyloidose, cholestatische hepatische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "314701",
+      "display" : "AL-Amyloidose, systemische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "314709",
+      "display" : "AL-Amyloidose, lokalisierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86855",
+      "display" : "Plasmozytom, solitäres"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "100021",
+      "display" : "Plasmozytom, primäres, des Knochens"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "100022",
+      "display" : "Plasmozytom, extramedulläres (Weichteil-)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86861",
+      "display" : "Immunoglobulin-Speicherkrankheit, monoklonale nichtamyloide"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93556",
+      "display" : "HCDD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93557",
+      "display" : "LHCDD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "93558",
+      "display" : "LCDD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86864",
+      "display" : "HCD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "100024",
+      "display" : "Mu-HCD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "100025",
+      "display" : "Alpha-HCD"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "100026",
+      "display" : "Franklin-Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "103915",
+      "display" : "OBSOLET: IPSID"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "454714",
+      "display" : "PCL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98287",
+      "display" : "Histiozytischer und dendritischer Zell-Tumor"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98288",
+      "display" : "Makrophagen- oder histiozytischer Tumor"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86896",
+      "display" : "Sarkom, histiozytäres"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98289",
+      "display" : "Dendritischer Zell-Tumor"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "389",
+      "display" : "Histiozytose X"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "264724",
+      "display" : "OBSOLET: Histiozytose X der Kindheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "264750",
+      "display" : "OBSOLET: Histiozytose X des Erwachsenen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "264955",
+      "display" : "OBSOLET: Histiozytose X des Kindes und Erwachsenen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "687733",
+      "display" : "Histiozytose X, pulmonale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "687741",
+      "display" : "Histiozytose X, multisystemische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "687738",
+      "display" : "Histiozytose X, monosystemische"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "687730",
+      "display" : "Histiozytose X, unifokale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99870",
+      "display" : "OBSOLET: Langerhans-Zell-Histiozytose, akute und disseminierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99871",
+      "display" : "OBSOLET: Langerhans-Zell-Histiozytose, chronische und lokalisierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99872",
+      "display" : "OBSOLET: Langerhans-Zell-Histiozytose, kongenitale"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99873",
+      "display" : "OBSOLET: Granulom, eosinophiles multifokales"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99874",
+      "display" : "OBSOLET: Pulmonale Histiozytose X"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86897",
+      "display" : "Langerhans-Zell-Sarkom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86900",
+      "display" : "Interdigitierendes Sarkom der dendritischen Zellen"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86903",
+      "display" : "Dendritisches Zell-Sarkom, andernorts nicht klassifiziert"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "158019",
+      "display" : "Indeterminante dendritische Zellneubildung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98290",
+      "display" : "Immundefekt mit assoziierter lymphoproliferativer Krankheit"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "70568",
+      "display" : "Posttransplantations- Lymphoproliferativen Erkrankung (PTLD)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86904",
+      "display" : "Lymphoproliferative Krankheit, MTX-assoziierte"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98291",
+      "display" : "Lymphoproliferative Krankheit mit assoziiertem primären Imundefekt"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "675628",
+      "display" : "INFLTR8"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "223735",
+      "display" : "Lymphom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "547",
+      "display" : "NHL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "513",
+      "display" : "ALL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99860",
+      "display" : "B-ALL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "585877",
+      "display" : "B-lymphoblastische Leukämie/Lymphom mit rekurrenter genetischer Anomalie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "641375",
+      "display" : "B-lymphoblastische Leukämie/Lymphom mit t(17;19)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "585909",
+      "display" : "B-ALL mit t(9;22)(q34.1;q11.2)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "585918",
+      "display" : "B-lymphoblastische Leukämie/Lymphom mit t(v;11q23); MLL-Rearrangement"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "585929",
+      "display" : "B-lymphoblastische Leukämie/Lymphom mit t(12;21)(p13.2;q22.1); ETV6-RUNX1"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "585936",
+      "display" : "B-lymphoblastische Leukämie/Lymphom mit Hyperdiploidie"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "585942",
+      "display" : "Hypodiploide ALL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "585948",
+      "display" : "B-lymphoblastische Leukämie/Lymphom mit t(5;14)(q31;q32); IL3-IGH"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "585956",
+      "display" : "B-lymphoblastische Leukämie/Lymphom mit t(1;19)(q23;p13.3); TCF3-PBX1"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "641372",
+      "display" : "B-lymphoblastische Leukämie/Lymphom mit t(7;9)(q11.2;p13.2)"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "99861",
+      "display" : "T-ALL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "171915",
+      "display" : "B-Zell-NHL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "300842",
+      "display" : "Indolentes B-Zell NHL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "545",
+      "display" : "Lymphom, follikuläres"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "33226",
+      "display" : "Makroglobulinämie Waldenström"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "58017",
+      "display" : "HCL-C"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "67038",
+      "display" : "B-CLL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "178557",
+      "display" : "Primär kutanes B-Zell-Lymphom, indolentes"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "178536",
+      "display" : "PCMZL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "178540",
+      "display" : "PCFCL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "300878",
+      "display" : "HCL-v"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "300912",
+      "display" : "Marginalzonenlymphom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "52417",
+      "display" : "Lymphom des mukosa-assoziierten lymphatischen Gewebes"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86854",
+      "display" : "SMZL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86867",
+      "display" : "NMZL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "300869",
+      "display" : "SDRPL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "443159",
+      "display" : "Lymphoplasmozytisches Lymphom ohne IgM-Produktion"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "300846",
+      "display" : "Aggressives B-Zell NHL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "543",
+      "display" : "Burkitt-Lymphom"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "544",
+      "display" : "DLBCL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86869",
+      "display" : "LYG"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98838",
+      "display" : "Großzelliges Lymphom des Mediastinums"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "98839",
+      "display" : "Angioendotheliomatose, maligne"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "289661",
+      "display" : "EBV-positives DLBCL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "300849",
+      "display" : "Primäres DLBCL des Zentralnervensystems"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "300857",
+      "display" : "THRLBCL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "300888",
+      "display" : "DLBCL bei chronischer Entzündung"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "364043",
+      "display" : "ALK+ LBCL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "695631",
+      "display" : "PVLR"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "48686",
+      "display" : "PEL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "52416",
+      "display" : "MCL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86852",
+      "display" : "B-PLL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "178554",
+      "display" : "Primär kutanes B-Zell-Lymphom, aggressives"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "178544",
+      "display" : "B-Zell-Lymphom, diffuses großzelliges, primär kutanes, vom leg Typ"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "289666",
+      "display" : "PBL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "480541",
+      "display" : "Hochmalignes B-Zell-Lymphom mit Rearrangement von MYC und/oder BCL2 und/oder BCL6"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "171918",
+      "display" : "T-Zell-NHL"
+    },
+    {
+      "system" : "http://www.orpha.net",
+      "code" : "86870",
+      "display" : "BPDCN"
+    }]
+  }
+},
+  "error" : ""
+}
+-------------------------------------------------------------------------------------
+{"hierarchical" : false, "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet", "version": "2027.0.0-ballot", "parameters" : {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+  },
+  {
+    "name" : "system-version",
+    "valueCanonical" : "http://hl7.org/fhir/encounter-status|4.0.1"
+  },
+  {
+    "name" : "system-version",
+    "valueCanonical" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"
+  },
+  {
+    "name" : "system-version",
+    "valueCanonical" : "urn:iso:std:iso:11073:10101|2024-12-05"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "de"
+  },
+  {
+    "name" : "_limit",
+    "valueInteger" : 10000
+  },
+  {
+    "name" : "_incomplete",
+    "valueBoolean" : true
+  },
+  {
+    "name" : "count",
+    "valueInteger" : 1000
+  },
+  {
+    "name" : "offset",
+    "valueInteger" : 0
+  },
+  {
+    "name" : "excludeNested",
+    "valueBoolean" : true
+  }]
+}}####
+e: {
+  "source" : localhost,
+  "valueSet" : {
+  "resourceType" : "ValueSet",
+  "meta" : {
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+      "valueCode" : "CC-BY-4.0"
+    },
+    {
+      "extension" : [{
+        "url" : "packageId",
+        "valueId" : "de.medizininformatikinitiative.kerndatensatz.base"
+      },
+      {
+        "url" : "version",
+        "valueString" : "2027.0.0-ballot"
+      },
+      {
+        "url" : "uri",
+        "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-base"
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+    }],
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-shareablevalueset",
+    "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"]
+  },
+  "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_VS_Diagnose_Orphanet",
+  "title" : "MII VS Diagnose Orphanet",
+  "status" : "active",
+  "experimental" : true,
+  "date" : "2026-09-01",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "DE",
+      "display" : "Germany"
+    }]
+  }],
+  "expansion" : {
+    "identifier" : "urn:uuid:8b17facb-88d6-49bc-aafd-d0b28e4f603b",
+    "timestamp" : "2026-12-14T10:02:25.247Z",
     "offset" : 0,
     "parameter" : [{
       "name" : "excludeNested",
-      "valueBoolean" : false
+      "valueBoolean" : true
     },
     {
-      "name" : "includeDefinition",
-      "valueBoolean" : false
+      "name" : "warning-experimental",
+      "valueUri" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet|2027.0.0-ballot"
     },
     {
       "name" : "offset",

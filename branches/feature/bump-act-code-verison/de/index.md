@@ -16,7 +16,7 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatens
 
 | | |
 | :--- | :--- |
-| Datum | 2026-12-14T10:12:02+00:00 |
+| Datum | 2026-12-14T10:25:55+00:00 |
 | Version | 2027.0.0-ballot |
 | Status | draft |
 | Realm | DE |

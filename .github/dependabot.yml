@@ -1,0 +1,26 @@
+# Dependabot: weekly update pull requests for the GitHub Actions used in
+# .github/workflows/, against this module's integration branch.
+# Dependabot does not understand FHIR packages, the IG Publisher jar or the IG
+# template. The root package.json is a FHIR package manifest, not an npm one,
+# so there is no npm entry: its dependencies do not exist on npmjs.
+#
+# target-branch names the branch pull requests go to in this module. It is
+# mandatory for modules that use mii-kds-module-template: Dependabot and the
+# template's sync jobs both open their pull requests there.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+    target-branch: main
+    groups:
+      # Pins of the module template's reusable workflows and actions get their
+      # own pull request, so the template's release notes are not buried in a
+      # batch of third-party updates.
+      mii-kds-module-template:
+        patterns: ["medizininformatik-initiative/mii-kds-module-template*"]
+      actions:
+        patterns: ["*"]
+        exclude-patterns: ["medizininformatik-initiative/mii-kds-module-template*"]

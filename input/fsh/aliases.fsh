@@ -17,7 +17,7 @@ Alias: $data-absent-reason                = http://terminology.hl7.org/CodeSyste
 
 // CodeSystems mit konkreter Versionsangabe
 Alias: $loinc-with-version                = http://loinc.org|2.83
-Alias: $sct-with-version                  = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701
+Alias: $sct-with-version                  = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
 Alias: $icd-10-gm-with-version            = http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026
 Alias: $mdc-with-version                  = urn:iso:std:iso:11073:10101|2024-12-05
 Alias: $observation-category-with-version = http://terminology.hl7.org/CodeSystem/observation-category|2.0.0

@@ -7,5 +7,5 @@ Usage: #example
 * language = #de
 * status = #active
 * manufacturer = "Medtronic"
-* type.coding = $sct-with-version#72506001 "Implantable defibrillator"
+* type.coding = $sct-with-version#72506001 "Implantierbarer Defibrillator"
 * patient.display = "Beispielpatient"

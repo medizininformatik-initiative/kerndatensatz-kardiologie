@@ -14,4 +14,4 @@ Usage: #example
 * performer.display = "Beispielkardiologe"
 * valueInteger = 3
 * component[Grund].code.coding = $sct-with-version#406524005 "Reason for visit diagnosis"
-* component[Grund].valueCodeableConcept = $sct-with-version#84114007 "Heart failure"
+* component[Grund].valueCodeableConcept = $sct-with-version#84114007 "Herzversagen"

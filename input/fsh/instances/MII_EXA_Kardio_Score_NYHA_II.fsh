@@ -17,5 +17,5 @@ Description: "Beispielhafte Instanz zur Dokumentation der NYHA-Klassifikation be
 * effectiveDateTime = "2024-11-12T14:23:00+01:00"
 * issued = "2024-11-12T15:00:00+01:00"
 * performer[0] = Reference(mii-exa-kardio-rolle-kardiologe)
-* valueCodeableConcept = $sct-with-version#421704003 "New York Heart Association Classification - Class II"
+* valueCodeableConcept = $sct-with-version#421704003 "NYHA (New York Heart Association)-Klasse II"
 * note.text = "Patient berichtet über leichte Einschränkungen bei moderater körperlicher Aktivität. Keine Beschwerden in Ruhe."

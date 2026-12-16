@@ -13,7 +13,7 @@ Usage: #example
 // --------------------------------------
 // CODE (ICD10-GM & SNOMED)
 * code.coding[icd10-gm] = $icd-10-gm-with-version#I21.9 "Akuter Myokardinfarkt, nicht näher bezeichnet"
-* code.coding[sct] = $sct-with-version#22298006 "Myocardial infarction"
+* code.coding[sct] = $sct-with-version#22298006 "Myokardinfarkt"
 
 // --------------------------------------
 // SUBJECT (Patientenreferenz)

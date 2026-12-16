@@ -17,7 +17,7 @@ Description: "Profil zur Erfassung der Einstufung der Stadien einer Herzinsuffiz
 * category = $observation-category#survey
 
 * code 1..1 MS
-* code.coding 2..*
+* code.coding 1..*
 * code.coding.system 1.. MS
 * code.coding.version 1.. MS
 * code.coding.code 1.. MS
@@ -26,9 +26,9 @@ Description: "Profil zur Erfassung der Einstufung der Stadien einer Herzinsuffiz
 * code.coding ^slicing.rules = #open
 * code.coding contains 
     sct 1..1 MS and
-    loinc 1..1 MS
-* code.coding[sct] = $sct#762994006 // 420816009 = "New York Heart Association Classification (assessment scale)"
-* code.coding[loinc] = $loinc#93124-6 // 420816009 = "New York Heart Association Classification (assessment scale)"
+    loinc 0..1 MS
+* code.coding[sct] = $sct#762994006 // New York Heart Association Classification class
+* code.coding[loinc] = $loinc#93124-6 // New York Heart Association Functional Classification panel
 
 * subject 1..1 MS
 * subject only Reference(Patient)

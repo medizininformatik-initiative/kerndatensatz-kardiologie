@@ -64,7 +64,7 @@
           ],
           "rules": "open"
         },
-        "min": 2
+        "min": 1
       },
       {
         "id": "Observation.code.coding.system",
@@ -100,7 +100,7 @@
         "id": "Observation.code.coding:loinc",
         "path": "Observation.code.coding",
         "sliceName": "loinc",
-        "min": 1,
+        "min": 0,
         "max": "1",
         "patternCoding": {
           "code": "93124-6",

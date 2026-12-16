@@ -11,7 +11,8 @@ Description: "Beispielhafte Instanz zur Dokumentation der NYHA-Klassifikation be
 * identifier.value = "NYHA-OBS-123456"
 * status = #final
 * code.coding[sct] = $sct-with-version#762994006 "New York Heart Association Classification class"
-* code.coding[loinc] = $loinc-with-version#93124-6 "New York Heart Association Functional Classification panel"
+// TODO: Wenn dieser LOINC-Code verwendet wird, müssen die Ergebnisse in Components, da der LOINC-Code ein Panel ist.
+// * code.coding[loinc] = $loinc-with-version#93124-6 "New York Heart Association Functional Classification panel"
 * subject = Reference(Beispielpatient)
 * encounter = Reference(Beispielfall)
 * effectiveDateTime = "2024-11-12T14:23:00+01:00"

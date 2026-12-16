@@ -1,9 +1,9 @@
 -------------------------------------------------------------------------------------
-{"hierarchical" : false, "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/mii-vs-prozedur-ops", "version": "2027.0.0-ballot", "parameters" : {
+{"hierarchical" : false, "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/mii-vs-prozedur-ops", "version": "2027.0.0", "parameters" : {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
-    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
   },
   {
     "name" : "system-version",
@@ -58,7 +58,7 @@ e: {
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -71,7 +71,7 @@ e: {
     "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-publishablevalueset"]
   },
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/mii-vs-prozedur-ops",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Prozedur_OPS",
   "title" : "MII VS Prozedur OPS",
   "status" : "active",
@@ -85,8 +85,8 @@ e: {
     }]
   }],
   "expansion" : {
-    "identifier" : "urn:uuid:3422baf9-beb2-4154-bb1f-f703e840232d",
-    "timestamp" : "2026-12-13T16:40:39.651Z",
+    "identifier" : "urn:uuid:e1e23dff-e4b5-4c97-a76c-33b83c1357de",
+    "timestamp" : "2026-12-16T14:58:39.098Z",
     "offset" : 0,
     "parameter" : [{
       "name" : "excludeNested",
@@ -6129,8 +6129,8 @@ e: {
   "resourceType" : "ValueSet",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:fd7205d5-8187-4113-ac9d-0cf5f69f4c19",
-    "timestamp" : "2026-12-13T16:40:40.794Z",
+    "identifier" : "urn:uuid:25d2ff93-0129-4ec4-bc4d-8df096615119",
+    "timestamp" : "2026-12-16T18:24:12.986Z",
     "total" : 42,
     "offset" : 0,
     "parameter" : [{
@@ -6388,8 +6388,8 @@ e: {
   "resourceType" : "ValueSet",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:e8e13e7e-4b24-4a9f-bc39-8171a7a64db9",
-    "timestamp" : "2026-12-13T16:40:40.810Z",
+    "identifier" : "urn:uuid:25b67123-c275-4f59-be5c-7ac1cc6f9e77",
+    "timestamp" : "2026-12-16T18:24:13.029Z",
     "total" : 53,
     "offset" : 0,
     "parameter" : [{
@@ -6689,7 +6689,7 @@ e: {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
-    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
   },
   {
     "name" : "system-version",
@@ -6716,7 +6716,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/ops' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/ops#5-376 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: Check \"http://fhir.de/CodeSystem/bfarm/ops#5-376\"\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/ops|2026 for http://fhir.de/CodeSystem/bfarm/ops|2026\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: check code in (http://fhir.de/CodeSystem/bfarm/ops) at Coding\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: Code \"5-376\" found in http://fhir.de/CodeSystem/bfarm/ops|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/ops#5-376 (\"undefined\")]\"\n2ms http://fhir.de/ValueSet/bfarm/ops|2026: Check \"http://fhir.de/CodeSystem/bfarm/ops#5-376\"\n2ms http://fhir.de/ValueSet/bfarm/ops|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/ops|2026 for http://fhir.de/CodeSystem/bfarm/ops|2026\n2ms http://fhir.de/ValueSet/bfarm/ops|2026: check code in (http://fhir.de/CodeSystem/bfarm/ops) at Coding\n2ms http://fhir.de/ValueSet/bfarm/ops|2026: Code \"5-376\" found in http://fhir.de/CodeSystem/bfarm/ops|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -6750,7 +6750,7 @@ v: {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
-    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
   },
   {
     "name" : "system-version",
@@ -6811,7 +6811,7 @@ v: {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
-    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
   },
   {
     "name" : "system-version",
@@ -6838,7 +6838,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/ops' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/ops#5-376 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: Check \"http://fhir.de/CodeSystem/bfarm/ops#5-376\"\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/ops|2026 for http://fhir.de/CodeSystem/bfarm/ops|2026\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: check code in (http://fhir.de/CodeSystem/bfarm/ops) at Coding\n2ms http://fhir.de/ValueSet/bfarm/ops|2026: Code \"5-376\" found in http://fhir.de/CodeSystem/bfarm/ops|2026",
+  "diagnostics" : "0ms tx-op\n2ms http://fhir.de/ValueSet/bfarm/ops|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/ops#5-376 (\"undefined\")]\"\n3ms http://fhir.de/ValueSet/bfarm/ops|2026: Check \"http://fhir.de/CodeSystem/bfarm/ops#5-376\"\n3ms http://fhir.de/ValueSet/bfarm/ops|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/ops|2026 for http://fhir.de/CodeSystem/bfarm/ops|2026\n3ms http://fhir.de/ValueSet/bfarm/ops|2026: check code in (http://fhir.de/CodeSystem/bfarm/ops) at Coding\n4ms http://fhir.de/ValueSet/bfarm/ops|2026: Code \"5-376\" found in http://fhir.de/CodeSystem/bfarm/ops|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -6872,7 +6872,7 @@ v: {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
-    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115"
   },
   {
     "name" : "system-version",
@@ -6899,7 +6899,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/ops' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/ops#5-377 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: Check \"http://fhir.de/CodeSystem/bfarm/ops#5-377\"\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/ops|2026 for http://fhir.de/CodeSystem/bfarm/ops|2026\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: check code in (http://fhir.de/CodeSystem/bfarm/ops) at Coding\n1ms http://fhir.de/ValueSet/bfarm/ops|2026: Code \"5-377\" found in http://fhir.de/CodeSystem/bfarm/ops|2026",
+  "diagnostics" : "0ms tx-op\n2ms http://fhir.de/ValueSet/bfarm/ops|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/ops#5-377 (\"undefined\")]\"\n2ms http://fhir.de/ValueSet/bfarm/ops|2026: Check \"http://fhir.de/CodeSystem/bfarm/ops#5-377\"\n2ms http://fhir.de/ValueSet/bfarm/ops|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/ops|2026 for http://fhir.de/CodeSystem/bfarm/ops|2026\n2ms http://fhir.de/ValueSet/bfarm/ops|2026: check code in (http://fhir.de/CodeSystem/bfarm/ops) at Coding\n2ms http://fhir.de/ValueSet/bfarm/ops|2026: Code \"5-377\" found in http://fhir.de/CodeSystem/bfarm/ops|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -6946,8 +6946,8 @@ e: {
   "resourceType" : "ValueSet",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:6c734186-e48f-4556-9915-f581ffe095dc",
-    "timestamp" : "2026-12-13T16:54:17.618Z",
+    "identifier" : "urn:uuid:eb0feb77-18b8-4bdf-b6a3-4423672a506b",
+    "timestamp" : "2026-12-16T18:26:03.240Z",
     "total" : 42,
     "offset" : 0,
     "parameter" : [{

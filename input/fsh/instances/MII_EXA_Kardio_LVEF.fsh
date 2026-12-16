@@ -17,7 +17,7 @@ Usage: #example
 
 * category[vs-cat].coding = $observation-category-with-version#imaging "Imaging"
 
-* code.coding[sct] = $sct-with-version#250908004 "Left ventricular ejection fraction"
+* code.coding[sct] = $sct-with-version#250908004 "Linksventrikuläre Ejektionsfraktion"
 * code.coding[loinc] = $loinc-with-version#10230-1 "Left ventricular ejection fraction"
 * code.text = "Linksventrikuläre Ejektionsfraktion"
 
@@ -37,7 +37,7 @@ Usage: #example
 * bodySite.coding[0] = $sct-with-version#87878005 "Left cardiac ventricular structure"
 * bodySite.text = "Linker Ventrikel"
 
-* method.coding[0] = $sct-with-version#40701008 "Echocardiography"
+* method.coding[0] = $sct-with-version#40701008 "Echokardiographie"
 * method.text = "Echokardiographie"
 
 * device.display = "Philips EPIQ CVx Ultrasound System"

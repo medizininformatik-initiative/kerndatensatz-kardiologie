@@ -11,8 +11,8 @@ Usage: #example
 * extension[durchfuehrungsabsicht].url = "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht"
 * extension[durchfuehrungsabsicht].valueCoding = $sct#262202000 "Therapeutic"
 * status = #completed
-* category.coding[sct] = $sct-with-version#387713003 "Surgical procedure"
-* code.coding[sct] = $sct-with-version#395218007 "Implantation of internal cardiac defibrillator"
+* category.coding[sct] = $sct-with-version#387713003 "Chirurgische Prozedur"
+* code.coding[sct] = $sct-with-version#395218007 "Implantation eines internen Herzdefibrillators"
 * subject = Reference(Beispielpatient)
 * performedDateTime = "2020-04"
 * bodySite = $sct-with-version#80891009 "Heart structure"

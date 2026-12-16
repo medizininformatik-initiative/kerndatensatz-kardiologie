@@ -402,10 +402,10 @@ Usage: #definition
 * item[1].item[0].item[1].item[0].enableWhen[0].answerCoding.display = "Yes"
 * item[1].item[0].item[1].item[0].enableBehavior = #all
 * item[1].item[0].item[1].item[0].repeats = false
-* item[1].item[0].item[1].item[0].answerOption[0].valueCoding = $sct#22298006 "Myocardial infarction"
-* item[1].item[0].item[1].item[0].answerOption[1].valueCoding = $sct#422504002 "Ischemic stroke"
-* item[1].item[0].item[1].item[0].answerOption[2].valueCoding = $sct#274100004 "Cerebral hemorrhage"
-* item[1].item[0].item[1].item[0].answerOption[3].valueCoding = $sct#21454007 "Subarachnoid hemorrhage"
+* item[1].item[0].item[1].item[0].answerOption[0].valueCoding = $sct#22298006 "Myokardinfarkt"
+* item[1].item[0].item[1].item[0].answerOption[1].valueCoding = $sct#422504002 "Ischämischer Schlaganfall"
+* item[1].item[0].item[1].item[0].answerOption[2].valueCoding = $sct#274100004 "Intrazerebrale Blutung"
+* item[1].item[0].item[1].item[0].answerOption[3].valueCoding = $sct#21454007 "Subarachnoidalblutung"
 * item[1].item[0].item[1].item[0].answerOption[4].valueCoding = MII_CS_Kardio_Acribis_Questionnaire_Answer#cerebral_hemorrhage_intracerebral_or_subarachnoid "Hirnblutung (intrazerebral oder subarachnoidal)"
 * item[1].item[0].item[1].item[0].answerOption[5].valueCoding = MII_CS_Kardio_Acribis_Questionnaire_Answer#other_cardiovascular_cause "Andere Herz-Kreislauf bedingte Ursache"
 * item[1].item[0].item[1].item[0].answerOption[6].valueCoding = $v2-0532#ASKU "asked but unknown"
@@ -430,7 +430,7 @@ Usage: #definition
 * item[1].item[0].extension[0].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl"
 * item[1].item[0].extension[0].valueCodeableConcept.coding[0] = http://hl7.org/fhir/questionnaire-item-control#radio-button "Radio Button"
 * item[1].item[0].linkId = "o_2"
-* item[1].item[0].code[0] = $sct#419099009 "Dead"
+* item[1].item[0].code[0] = $sct#419099009 "Tot"
 * item[1].item[0].text = "Ist die Patientin/der Patient verstorben?"
 * item[1].item[0].enableWhen[0].question = "o_1"
 * item[1].item[0].enableWhen[0].operator = #=
@@ -482,7 +482,7 @@ Usage: #definition
 * item[3].item[0].item[0].extension[0].valueCodeableConcept.coding[0].code = #radio-button
 * item[3].item[0].item[0].extension[0].valueCodeableConcept.coding[0].display = "Radio Button"
 * item[3].item[0].item[0].linkId = "o_3"
-* item[3].item[0].item[0].code[0] = $sct#22298006 "Myocardial infarction"
+* item[3].item[0].item[0].code[0] = $sct#22298006 "Myokardinfarkt"
 * item[3].item[0].item[0].text = "Wurde ein Herzinfarkt diagnostiziert?"
 * item[3].item[0].item[0].repeats = false
 * item[3].item[0].item[0].answerOption[0].valueCoding.system = "http://terminology.hl7.org/CodeSystem/v2-0532"
@@ -516,9 +516,9 @@ Usage: #definition
 * item[3].item[1].item[0].item[0].item[0].enableWhen[0].answerCoding.display = "Yes"
 * item[3].item[1].item[0].item[0].item[0].enableBehavior = #all
 * item[3].item[1].item[0].item[0].item[0].repeats = false
-* item[3].item[1].item[0].item[0].item[0].answerOption[0].valueCoding = $sct#422504002 "Ischemic stroke"
-* item[3].item[1].item[0].item[0].item[0].answerOption[1].valueCoding = $sct#274100004 "Cerebral hemorrhage"
-* item[3].item[1].item[0].item[0].item[0].answerOption[2].valueCoding = $sct#21454007 "Subarachnoid hemorrhage"
+* item[3].item[1].item[0].item[0].item[0].answerOption[0].valueCoding = $sct#422504002 "Ischämischer Schlaganfall"
+* item[3].item[1].item[0].item[0].item[0].answerOption[1].valueCoding = $sct#274100004 "Intrazerebrale Blutung"
+* item[3].item[1].item[0].item[0].item[0].answerOption[2].valueCoding = $sct#21454007 "Subarachnoidalblutung"
 * item[3].item[1].item[0].item[0].item[0].answerOption[3].valueCoding = MII_CS_Kardio_Acribis_Questionnaire_Answer#cerebral_hemorrhage_intracerebral_or_subarachnoid "Hirnblutung (intrazerebral oder subarachnoidal)"
 * item[3].item[1].item[0].item[0].item[0].answerOption[4].valueCoding = $v2-0532#ASKU "asked but unknown"
 * item[3].item[1].item[0].item[0].item[0].answerOption[5].valueCoding = $v2-0532#NI "No Information"
@@ -621,7 +621,7 @@ Usage: #definition
 * item[3].item[3].item[0].extension[0].valueCodeableConcept.coding[0].code = #radio-button
 * item[3].item[3].item[0].extension[0].valueCodeableConcept.coding[0].display = "Radio Button"
 * item[3].item[3].item[0].linkId = "o_6"
-* item[3].item[3].item[0].code[0] = $sct#266257000 "Transient cerebral ischemia"
+* item[3].item[3].item[0].code[0] = $sct#266257000 "TIA - Transitorische ischämische Attacke"
 * item[3].item[3].item[0].text = "Wurde eine Transiente Ischämische Attacke (TIA, siehe Infobox) diagnostiziert?"
 * item[3].item[3].item[0].repeats = false
 * item[3].item[3].item[0].answerOption[0].valueCoding.system = "http://terminology.hl7.org/CodeSystem/v2-0532"
@@ -666,7 +666,7 @@ Usage: #definition
 * item[3].item[4].item[0].extension[0].valueCodeableConcept.coding[0].code = #radio-button
 * item[3].item[4].item[0].extension[0].valueCodeableConcept.coding[0].display = "Radio Button"
 * item[3].item[4].item[0].linkId = "o_7"
-* item[3].item[4].item[0].code[0] = $sct#49436004 "Atrial fibrillation"
+* item[3].item[4].item[0].code[0] = $sct#49436004 "Vorhofflimmern"
 * item[3].item[4].item[0].text = "Wurde ein Vorhofflimmern (dauerhaft oder anfallsartig) diagnostiziert?"
 * item[3].item[4].item[0].repeats = false
 * item[3].item[4].item[0].answerOption[0].valueCoding.system = "http://terminology.hl7.org/CodeSystem/v2-0532"
@@ -703,7 +703,7 @@ Usage: #definition
 * item[3].item[5].item[0].extension[0].valueCodeableConcept.coding[0].code = #radio-button
 * item[3].item[5].item[0].extension[0].valueCodeableConcept.coding[0].display = "Radio Button"
 * item[3].item[5].item[0].linkId = "o_8"
-* item[3].item[5].item[0].code[0] = $sct#48447003 "Chronic heart failure"
+* item[3].item[5].item[0].code[0] = $sct#48447003 "Chronische Herzinsuffizienz"
 * item[3].item[5].item[0].text = "Wurde eine Herzinsuffizienz (Herzschwäche, siehe Infobox) diagnostiziert?"
 * item[3].item[5].item[0].repeats = false
 * item[3].item[5].item[0].answerOption[0].valueCoding.system = "http://terminology.hl7.org/CodeSystem/v2-0532"
@@ -732,7 +732,7 @@ Usage: #definition
 * item[3].item[5].item[1].item[0].repeats = false
 * item[3].item[5].item[1].item[1].type = #date
 * item[3].item[5].item[1].item[1].linkId = "o_9b"
-* item[3].item[5].item[1].item[1].code[0] = $sct#399423000 "Date of admission"
+* item[3].item[5].item[1].item[1].code[0] = $sct#399423000 "Aufnahmedatum"
 * item[3].item[5].item[1].item[1].text = "Wann kam es wegen eine Verschlechterung der Herzinsuffizienz zu einer stationären Aufnahme im Krankenhaus?"
 * item[3].item[5].item[1].item[1].enableWhen[0].question = "o_9"
 * item[3].item[5].item[1].item[1].enableWhen[0].operator = #=
@@ -799,7 +799,7 @@ Usage: #definition
 * item[3].item[6].item[0].item[0].extension[1].valueCodeableConcept.coding[0].code = #autocomplete
 * item[3].item[6].item[0].item[0].extension[1].valueCodeableConcept.coding[0].display = "Auto-complete"
 * item[3].item[6].item[0].item[0].linkId = "o_10a"
-* item[3].item[6].item[0].item[0].code[0] = $sct#439401001 "Diagnosis"
+* item[3].item[6].item[0].item[0].code[0] = $sct#439401001 "Diagnose"
 * item[3].item[6].item[0].item[0].text = "Um welche weitere Herz-Kreislauf-Erkrankung handelt es sich?"
 * item[3].item[6].item[0].item[0].enableWhen[0].question = "o_10"
 * item[3].item[6].item[0].item[0].enableWhen[0].operator = #=

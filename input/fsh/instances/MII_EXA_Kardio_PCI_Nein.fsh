@@ -9,7 +9,7 @@ Usage: #example
 * status = #final
 * category = $observation-category-with-version#survey
 * code.text = "Koronarintervention mit PCI/Stent"
-* code = $sct-with-version#415070008 "Percutaneous coronary intervention"
+* code = $sct-with-version#415070008 "Perkutane Koronarintervention"
 * performer.display = "Beispielkardiologe"
 * subject = Reference(Beispielpatient)
 * effectiveDateTime = "2025-06-06T14:29:34.214+02:00"

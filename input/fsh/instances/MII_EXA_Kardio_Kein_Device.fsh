@@ -8,7 +8,7 @@ Usage: #example
 * contained[0] = Beispielpatient
 * status = #final
 * category = $observation-category-with-version#survey
-* code.coding[diagnoseSnomed] = $sct-with-version#703398004 "Cardiac implant in situ"
+* code.coding[diagnoseSnomed] = $sct-with-version#703398004 "Kardiales Implantat in situ"
 * performer.display = "Beispielkardiologe"
 * subject = Reference(Beispielpatient)
 * effectiveDateTime = "2025-11-13T18:06:34.214+01:00"

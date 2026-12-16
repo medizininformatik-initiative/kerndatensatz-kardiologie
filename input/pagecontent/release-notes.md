@@ -2,7 +2,9 @@ Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten.
 
 Die aktuelle Version des Kardiologie-Moduls ist **2027.0.0-ballot**.
 
-## Änderungen seit 2027.0.0-ballot (Ballot-Kommentierung, noch nicht veröffentlicht)
+## Stand des Main-Branches
+
+### Änderungen seit 2027.0.0-ballot (Ballot-Kommentierung, noch nicht veröffentlicht)
 
 #### Profil-Updates
 
@@ -13,9 +15,11 @@ Die aktuelle Version des Kardiologie-Moduls ist **2027.0.0-ballot**.
  - Kardiale Deviceimplantation: `focalDevice` nicht mehr verpflichtend, `focalDevice.manipulated` auf `MII PR Kardio Device` eingeschränkt: [#99](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/99)
  - Rauchen: Kurzbeschreibungen und Definitionen der Components überarbeitet: [#101](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/101)
  - Korrekturen an Descriptions (Atherosklerotisches Erstereignis, Anzahl KH-Aufenthalte, Invariante `mii-kardio-pos-int`) und an der Slicing-Description im Erstereignis-Profil: [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
+ - NYHA: Der LOINC-Code ist optional. Wenn er verwendet werden sollte, müssten die Ergebnisse in Observation.component, da es sich um ein Panel handelt, bestehend aus subjektiver und objektiver Einschätzung der Einschränkungen (https://loinc.org/93124-6). Später sollte das Profil dahingehend verbessert werden.
 
 #### Terminologie
 
+ - SNOMED: Wechsel von der internationalen Edition auf die deutsche
  - SNOMED-PCE für operative Klappeneingriffe: Zugang auf „Percutaneous approach - access“ korrigiert: [#96](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/pull/96)
  - Id des ValueSets `MII_VS_Kardio_Kardiale_Deviceimplantation_SNOMEDCT` korrigiert (`…-scnomedct` → `…-snomedct`); **die Canonical-URL ändert sich dadurch**: [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
  - Namens- und Titelkorrekturen: `MII_VS_Kardio_Atherosklerotisches_Ereignis_SNOMEDCT`, Titel „Deviceimplantation“ (3 ValueSets): [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)

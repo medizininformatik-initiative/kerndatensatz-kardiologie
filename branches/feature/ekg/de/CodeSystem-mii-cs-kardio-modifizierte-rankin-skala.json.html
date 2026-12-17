@@ -6,6 +6,7 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
@@ -23,9 +24,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -50,6 +51,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -65,10 +67,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"17.50"}
     h3,h4,h5,h6{--heading-prefix:"17.50"}</style>
@@ -141,14 +144,14 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Modul Kardio DE</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-ballot - ballot
 
 
 
-  Germany
+  <img alt="Germany Flagge" src="../assets/images/deu.svg" height="16" title="Germany"/>
 
 
             </span>
@@ -157,7 +160,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -180,7 +183,7 @@
     <a href="index.html">Home</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Modul
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Modul
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -199,7 +202,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Anwendungsfälle
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Anwendungsfälle
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -215,7 +218,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Technische Umsetzung
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Technische Umsetzung
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -264,7 +267,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artefaktübersicht</b></a></li><li><b>MII CS Kardio Modifizierte Rankin Skala</b></li>
@@ -282,6 +285,7 @@
 <!-- layouts\layout-instance-format -->
 <div style="counter-reset: section 8" class="col-12">
 <!--ReleaseHeader--><p id="publish-box">MII IG Modul Kardio DE - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+
 
 
 
@@ -325,7 +329,7 @@
 
 <h2 id="root">: MII CS Kardio Modifizierte Rankin Skala</h2>
 
-  <table class="colsi">
+  <table class="colsi" data-fhir="generated">
     <tr>
 
       <td colspan="2">
@@ -353,11 +357,11 @@
 
   <pre class="json" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-json" style="white-space: pre; text-wrap: nowrap;">{
   "<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem">resourceType</a>" : "CodeSystem",
-  "<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.id">id</a>" : "mii-cs-kardio-modifizierte-rankin-skala",
-  "<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.language">language</a>" : "de",
-  "<a href="http://hl7.org/fhir/R4/domainresource.html#CodeSystem.text">text</a>" : {
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a>" : "mii-cs-kardio-modifizierte-rankin-skala",
+  "<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a>" : "de",
+  "<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>" : {
     "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
-    "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;de\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;de\&quot;&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: CodeSystem mii-cs-kardio-modifizierte-rankin-skala&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-cs-kardio-modifizierte-rankin-skala\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Language: de&lt;/p&gt;&lt;/div&gt;&lt;p&gt;This case-sensitive code system &lt;code&gt;https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala&lt;/code&gt; defines the following codes:&lt;/p&gt;&lt;table class=\&quot;codes\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;&lt;b&gt;Code&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Display&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS0&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS0\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Es bestehen keine Symptome.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS1&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS1\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Es bestehen keine relevanten Beeinträchtigungen. Der Patient ist in der Lage, seinen Alltag selbstständig zu gestalten.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS2&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS2\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Es bestehen leichte Beeinträchtigungen. Der Patient hat Einschränkungen im Alltag, ist aber nicht auf Hilfe angewiesen.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS3&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS3\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Es bestehen mittelgradige Beeinträchtigungen. Der Patient ist auf Hilfe im Alltag angewiesen. Gehen ist ohne fremde Hilfe (ggf. mit Hilfsmitteln) möglich.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS4&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS4\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Es besteht eine höhergradige Beeinträchtigung. Der Patient ist nicht mehr in der Lage, seinen Körper zu pflegen oder selbstständig zu laufen.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS5&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS5\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Es besteht eine schwere Behinderung. Der Patient ist bettlägerig, inkontinent und auf ständige Pflege angewiesen.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS6&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS6\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Tod infolge des Schlaganfalls&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRSbigger3&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRSbigger3\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Die Einstufung auf der mRS-Skala liegt bei mehr als 3 (Patient kann nicht ohne fremde Hilfe gehen)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRSsmallerequal3&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRSsmallerequal3\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Die Einstufung auf der mRS-Skala liegt bei gleich 3 oder weniger als 3 (Patient kann ohne fremde Hilfe gehen (ggf. mit Hilfsmitteln))&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRSunknown&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRSunknown\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Die Einstufung auf der mRS-Skala ist unbekannt&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;"
+    "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xml:lang=\&quot;de\&quot; xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot; lang=\&quot;de\&quot;&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: CodeSystem mii-cs-kardio-modifizierte-rankin-skala&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcmii-cs-kardio-modifizierte-rankin-skala\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Language: de&lt;/p&gt;&lt;/div&gt;&lt;p&gt;This case-sensitive code system &lt;code&gt;https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala&lt;/code&gt; defines the following codes:&lt;/p&gt;&lt;table class=\&quot;codes\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;&lt;b&gt;Code&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Display&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS0&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS0\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Es bestehen keine Symptome.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS1&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS1\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Es bestehen keine relevanten Beeinträchtigungen. Der Patient ist in der Lage, seinen Alltag selbstständig zu gestalten.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS2&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS2\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Es bestehen leichte Beeinträchtigungen. Der Patient hat Einschränkungen im Alltag, ist aber nicht auf Hilfe angewiesen.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS3&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS3\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Es bestehen mittelgradige Beeinträchtigungen. Der Patient ist auf Hilfe im Alltag angewiesen. Gehen ist ohne fremde Hilfe (ggf. mit Hilfsmitteln) möglich.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS4&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS4\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Es besteht eine höhergradige Beeinträchtigung. Der Patient ist nicht mehr in der Lage, seinen Körper zu pflegen oder selbstständig zu laufen.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS5&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS5\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Es besteht eine schwere Behinderung. Der Patient ist bettlägerig, inkontinent und auf ständige Pflege angewiesen.&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRS6&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRS6\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Tod infolge des Schlaganfalls&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRSbigger3&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRSbigger3\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Die Einstufung auf der mRS-Skala liegt bei mehr als 3 (Patient kann nicht ohne fremde Hilfe gehen)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRSsmallerequal3&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRSsmallerequal3\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Die Einstufung auf der mRS-Skala liegt bei gleich 3 oder weniger als 3 (Patient kann ohne fremde Hilfe gehen (ggf. mit Hilfsmitteln))&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;white-space:nowrap\&quot;&gt;mRSunknown&lt;a name=\&quot;mii-cs-kardio-modifizierte-rankin-skala-mRSunknown\&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Die Einstufung auf der mRS-Skala ist unbekannt&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;"
   },
   "<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.url">url</a>" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala",
   "<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.version">version</a>" : "2027.0.0-ballot",
@@ -460,9 +464,11 @@
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -471,7 +477,11 @@
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Sun, Dec 13, 2026 17:18+0000">2026-12-13</span>
+          Erstellt 
+  <span title="2026-12-17 15:14:00 +0000">
+    2026-12-17
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -481,9 +491,8 @@
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -505,7 +514,9 @@
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |

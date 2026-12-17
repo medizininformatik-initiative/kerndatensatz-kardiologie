@@ -1,9 +1,5 @@
 # MII EXA Kardio Anzahl KH Aufenthalte WG HF (mit Angabe 'Weiß nicht') - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio Anzahl KH Aufenthalte WG HF (mit Angabe 'Weiß nicht')**
-
 ## Beispiel Observation: MII EXA Kardio Anzahl KH Aufenthalte WG HF (mit Angabe 'Weiß nicht')
 
 
@@ -53,7 +49,7 @@
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "298060002",
       "display" : "Number of admissions"
     }]
@@ -80,7 +76,7 @@
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "406524005",
         "display" : "Reason for visit diagnosis"
       }]
@@ -88,9 +84,9 @@
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "84114007",
-        "display" : "Heart failure"
+        "display" : "Herzversagen"
       }]
     }
   }]

@@ -1,9 +1,5 @@
 # MII EXA Kardio Score NYHA II - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio Score NYHA II**
-
 ## Beispiel Observation: MII EXA Kardio Score NYHA II
 
 
@@ -56,7 +52,7 @@
     "status" : "finished",
     "class" : {
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
-      "version" : "10.0.0",
+      "version" : "11.0.0",
       "code" : "IMP"
     },
     "subject" : {
@@ -81,15 +77,9 @@
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "762994006",
       "display" : "New York Heart Association Classification class"
-    },
-    {
-      "system" : "http://loinc.org",
-      "version" : "2.83",
-      "code" : "93124-6",
-      "display" : "New York Heart Association Functional Classification panel"
     }]
   },
   "subject" : {
@@ -106,9 +96,9 @@
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "421704003",
-      "display" : "New York Heart Association Classification - Class II"
+      "display" : "NYHA (New York Heart Association)-Klasse II"
     }]
   },
   "note" : [{

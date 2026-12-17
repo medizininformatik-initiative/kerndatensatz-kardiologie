@@ -1,19 +1,6 @@
 # MII QST Kardio Acribis Study FollowUp - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII QST Kardio Acribis Study FollowUp**
-
 ## Questionnaire: MII QST Kardio Acribis Study FollowUp (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/Questionnaire/mii-qst-kardio-acribis-study-followup | *Version*:2027.0.0-ballot |
-| Draft Stand: 2025-11-17 | *Maschinenlesbarer Name*:MII_QST_Kardio_Acribis_Study_FollowUp |
-| **Verwendung**: Clinical Focus: Clinical trial | |
-
- 
-Follow-Up-Fragebogen im Rahmen der Acribis-Studie. 
 
 *  [Baumansicht](#tabs-tree) 
 *  [Beispielanzeige](#tabs-sample) 
@@ -720,7 +707,7 @@ Follow-Up-Fragebogen im Rahmen der Acribis-Studie.
       "code" : [{
         "system" : "http://snomed.info/sct",
         "code" : "419099009",
-        "display" : "Dead"
+        "display" : "Tot"
       }],
       "text" : "Ist die Patientin/der Patient verstorben?",
       "type" : "choice",
@@ -895,28 +882,28 @@ Follow-Up-Fragebogen im Rahmen der Acribis-Studie.
             "valueCoding" : {
               "system" : "http://snomed.info/sct",
               "code" : "22298006",
-              "display" : "Myocardial infarction"
+              "display" : "Myokardinfarkt"
             }
           },
           {
             "valueCoding" : {
               "system" : "http://snomed.info/sct",
               "code" : "422504002",
-              "display" : "Ischemic stroke"
+              "display" : "Ischämischer Schlaganfall"
             }
           },
           {
             "valueCoding" : {
               "system" : "http://snomed.info/sct",
               "code" : "274100004",
-              "display" : "Cerebral hemorrhage"
+              "display" : "Intrazerebrale Blutung"
             }
           },
           {
             "valueCoding" : {
               "system" : "http://snomed.info/sct",
               "code" : "21454007",
-              "display" : "Subarachnoid hemorrhage"
+              "display" : "Subarachnoidalblutung"
             }
           },
           {
@@ -982,7 +969,7 @@ Follow-Up-Fragebogen im Rahmen der Acribis-Studie.
         "code" : [{
           "system" : "http://snomed.info/sct",
           "code" : "22298006",
-          "display" : "Myocardial infarction"
+          "display" : "Myokardinfarkt"
         }],
         "text" : "Wurde ein Herzinfarkt diagnostiziert?",
         "type" : "choice",
@@ -1137,21 +1124,21 @@ Follow-Up-Fragebogen im Rahmen der Acribis-Studie.
               "valueCoding" : {
                 "system" : "http://snomed.info/sct",
                 "code" : "422504002",
-                "display" : "Ischemic stroke"
+                "display" : "Ischämischer Schlaganfall"
               }
             },
             {
               "valueCoding" : {
                 "system" : "http://snomed.info/sct",
                 "code" : "274100004",
-                "display" : "Cerebral hemorrhage"
+                "display" : "Intrazerebrale Blutung"
               }
             },
             {
               "valueCoding" : {
                 "system" : "http://snomed.info/sct",
                 "code" : "21454007",
-                "display" : "Subarachnoid hemorrhage"
+                "display" : "Subarachnoidalblutung"
               }
             },
             {
@@ -1293,7 +1280,7 @@ Follow-Up-Fragebogen im Rahmen der Acribis-Studie.
         "code" : [{
           "system" : "http://snomed.info/sct",
           "code" : "266257000",
-          "display" : "Transient cerebral ischemia"
+          "display" : "TIA - Transitorische ischämische Attacke"
         }],
         "text" : "Wurde eine Transiente Ischämische Attacke (TIA, siehe Infobox) diagnostiziert?",
         "type" : "choice",
@@ -1386,7 +1373,7 @@ Follow-Up-Fragebogen im Rahmen der Acribis-Studie.
         "code" : [{
           "system" : "http://snomed.info/sct",
           "code" : "49436004",
-          "display" : "Atrial fibrillation"
+          "display" : "Vorhofflimmern"
         }],
         "text" : "Wurde ein Vorhofflimmern (dauerhaft oder anfallsartig) diagnostiziert?",
         "type" : "choice",
@@ -1463,7 +1450,7 @@ Follow-Up-Fragebogen im Rahmen der Acribis-Studie.
         "code" : [{
           "system" : "http://snomed.info/sct",
           "code" : "48447003",
-          "display" : "Chronic heart failure"
+          "display" : "Chronische Herzinsuffizienz"
         }],
         "text" : "Wurde eine Herzinsuffizienz (Herzschwäche, siehe Infobox) diagnostiziert?",
         "type" : "choice",
@@ -1589,7 +1576,7 @@ Follow-Up-Fragebogen im Rahmen der Acribis-Studie.
           "code" : [{
             "system" : "http://snomed.info/sct",
             "code" : "399423000",
-            "display" : "Date of admission"
+            "display" : "Aufnahmedatum"
           }],
           "text" : "Wann kam es wegen eine Verschlechterung der Herzinsuffizienz zu einer stationären Aufnahme im Krankenhaus?",
           "type" : "date",
@@ -1691,7 +1678,7 @@ Follow-Up-Fragebogen im Rahmen der Acribis-Studie.
           "code" : [{
             "system" : "http://snomed.info/sct",
             "code" : "439401001",
-            "display" : "Diagnosis"
+            "display" : "Diagnose"
           }],
           "text" : "Um welche weitere Herz-Kreislauf-Erkrankung handelt es sich?",
           "type" : "open-choice",

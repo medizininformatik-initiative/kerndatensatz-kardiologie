@@ -1,23 +1,11 @@
 # MII PR Kardio EKG Kanal - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio EKG Kanal**
-
 ## Ressourcenprofil: MII PR Kardio EKG Kanal ( Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-kanal | *Version*:2027.0.0-ballot |
-| Draft Stand: 2025-07-07 | *Maschinenlesbarer Name*:MII_PR_Kardio_EKG_Kanal |
-
- 
-Profil zur Abbildung eines EKG-Kanals. 
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Kardio EKG Annotation](StructureDefinition-mii-pr-kardio-ekg-annotation.md)
-* Examples for this Profile: [Device/mii-exa-kardio-ekg-kanal-i](Device-mii-exa-kardio-ekg-kanal-i.md), [Device/mii-exa-kardio-ekg-kanal-ii](Device-mii-exa-kardio-ekg-kanal-ii.md) and [Device/mii-exa-kardio-ekg-kanal-iii](Device-mii-exa-kardio-ekg-kanal-iii.md)
+* Refer to this Profil: [MII PR Kardio EKG Annotation](StructureDefinition-mii-pr-kardio-ekg-annotation.md)
+* Examples for this Profil: [Device/mii-exa-kardio-ekg-kanal-i](Device-mii-exa-kardio-ekg-kanal-i.md), [Device/mii-exa-kardio-ekg-kanal-ii](Device-mii-exa-kardio-ekg-kanal-ii.md) and [Device/mii-exa-kardio-ekg-kanal-iii](Device-mii-exa-kardio-ekg-kanal-iii.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-ekg-kanal.json)
 
@@ -45,24 +33,6 @@ Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html)
 
 Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html) 
 
-** Summary **
-
-Mandatory: 8 elements(4 nested mandatory elements)
- Must-Support: 13 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Kardio EKG Gerät VMD (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Device.property
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -82,24 +52,6 @@ Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html)
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html) 
-
-** Summary **
-
-Mandatory: 8 elements(4 nested mandatory elements)
- Must-Support: 13 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR Kardio EKG Gerät VMD (https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd|2027.0.0-ballot)](StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.md)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Device.property
 
  
 

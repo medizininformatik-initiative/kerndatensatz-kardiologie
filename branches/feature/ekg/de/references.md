@@ -1,8 +1,5 @@
 # Referenzen - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Referenzen**
-
 ## Referenzen
 
 * **Modul im Simplifier:** [https://simplifier.net/MII-Erweiterungsmodul-Kardiologie](https://simplifier.net/MII-Erweiterungsmodul-Kardiologie)
@@ -10,7 +7,7 @@
 
 -------
 
-## Standards, Terminologien und Codesysteme
+### Standards, Terminologien und Codesysteme
 
 * **FHIR R4 Specification:** [https://hl7.org/fhir/R4/](https://hl7.org/fhir/R4/)
 * **SNOMED CT:** [https://www.snomed.org/](https://www.snomed.org/)
@@ -21,7 +18,7 @@
 
 -------
 
-## Fragebögen, Risikoscores und standardisierte Erhebungen
+### Fragebögen, Risikoscores und standardisierte Erhebungen
 
 * **[NYHA (New York Heart Association Functional Classification)](https://www.heart.org/en/health-topics/heart-failure/what-is-heart-failure/classes-of-heart-failure):** Schweregrad von Herzinsuffizienz anhand der Belastungsfähigkeit
 * **[mRS (modified Rankin Scale)](https://www.ahajournals.org/doi/10.1161/01.str.0000258355.23810.c6):** Funktioneller Status nach einem Schlaganfall
@@ -34,7 +31,7 @@
 
 -------
 
-## Forschung
+### Forschung
 
 * **HiGHmed Use Case Cardio:** [https://www.highmed.org/en/highmed-use-case-cardiology](https://www.highmed.org/en/highmed-use-case-cardiology)
 * **CAEHR (CArdiovascular diseases – Enhancing Healthcare through cross-sectoral Routine data integration):** [https://www.highmed.org/de/caehr-aktuelles](https://www.highmed.org/de/caehr-aktuelles)
@@ -42,7 +39,7 @@
 
 -------
 
-## Weitere Ressourcen
+### Weitere Ressourcen
 
 * **HL7 Deutschland e.V.:** [https://www.hl7.de/](https://www.hl7.de/)
 * **AHA/NYHA (American/New York Heart Association):** [https://www.heart.org/](https://www.heart.org/)

@@ -1,9 +1,5 @@
 # MII EXA Kardio PCI/Stent Nein - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio PCI/Stent Nein**
-
 ## Beispiel Observation: MII EXA Kardio PCI/Stent Nein
 
 
@@ -60,9 +56,9 @@
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "415070008",
-      "display" : "Percutaneous coronary intervention"
+      "display" : "Perkutane Koronarintervention"
     }],
     "text" : "Koronarintervention mit PCI/Stent"
   },
@@ -84,7 +80,7 @@
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "129431000",
       "display" : "History taking - action"
     }]

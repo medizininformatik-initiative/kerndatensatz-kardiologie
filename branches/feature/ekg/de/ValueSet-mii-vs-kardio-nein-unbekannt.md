@@ -1,18 +1,6 @@
 # MII VS Kardio Nein Unbekannt - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio Nein Unbekannt**
-
 ## ValueSet: MII VS Kardio Nein Unbekannt 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-nein-unbekannt | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-09-05 | *Maschinenlesbarer Name*:MII_VS_Kardio_Nein_Unbekannt |
-
- 
-ValueSet mit Codes zum Abbilden des anamnestischen Nichtvorliegens einer Diagnose, bzw. Prozedur, oder Unklarheit darüber. 
 
  **References** 
 

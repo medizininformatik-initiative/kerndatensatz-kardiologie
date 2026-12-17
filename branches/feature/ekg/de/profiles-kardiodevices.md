@@ -1,15 +1,12 @@
 # Profile: KardioDevices - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Profile: KardioDevices**
-
 ## Profile: KardioDevices
 
 Diese Gruppe umfasst die Profilierung kardialer (Implantat-)Geräte.
 
-## Profile
+### Profile
 
-### MII PR Kardio Kardiale Deviceimplantation — StructureDefinition
+#### MII PR Kardio Kardiale Deviceimplantation — StructureDefinition
 
 **Zweck:** Profil zur Abbildung einer Implantation (Prozedur) eines Herzschrittmachers, ICD, CRT oder LVAD/BiVAD.
 
@@ -23,7 +20,7 @@ Diese Gruppe umfasst die Profilierung kardialer (Implantat-)Geräte.
 * `bodySite` mit Kardinalität 1..* als verpflichtende Angabe
 * `focalDevice.manipulated` als Must-support
 
-### MII PR Kardio Device — StructureDefinition
+#### MII PR Kardio Device — StructureDefinition
 
 **Zweck:** Allgemeines Device-Profil für kardiale Geräte.
 
@@ -36,7 +33,7 @@ Diese Gruppe umfasst die Profilierung kardialer (Implantat-)Geräte.
 * `type` mit required ValueSet `MII_VS_Kardio_Geraetetyp_SNOMEDCT`
 * `patient` mit Referenz auf Patient
 
-### MII PR Kardio Geraeteprogrammierung — StructureDefinition
+#### MII PR Kardio Geraeteprogrammierung — StructureDefinition
 
 **Zweck:** Erfassung der Geräteprogrammierung (z.B. VVI-Modus).
 
@@ -50,7 +47,7 @@ Diese Gruppe umfasst die Profilierung kardialer (Implantat-)Geräte.
 * `effective[x]` für verpflichtende Angabe des Datums
 * `value[x]`required Angabe mit VS `MII_VS_Kardio_Geraeteprogrammierung_MDC`
 
-### MII PR Kardio NBG Schrittmachermodus — StructureDefinition
+#### MII PR Kardio NBG Schrittmachermodus — StructureDefinition
 
 **Zweck:** Abbildung der Schrittmachermodus-Einstellung nach NBG-Standard.
 

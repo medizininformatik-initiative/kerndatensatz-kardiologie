@@ -1,22 +1,10 @@
 # MII PR Kardio Anzahl KH Aufenthalte wg HF - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio Anzahl KH Aufenthalte wg HF**
-
 ## Ressourcenprofil: MII PR Kardio Anzahl KH Aufenthalte wg HF 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-06-12 | *Maschinenlesbarer Name*:MII_PR_Kardio_Anzahl_KH_Aufenthalte_wg_HF |
-
- 
-Profil zur Erfassung der Anzahl von Krankenhausaufenthalten wegen Herzinsuffizienz in einem Zeitraum im Kontext von ACRIBiS. 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-kardio-anzahl-kh-aufenthalte-wg-hf](Observation-mii-exa-kardio-anzahl-kh-aufenthalte-wg-hf.md) and [Observation/mii-exa-kardio-anzahl-kh-aufenthalte-wg-hf2](Observation-mii-exa-kardio-anzahl-kh-aufenthalte-wg-hf2.md)
+* Examples for this Profil: [Observation/mii-exa-kardio-anzahl-kh-aufenthalte-wg-hf](Observation-mii-exa-kardio-anzahl-kh-aufenthalte-wg-hf.md) and [Observation/mii-exa-kardio-anzahl-kh-aufenthalte-wg-hf2](Observation-mii-exa-kardio-anzahl-kh-aufenthalte-wg-hf2.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf.json)
 
@@ -46,25 +34,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 9 elements
- Must-Support: 14 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Patient (http://hl7.org/fhir/StructureDefinition/Patient|4.0.1)](http://hl7.org/fhir/R4/patient.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.value[x]
-* The element 1 is sliced based on the value of Observation.component
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -86,25 +55,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 9 elements
- Must-Support: 14 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Patient (http://hl7.org/fhir/StructureDefinition/Patient|4.0.1)](http://hl7.org/fhir/R4/patient.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.value[x]
-* The element 1 is sliced based on the value of Observation.component
 
  
 

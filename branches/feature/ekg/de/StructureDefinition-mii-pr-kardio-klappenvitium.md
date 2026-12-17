@@ -1,22 +1,10 @@
 # MII PR Kardio Klappenvitium - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio Klappenvitium**
-
 ## Ressourcenprofil: MII PR Kardio Klappenvitium ( Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-klappenvitium | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-09-30 | *Maschinenlesbarer Name*:MII_PR_Kardio_Klappenvitium |
-
- 
-Profil zur Abbildung einer Herzklappenerkrankung. 
 
 **Usages:**
 
-* Examples for this Profile: [Condition/mii-exa-kardio-hoehergradiges-vitium](Condition-mii-exa-kardio-hoehergradiges-vitium.md)
+* Examples for this Profil: [Condition/mii-exa-kardio-hoehergradiges-vitium](Condition-mii-exa-kardio-hoehergradiges-vitium.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-klappenvitium.json)
 
@@ -44,10 +32,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Kardio_Diagnose](StructureDefinition-m
 
 Diese Struktur ist abgeleitet von [MII_PR_Kardio_Diagnose](StructureDefinition-mii-pr-kardio-diagnose.md) 
 
-** Summary **
-
-Prohibited: 2 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -67,10 +51,6 @@ Diese Struktur ist abgeleitet von [MII_PR_Kardio_Diagnose](StructureDefinition-m
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_Kardio_Diagnose](StructureDefinition-mii-pr-kardio-diagnose.md) 
-
-** Summary **
-
-Prohibited: 2 elements
 
  
 

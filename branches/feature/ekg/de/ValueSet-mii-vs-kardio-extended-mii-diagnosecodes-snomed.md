@@ -1,19 +1,6 @@
 # MII VS Kardio Extended MII DiagnoseCodes [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio Extended MII DiagnoseCodes [SNOMED CT]**
-
 ## ValueSet: MII VS Kardio Extended MII DiagnoseCodes [SNOMED CT] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-extended-mii-diagnosecodes-snomed | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-05-29 | *Maschinenlesbarer Name*:MII_VS_Kardio_Extended_MII_DiagnoseCodes_SNOMED |
-| **Copyright/Rechtliches**: This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement. | |
-
- 
-Erweiterung des MII VS Diagnose Diagnosecodes [SNOMED CT] 
 
  **References** 
 
@@ -24,6 +11,8 @@ Erweiterung des MII VS Diagnose Diagnosecodes [SNOMED CT]
  
 
 ### Expansion
+
+This value set cannot be expanded because the terminology server(s) deemed it too costly to do so
 
 -------
 
@@ -72,11 +61,11 @@ Erweiterung des MII VS Diagnose Diagnosecodes [SNOMED CT]
   "copyright" : "This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement.",
   "compose" : {
     "include" : [{
-      "valueSet" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct|2027.0.0-ballot"]
+      "valueSet" : ["https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/diagnoses-sct|2027.0.0"]
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "368009:{116676008=49755003,363698007=17401000},{246112005=24484000}"
       }]

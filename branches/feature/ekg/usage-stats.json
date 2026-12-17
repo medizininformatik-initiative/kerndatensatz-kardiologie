@@ -64,12 +64,10 @@
       "Procedure"
     ],
     "http://fhir.de/StructureDefinition/icd-10-gm-diagnosesicherheit|1.6.0": [
-      "Condition.code.coding",
-      "Observation.code.coding"
+      "Condition.code.coding"
     ],
     "http://fhir.de/StructureDefinition/icd-10-gm-mehrfachcodierungs-kennzeichen|1.6.0": [
-      "Condition.code.coding",
-      "Observation.code.coding"
+      "Condition.code.coding"
     ],
     "http://fhir.de/StructureDefinition/lebensphase|1.6.0": [
       "Condition.abatement[x]",
@@ -77,7 +75,6 @@
     ],
     "http://fhir.de/StructureDefinition/seitenlokalisation|1.6.0": [
       "Condition.code.coding",
-      "Observation.code.coding",
       "Procedure.code.coding"
     ],
     "http://hl7.org/fhir/StructureDefinition/artifact-author": [
@@ -112,6 +109,9 @@
       "Condition"
     ],
     "http://hl7.org/fhir/StructureDefinition/condition-assertedDate|5.4.1": [
+      "Condition"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/condition-dueTo|5.4.1": [
       "Condition"
     ],
     "http://hl7.org/fhir/StructureDefinition/condition-related|5.4.1": [
@@ -172,21 +172,23 @@
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
     ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page"
-    ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment": [
       "ImplementationGuide.dependsOn"
     ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice": [
+      "StructureDefinition.snapshot.element"
+    ],
     "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
       "ImplementationGuide.definition.resource"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
       "StructureDefinition.snapshot"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
     ],
     "http://hl7.org/fhir/uv/pocd/StructureDefinition/approved-jurisdictions|1.0.0-ballot3": [
       "Device"
@@ -209,7 +211,7 @@
     "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht": [
       "Procedure"
     ],
-    "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht|2027.0.0-ballot": [
+    "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht|2027.0.0": [
       "Procedure"
     ]
   }

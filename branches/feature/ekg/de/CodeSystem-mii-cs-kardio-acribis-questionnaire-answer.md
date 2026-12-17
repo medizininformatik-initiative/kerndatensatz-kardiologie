@@ -1,18 +1,6 @@
 # MII CS Kardio ACRIBiS Questionnaire Answer - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Kardio ACRIBiS Questionnaire Answer**
-
 ## CodeSystem: MII CS Kardio ACRIBiS Questionnaire Answer 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-acribis-questionnaire-answer | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-09-03 | *Maschinenlesbarer Name*:MII_CS_Kardio_Acribis_Questionnaire_Answer |
-
- 
-Questionnaire-lokale Antwortcodes für den ACRIBiS Follow-Up-Fragebogen. 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 

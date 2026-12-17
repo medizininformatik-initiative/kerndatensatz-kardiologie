@@ -1,22 +1,10 @@
 # MII PR Kardio Linksventrikulaere Ejektionsfraktion - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio Linksventrikulaere Ejektionsfraktion**
-
 ## Ressourcenprofil: MII PR Kardio Linksventrikulaere Ejektionsfraktion 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-linksventrikulaere-ejektionsfraktion | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-12-08 | *Maschinenlesbarer Name*:MII_PR_Kardio_Linksventrikulaere_Ejektionsfraktion |
-
- 
-Profil zur Angabe eines Untersuchungsergebnisses zur LVEF im Kontext des Projekts Acribis. 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-kardio-lvef](Observation-mii-exa-kardio-lvef.md)
+* Examples for this Profil: [Observation/mii-exa-kardio-lvef](Observation-mii-exa-kardio-lvef.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-linksventrikulaere-ejektionsfraktion.json)
 
@@ -44,25 +32,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 9 elements(6 nested mandatory elements)
- Must-Support: 21 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Procedure (http://hl7.org/fhir/StructureDefinition/Procedure|4.0.1)](http://hl7.org/fhir/R4/procedure.html)
-* [Patient (http://hl7.org/fhir/StructureDefinition/Patient|4.0.1)](http://hl7.org/fhir/R4/patient.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-* The element 1 is sliced based on the value of Observation.code.coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -82,25 +51,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 9 elements(6 nested mandatory elements)
- Must-Support: 21 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Procedure (http://hl7.org/fhir/StructureDefinition/Procedure|4.0.1)](http://hl7.org/fhir/R4/procedure.html)
-* [Patient (http://hl7.org/fhir/StructureDefinition/Patient|4.0.1)](http://hl7.org/fhir/R4/patient.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-* The element 1 is sliced based on the value of Observation.code.coding
 
  
 

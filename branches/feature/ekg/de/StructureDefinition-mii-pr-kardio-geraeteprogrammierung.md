@@ -1,22 +1,10 @@
 # MII PR Kardio Geräteprogrammierung - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio Geräteprogrammierung**
-
 ## Ressourcenprofil: MII PR Kardio Geräteprogrammierung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-geraeteprogrammierung | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-09-04 | *Maschinenlesbarer Name*:MII_PR_Kardio_Geraeteprogrammierung |
-
- 
-Mit dieser Observation kann die Geräteprogrammierung, d.h. die DeviceMetric **Schrittmachermodus**, eines Gerätes zu einem bestimmten Zeitpunkt abgebildet werden. 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-kardio-geraeteprogrammierung-vvi](Observation-mii-exa-kardio-geraeteprogrammierung-vvi.md)
+* Examples for this Profil: [Observation/mii-exa-kardio-geraeteprogrammierung-vvi](Observation-mii-exa-kardio-geraeteprogrammierung-vvi.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-geraeteprogrammierung.json)
 
@@ -44,24 +32,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 7 elements(4 nested mandatory elements)
- Must-Support: 14 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Device (http://hl7.org/fhir/StructureDefinition/Device|4.0.1)](http://hl7.org/fhir/R4/device.html)
-* [DeviceMetric (http://hl7.org/fhir/StructureDefinition/DeviceMetric|4.0.1)](http://hl7.org/fhir/R4/devicemetric.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -81,24 +51,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 7 elements(4 nested mandatory elements)
- Must-Support: 14 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Device (http://hl7.org/fhir/StructureDefinition/Device|4.0.1)](http://hl7.org/fhir/R4/device.html)
-* [DeviceMetric (http://hl7.org/fhir/StructureDefinition/DeviceMetric|4.0.1)](http://hl7.org/fhir/R4/devicemetric.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
 
  
 

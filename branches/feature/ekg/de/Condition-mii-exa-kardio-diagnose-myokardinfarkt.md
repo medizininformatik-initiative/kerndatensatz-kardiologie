@@ -1,9 +1,5 @@
 # MII Kardio Diagnose Myokardinfarkt - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Kardio Diagnose Myokardinfarkt**
-
 ## Beispiel Condition: MII Kardio Diagnose Myokardinfarkt
 
 
@@ -76,9 +72,9 @@
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "22298006",
-      "display" : "Myocardial infarction"
+      "display" : "Myokardinfarkt"
     }]
   },
   "subject" : {

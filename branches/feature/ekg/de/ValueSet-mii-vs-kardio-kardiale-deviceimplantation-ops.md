@@ -1,18 +1,6 @@
 # MII VS Kardio Kardiale Deviceimplantation [OPS] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio Kardiale Deviceimplantation [OPS]**
-
 ## ValueSet: MII VS Kardio Kardiale Deviceimplantation [OPS] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-kardiale-deviceimplantation-ops | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-04-17 | *Maschinenlesbarer Name*:MII_VS_Kardio_Kardiale_Deviceimplantation_OPS |
-
- 
-Dieses Value Set bildet die Implantation der kardialen Devices Kardioverter-Defibrillator (ICD), Herzschrittmacher zur kardialen Resynchronationstherapie (CRT) und ventrikuläre Unterstützungssysteme ab (VAD). 
 
  **References** 
 

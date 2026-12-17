@@ -1,9 +1,5 @@
 # MII EXA Kardio EKG RR Interval - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio EKG RR Interval**
-
 ## Beispiel Observation: MII EXA Kardio EKG RR Interval
 
 

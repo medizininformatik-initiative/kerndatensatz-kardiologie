@@ -1,22 +1,10 @@
 # MII PR Kardio Score Modifizierte Rankin Skala - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio Score Modifizierte Rankin Skala**
-
 ## Ressourcenprofil: MII PR Kardio Score Modifizierte Rankin Skala 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-score-modifizierte-rankin-skala | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-12-13 | *Maschinenlesbarer Name*:MII_PR_Kardio_Score_Modifizierte_Rankin_Skala |
-
- 
-Profil zur Erfassung des Outcomes eines Schlaganfalls mittels modifizierter Rankin-Skala. 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-kardio-mrs](Observation-mii-exa-kardio-mrs.md)
+* Examples for this Profil: [Observation/mii-exa-kardio-mrs](Observation-mii-exa-kardio-mrs.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-score-modifizierte-rankin-skala.json)
 
@@ -44,23 +32,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 8 elements
- Must-Support: 12 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Patient (http://hl7.org/fhir/StructureDefinition/Patient|4.0.1)](http://hl7.org/fhir/R4/patient.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -81,23 +52,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 8 elements
- Must-Support: 12 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Patient (http://hl7.org/fhir/StructureDefinition/Patient|4.0.1)](http://hl7.org/fhir/R4/patient.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardio-score-modifizierte-rankin-skala.csv), [Excel](../StructureDefinition-mii-pr-kardio-score-modifizierte-rankin-skala.xlsx), [Schematron](../StructureDefinition-mii-pr-kardio-score-modifizierte-rankin-skala.sch) 
@@ -117,7 +71,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
   "title" : "MII PR Kardio Score Modifizierte Rankin Skala",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-13T17:18:29+00:00",
+  "date" : "2026-12-17T15:14:33+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

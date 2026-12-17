@@ -1,18 +1,6 @@
 # MII CS Kardio Supplement [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Kardio Supplement [SNOMED CT]**
-
 ## CodeSystem: MII CS Kardio Supplement [SNOMED CT] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-supplement-snomedct | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-12-05 | *Maschinenlesbarer Name*:MII_CS_Kardio_Supplement_SNOMEDCT |
-
- 
-Supplement mit post-koordinierenden SNOMED CT-Codes aus dem Modul Kardiologie. 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 
@@ -60,7 +48,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
     }]
   }],
   "content" : "supplement",
-  "supplements" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701",
+  "supplements" : "http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115",
   "concept" : [{
     "code" : "368009:{116676008=49755003,363698007=17401000},{246112005=24484000}",
     "display" : "368009|Heart valve disorder|:{116676008|Associated morphology|=49755003|Morphologically abnormal structure|,363698007|Finding site|=17401000|Cardiac valve structure|},{246112005|Severity|=24484000|Severe|}"

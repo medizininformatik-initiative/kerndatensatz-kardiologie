@@ -1,22 +1,18 @@
 # MII EXA Kardio Geräteprogrammierung VVI - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio Geräteprogrammierung VVI**
-
 ## Beispiel Observation: MII EXA Kardio Geräteprogrammierung VVI
 
 Language: de
 
-Profile: [MII PR Kardio Geräteprogrammierung](StructureDefinition-mii-pr-kardio-geraeteprogrammierung.md)
+Profil: [MII PR Kardio Geräteprogrammierung](StructureDefinition-mii-pr-kardio-geraeteprogrammierung.md)
 
 **status**: Final
 
 **code**: The brady pacing mode according to the NBG standard
 
-**subject**: [Device: status = active; manufacturer = Medtronic; type = Implantable defibrillator](Device-mii-exa-kardio-device-icd.md)
+**subject**: [Device: status = active; manufacturer = Medtronic; type = Implantierbarer Defibrillator](Device-mii-exa-kardio-device-icd.md)
 
-**focus**: [DeviceMetric: type = MDC_IDC_SET_BRADY_MODE; category = setting](DeviceMetric-mii-exa-kardio-nbg-schrittmachermodus.md)
+**focus**: [DeviceMetric: type = The brady pacing mode according to the NBG standard.; category = setting](DeviceMetric-mii-exa-kardio-nbg-schrittmachermodus.md)
 
 **effective**: 2025-05-14 14:33:12+0200
 

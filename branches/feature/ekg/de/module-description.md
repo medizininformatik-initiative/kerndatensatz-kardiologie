@@ -1,11 +1,8 @@
 # Beschreibung des Moduls - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Beschreibung des Moduls**
-
 ## Beschreibung des Moduls
 
-## Einleitung
+### Einleitung
 
 Das Modul Kardiologie dient der Datenerfassung in strukturierter und standardisierter Form, sodass fachspezifische Informationen zu kardiovaskulären Erkrankungen erfasst werden können. Der verwendete Datensatz umfasst eine Reihe von qualitativen und quantitativen Parametern, die eine Datengrundlage liefern für Diagnostik und Behandlung kardiovaskulärer Erkrankungen. Zudem sind sogenannte prädiktive Score-Parameter eingeschlossen, die aufgrund dieser Daten Wahrscheinlichkeiten für kardiovaskuläre Events repräsentieren und den Einfluss von Medikation und Lebensführung einbeziehen.
 
@@ -21,7 +18,7 @@ Das Kerndatensatzmodul Kardiologie wurde als eigenständiges Modul des Kerndaten
 
 (aus: [Medizininformatik Initiative Webseite](https://www.medizininformatik-initiative.de/de/der-kerndatensatz-der-medizininformatik-initiative))
 
-## Zielsetzung
+### Zielsetzung
 
 Die im Modul Kardiologie festgelegten Parameter bestimmen die Dateninhalte, die als Patienten - und Versorgungsdaten in der Klinik als auch im Forschungskontext Verwendung finden und langfristig von den Datenintegrationszentren (DIZ) in standardisierter Form bereitgestellt werden können. Die Gesamtheit des kardiologischen Datensatzes enthält neben hoch-spezialisierten Parametern, die gezielt kardiologische Informationen abbilden, auch solche, die notwendigerweise die Person identifizieren und auch grundlegende andere Informationen. Diese sind im Modul Kardiologie abgebildet jedoch werden die Profile und Codierungen aus bereits bestehenden Modulen übernommen, und somit in das System der KDS Module ([Modul Person](https://simplifier.net/packages/de.medizininformatikinitiative.kerndatensatz.person/2025.0.1/~introduction), [Modul ICU](https://simplifier.net/medizininformatikinitiative-modul-intensivmedizin), u.a.) eingebettet und verlinkt. Damit werden die Daten über die Fachgebiete hinweg standardisiert und integriert, zudem werden gesetzliche Standards wie ISiK berücksichtigt, so dass langfristig eine übergreifende Datenerhebung ermöglicht wird.
 
@@ -35,7 +32,7 @@ Das Modul Kardiologie soll in den Datenintegrationszentren (DIZ) bei der Aufbere
 
 -------
 
-## Spezifikation der Parameter
+### Spezifikation der Parameter
 
 Das Modul adressiert:
 

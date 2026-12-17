@@ -1,18 +1,6 @@
 # MII VS Kardio Klappenvitium [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio Klappenvitium [SNOMED CT]**
-
 ## ValueSet: MII VS Kardio Klappenvitium [SNOMED CT] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-snomedct | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-09-16 | *Maschinenlesbarer Name*:MII_VS_Kardio_Klappenvitium_SNOMEDCT |
-
- 
-SNOMED CT Codes für Klappenerkrankungen 
 
  **References** 
 
@@ -71,7 +59,7 @@ SNOMED CT Codes für Klappenerkrankungen
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -80,7 +68,7 @@ SNOMED CT Codes für Klappenerkrankungen
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "368009:{116676008=49755003,363698007=17401000},{246112005=24484000}"
       }]

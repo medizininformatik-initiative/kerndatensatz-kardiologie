@@ -1,13 +1,10 @@
 # Profile: Risikofaktoren - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Profile: Risikofaktoren**
-
 ## Profile: Risikofaktoren
 
-## Profile
+### Profile
 
-### MII PR Kardio Observation Rauchen — StructureDefinition
+#### MII PR Kardio Observation Rauchen — StructureDefinition
 
 **Zweck:** Erfassung des Rauchverhaltens.
 

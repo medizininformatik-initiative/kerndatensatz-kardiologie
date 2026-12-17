@@ -1,19 +1,6 @@
 # MII VS Kardio Modifizierte Rankin Skala - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio Modifizierte Rankin Skala**
-
 ## ValueSet: MII VS Kardio Modifizierte Rankin Skala 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-modifizierte-rankin-skala | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-09-05 | *Maschinenlesbarer Name*:MII_VS_Kardio_Modifizierte_Rankin_Skala |
-| **Copyright/Rechtliches**: Public Domain | |
-
- 
-Stufen der modifizierten Rankin-Skala 
 
  **References** 
 

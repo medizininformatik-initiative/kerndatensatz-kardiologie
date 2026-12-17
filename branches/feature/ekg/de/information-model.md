@@ -1,8 +1,5 @@
 # Informationsmodell (UML) - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Informationsmodell (UML)**
-
 ## Informationsmodell (UML)
 
 Das Informationsmodell des Kardiologie-Moduls ist im Github-Repository des Moduls Kardiologie verfügbar:
@@ -10,7 +7,7 @@ Das Informationsmodell des Kardiologie-Moduls ist im Github-Repository des Modul
 * **[`information-model/Klassendiagramm.puml`](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/files/UML.puml)** (PlantUML-Format)
 * **[`information-model/Klassendiagramm.svg`](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/files/UML.svg)** (gerendertes SVG)
 
-## Abbildung des Informationsmodells
+### Abbildung des Informationsmodells
 
 ![](Klassendiagramm.svg)
 

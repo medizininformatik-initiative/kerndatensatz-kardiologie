@@ -1,20 +1,16 @@
 # MII EXA Kardio Device ICD - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio Device ICD**
-
 ## Beispiel Device: MII EXA Kardio Device ICD
 
 Language: de
 
-Profile: [MII PR Kardio Device](StructureDefinition-mii-pr-kardio-device.md)
+Profil: [MII PR Kardio Device](StructureDefinition-mii-pr-kardio-device.md)
 
 **status**: Active
 
 **manufacturer**: Medtronic
 
-**type**: Implantable defibrillator
+**type**: Implantierbarer Defibrillator
 
 **patient**: Beispielpatient
 
@@ -35,9 +31,9 @@ Profile: [MII PR Kardio Device](StructureDefinition-mii-pr-kardio-device.md)
   "type" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "72506001",
-      "display" : "Implantable defibrillator"
+      "display" : "Implantierbarer Defibrillator"
     }]
   },
   "patient" : {

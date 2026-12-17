@@ -1,15 +1,12 @@
 # Profile: Anamnese - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Profile: Anamnese**
-
 ## Profile: Anamnese
 
 Die Anamnese bildet den fachlichen Schwerpunkt des Kardiologie-Moduls. Sie umfasst eine Vielzahl, im Rahmen der Patientenvorgeschichte und -befragung, zu erhebenden Angaben: kardiologische Diagnosen, Vitalparameter, Medikation sowie eine Reihe kardiologisch relevanter Einzelangaben (u. a. Klappenvitien, Krankenhausaufenthalte im letzten Jahr oder atherosklerotische Ereignisse).
 
-## Profile
+### Profile
 
-### MII PR Kardio Diagnose — StructureDefinition
+#### MII PR Kardio Diagnose — StructureDefinition
 
 **Zweck:** Profil zur Abbildung einer Diagnose im Kontext der Kardiologie.
 
@@ -23,7 +20,7 @@ Die Anamnese bildet den fachlichen Schwerpunkt des Kardiologie-Moduls. Sie umfas
 * `recorder` als Must-support
 * `asserter` als Must-support
 
-### MII PR Kardio Diagnose Prozedur Nein Unbekannt — StructureDefinition
+#### MII PR Kardio Diagnose Prozedur Nein Unbekannt — StructureDefinition
 
 **Zweck:** Dieses Profil bildet das anamnestische Nichtvorliegen einer Diagnose bzw. Prozedur, oder die Unklarheit darüber, ab.
 
@@ -37,7 +34,7 @@ Die Anamnese bildet den fachlichen Schwerpunkt des Kardiologie-Moduls. Sie umfas
 * `code` umfasst ACRIBiS-spezifische Kodierung "kardio" (analog zu MII_PR_Diagnose_Condition)
 * `category` mit required Binding auf ObservationCategoryCodes
 
-### MII PR Kardio Atherosklerotisches Erstereignis — StructureDefinition
+#### MII PR Kardio Atherosklerotisches Erstereignis — StructureDefinition
 
 **Zweck:** Profil zur Erfassung des Datums des ersten atherosklerotischen Ereignisses.
 
@@ -54,7 +51,7 @@ Die Anamnese bildet den fachlichen Schwerpunkt des Kardiologie-Moduls. Sie umfas
 * `component[datum].code` fixiert auf SNOMED CT Code 432213005 (Date of diagnosis)
 * `component[datum].value[x]` als valueDateTime zur Angabe des Datum des bezeichneten atherosklerotischen Ereignisses (z.B. Herzinfarkt, Apoplex, pAVK, …)
 
-### MII PR Kardio Anzahl KH Aufenthalte wg HF — StructureDefinition
+#### MII PR Kardio Anzahl KH Aufenthalte wg HF — StructureDefinition
 
 **Zweck:** Profil zur Erfassung der Anzahl von Krankenhausaufenthalten wegen Herzinsuffizienz.
 
@@ -69,7 +66,7 @@ Die Anamnese bildet den fachlichen Schwerpunkt des Kardiologie-Moduls. Sie umfas
 * `component` geslicet für `Grund` mit SNOMED CT Code 406524005 (Reason for visit diagnosis)
 * `component[Grund].valueCodeableConcept` fixiert auf SNOMED CT Code 84114007 (Heart failure)
 
-### MII PR Kardio Klappenvitium — StructureDefinition
+#### MII PR Kardio Klappenvitium — StructureDefinition
 
 **Zweck:** Profil zur Abbildung einer Herzklappenerkrankung.
 

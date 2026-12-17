@@ -1,18 +1,6 @@
 # MII CS Kardio Modifizierte Rankin Skala - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Kardio Modifizierte Rankin Skala**
-
 ## CodeSystem: MII CS Kardio Modifizierte Rankin Skala 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-04-29 | *Maschinenlesbarer Name*:MII_CS_Kardio_Modifizierte_Rankin_Skala |
-
- 
-Beeinträchtigung des Patienten nach Schlaganfall 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 

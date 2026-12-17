@@ -1,18 +1,6 @@
 # MII VS Kardio Kardiale Deviceimplantation Körperstelle [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio Kardiale Deviceimplantation Körperstelle [SNOMED CT]**
-
 ## ValueSet: MII VS Kardio Kardiale Deviceimplantation Körperstelle [SNOMED CT] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-kardiale-deviceimplantation-koerperstelle-snomedct | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-09-05 | *Maschinenlesbarer Name*:MII_VS_Kardio_Kardiale_Deviceimplantation_Koerperstelle_SNOMEDCT |
-
- 
-Dieses Value Set bildet die Körperstellen, an denen eine Implantation eines kardialen Devices stattfindet, ab. 
 
  **References** 
 

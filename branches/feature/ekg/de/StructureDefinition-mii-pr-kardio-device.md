@@ -1,23 +1,11 @@
 # MII PR Kardio Device - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio Device**
-
 ## Ressourcenprofil: MII PR Kardio Device 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-device | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-12-10 | *Maschinenlesbarer Name*:MII_PR_Kardio_Device |
-
- 
-Profil zur Abbildung eines implantierten Herzschrittmachers, Defibrillators oder ventrikulären Unterstützungssystems. 
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Kardio Kardiale Deviceimplantation](StructureDefinition-mii-pr-kardio-kardiale-deviceimplantation.md)
-* Examples for this Profile: [Device/mii-exa-kardio-device-icd](Device-mii-exa-kardio-device-icd.md)
+* Refer to this Profil: [MII PR Kardio Kardiale Deviceimplantation](StructureDefinition-mii-pr-kardio-kardiale-deviceimplantation.md)
+* Examples for this Profil: [Device/mii-exa-kardio-device-icd](Device-mii-exa-kardio-device-icd.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-device.json)
 
@@ -45,11 +33,6 @@ Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html)
 
 Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html) 
 
-** Summary **
-
-Mandatory: 5 elements
- Must-Support: 8 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -69,11 +52,6 @@ Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html)
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Device](http://hl7.org/fhir/R4/device.html) 
-
-** Summary **
-
-Mandatory: 5 elements
- Must-Support: 8 elements
 
  
 

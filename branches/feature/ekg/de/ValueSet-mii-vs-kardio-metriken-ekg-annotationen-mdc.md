@@ -1,18 +1,6 @@
 # MII VS Kardio Metriken EKG Annotationen [MDC] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio Metriken EKG Annotationen [MDC]**
-
 ## ValueSet: MII VS Kardio Metriken EKG Annotationen [MDC] (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-metriken-ekg-annotationen-mdc | *Version*:2027.0.0-ballot |
-| Draft Stand: 2025-07-30 | *Maschinenlesbarer Name*:MII_VS_Kardio_Metriken_EKG_Annotationen_MDC |
-
- 
-ISO/IEEE 11073 Codes für Metriken (Part 2) und EKG Annotationen (Part 10) 
 
  **References** 
 

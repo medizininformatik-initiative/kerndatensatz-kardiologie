@@ -1,23 +1,11 @@
 # MII PR Kardio EKG Gerät VMD - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio EKG Gerät VMD**
-
 ## Ressourcenprofil: MII PR Kardio EKG Gerät VMD ( Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-vmd | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-27 | *Maschinenlesbarer Name*:MII_PR_Kardio_EKG_Geraet_VMD |
-
- 
-Profil zur Abbildung eines EKG-Gerätes. 
 
 **Usages:**
 
-* Refer to this Profile: [MII PR Kardio EKG Annotation](StructureDefinition-mii-pr-kardio-ekg-annotation.md), [MII PR Kardio EKG Durchführung](StructureDefinition-mii-pr-kardio-ekg-durchfuehrung.md), [MII PR Kardio EKG Kanal](StructureDefinition-mii-pr-kardio-ekg-kanal.md) and [MII PR Kardio EKG Referenz](StructureDefinition-mii-pr-kardio-ekg-referenz.md)
-* Examples for this Profile: [Device/mii-exa-kardio-ekg-geraet-mortara](Device-mii-exa-kardio-ekg-geraet-mortara.md)
+* Refer to this Profil: [MII PR Kardio EKG Annotation](StructureDefinition-mii-pr-kardio-ekg-annotation.md), [MII PR Kardio EKG Durchführung](StructureDefinition-mii-pr-kardio-ekg-durchfuehrung.md), [MII PR Kardio EKG Kanal](StructureDefinition-mii-pr-kardio-ekg-kanal.md) and [MII PR Kardio EKG Referenz](StructureDefinition-mii-pr-kardio-ekg-referenz.md)
+* Examples for this Profil: [Device/mii-exa-kardio-ekg-geraet-mortara](Device-mii-exa-kardio-ekg-geraet-mortara.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.json)
 
@@ -43,17 +31,6 @@ Diese Struktur ist abgeleitet von [VmdDevice](http://hl7.org/fhir/uv/pocd/1.0.0-
 
 Diese Struktur ist abgeleitet von [VmdDevice](http://hl7.org/fhir/uv/pocd/1.0.0-202609-ballot3/StructureDefinition-VmdDevice.html) 
 
-** Summary **
-
-Mandatory: 4 elements
- Must-Support: 8 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Device.deviceName
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -71,17 +48,6 @@ Diese Struktur ist abgeleitet von [VmdDevice](http://hl7.org/fhir/uv/pocd/1.0.0-
 #### Constraints
 
 Diese Struktur ist abgeleitet von [VmdDevice](http://hl7.org/fhir/uv/pocd/1.0.0-202609-ballot3/StructureDefinition-VmdDevice.html) 
-
-** Summary **
-
-Mandatory: 4 elements
- Must-Support: 8 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Device.deviceName
 
  
 

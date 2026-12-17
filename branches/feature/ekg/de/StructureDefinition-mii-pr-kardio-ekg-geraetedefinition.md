@@ -1,22 +1,10 @@
 # MII PR Kardio EKG Gerätedefinition - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio EKG Gerätedefinition**
-
 ## Ressourcenprofil: MII PR Kardio EKG Gerätedefinition ( Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraetedefinition | *Version*:2027.0.0-ballot |
-| Draft Stand: 2025-05-22 | *Maschinenlesbarer Name*:MII_PR_Kardio_EKG_Geraetedefinition |
-
- 
-Profil zur Abbildung einer EKG-Gerätedefinition. 
 
 **Usages:**
 
-* Examples for this Profile: [DeviceDefinition/mii-exa-kardio-ekg-geraetedefinition-mortara](DeviceDefinition-mii-exa-kardio-ekg-geraetedefinition-mortara.md)
+* Examples for this Profil: [DeviceDefinition/mii-exa-kardio-ekg-geraetedefinition-mortara](DeviceDefinition-mii-exa-kardio-ekg-geraetedefinition-mortara.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-ekg-geraetedefinition.json)
 
@@ -42,11 +30,6 @@ Diese Struktur ist abgeleitet von [DeviceDefinition](http://hl7.org/fhir/R4/devi
 
 Diese Struktur ist abgeleitet von [DeviceDefinition](http://hl7.org/fhir/R4/devicedefinition.html) 
 
-** Summary **
-
-Mandatory: 2 elements
- Must-Support: 2 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -64,11 +47,6 @@ Diese Struktur ist abgeleitet von [DeviceDefinition](http://hl7.org/fhir/R4/devi
 #### Constraints
 
 Diese Struktur ist abgeleitet von [DeviceDefinition](http://hl7.org/fhir/R4/devicedefinition.html) 
-
-** Summary **
-
-Mandatory: 2 elements
- Must-Support: 2 elements
 
  
 

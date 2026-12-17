@@ -1,15 +1,12 @@
 # Profile: Diagnostik - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Profile: Diagnostik**
-
 ## Profile: Diagnostik
 
 Profile dieser Kategorie bilden objektiv erhobene Mess- und Befunddaten ab, sofern diese nicht bereits in anderen KDS Modulen abgebildet sind. Zentral für die Abbildung ist der Code, Zeitpunkt/Periode und Messwert inkl. Einheit sowie zugehörige Referenzintervalle.
 
-## Profile
+### Profile
 
-### MII PR Kardio Linksventrikulaere Ejektionsfraktion — StructureDefinition
+#### MII PR Kardio Linksventrikulaere Ejektionsfraktion — StructureDefinition
 
 **Zweck** Angabe eines Untersuchungsergebnisses zur LVEF mittels Echokardiographie.
 

@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"2"}
     h3,h4,h5,h6{--heading-prefix:"2"}</style>
@@ -139,14 +141,14 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Modul Kardio DE</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-ballot - ballot
 
 
 
-  Germany
+  <img alt="Germany Flagge" src="../assets/images/deu.svg" height="16" title="Germany"/>
 
 
             </span>
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -178,7 +180,7 @@
     <a href="index.html">Home</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Modul
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Modul
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -197,7 +199,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Anwendungsfälle
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Anwendungsfälle
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -213,7 +215,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Technische Umsetzung
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Technische Umsetzung
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -262,7 +264,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Release Notes</b></li>
@@ -300,38 +302,29 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#änderungen-seit-202700-ballot-ballot-kommentierung-noch-nicht-veröffentlicht" id="markdown-toc-änderungen-seit-202700-ballot-ballot-kommentierung-noch-nicht-veröffentlicht">Änderungen seit 2027.0.0-ballot (Ballot-Kommentierung, noch nicht veröffentlicht)</a></li>
-  <li><a href="#version-202700-ballot-ballot-version" id="markdown-toc-version-202700-ballot-ballot-version">Version 2027.0.0-ballot (Ballot-Version)</a>    <ul>
-      <li><a href="#änderungen-seit-202700-ballotrc1" id="markdown-toc-änderungen-seit-202700-ballotrc1">Änderungen seit 2027.0.0-ballot.rc1</a></li>
-    </ul>
-  </li>
-  <li><a href="#version-202700-ballotrc1-release-candidate-für-ballot-in-q42026" id="markdown-toc-version-202700-ballotrc1-release-candidate-für-ballot-in-q42026">Version 2027.0.0-ballot.rc1 (Release Candidate für Ballot in Q4/2026)</a>    <ul>
-      <li><a href="#änderungen-seit-202600-alpha3" id="markdown-toc-änderungen-seit-202600-alpha3">Änderungen seit 2026.0.0-alpha.3</a></li>
-      <li><a href="#cicd--infrastruktur" id="markdown-toc-cicd--infrastruktur">CI/CD &amp; Infrastruktur</a></li>
-    </ul>
-  </li>
-  <li><a href="#version-202600-alpha3-aktuell---120626-1455" id="markdown-toc-version-202600-alpha3-aktuell---120626-1455">Version 2026.0.0-alpha.3 (aktuell - 12.06.26 14:55)</a>    <ul>
-      <li><a href="#features" id="markdown-toc-features">Features</a></li>
-      <li><a href="#änderungen-und-verbesserungen" id="markdown-toc-änderungen-und-verbesserungen">Änderungen und Verbesserungen</a></li>
-    </ul>
-  </li>
+  <li><a href="#stand-des-main-branches" id="markdown-toc-stand-des-main-branches">Stand des Main-Branches</a></li>
+  <li><a href="#version-202700-ballot-ballot-version" id="markdown-toc-version-202700-ballot-ballot-version">Version 2027.0.0-ballot (Ballot-Version)</a></li>
+  <li><a href="#version-202700-ballotrc1-release-candidate-für-ballot-in-q42026" id="markdown-toc-version-202700-ballotrc1-release-candidate-für-ballot-in-q42026">Version 2027.0.0-ballot.rc1 (Release Candidate für Ballot in Q4/2026)</a></li>
+  <li><a href="#version-202600-alpha3-aktuell---120626-1455" id="markdown-toc-version-202600-alpha3-aktuell---120626-1455">Version 2026.0.0-alpha.3 (aktuell - 12.06.26 14:55)</a></li>
   <li><a href="#version-202600-alpha2" id="markdown-toc-version-202600-alpha2">Version 2026.0.0-alpha.2</a></li>
   <li><a href="#version-202600-alpha1" id="markdown-toc-version-202600-alpha1">Version 2026.0.0-alpha.1</a></li>
   <li><a href="#release-zyklus" id="markdown-toc-release-zyklus">Release-Zyklus</a></li>
 </ul>
 
 </div>
-
 <p>Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten.</p>
 
 <p>Die aktuelle Version des Kardiologie-Moduls ist <strong>2027.0.0-ballot</strong>.</p>
 
-<h2 id="änderungen-seit-202700-ballot-ballot-kommentierung-noch-nicht-veröffentlicht">Änderungen seit 2027.0.0-ballot (Ballot-Kommentierung, noch nicht veröffentlicht)</h2>
+<h3 id="stand-des-main-branches">Stand des Main-Branches</h3>
 
-<h4 id="profil-updates">Profil-Updates</h4>
+<h4 id="änderungen-seit-202700-ballot-ballot-kommentierung-noch-nicht-veröffentlicht">Änderungen seit 2027.0.0-ballot (Ballot-Kommentierung, noch nicht veröffentlicht)</h4>
+
+<h5 id="profil-updates">Profil-Updates</h5>
 
 <ul>
   <li>LVEF: Referenzbereiche gemäß ESC-Leitlinie Herzinsuffizienz 2026 aktualisiert (Kategorie HFmrEF entfällt): <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/93">#93</a></li>
@@ -341,17 +334,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Kardiale Deviceimplantation: <code class="language-plaintext highlighter-rouge">focalDevice</code> nicht mehr verpflichtend, <code class="language-plaintext highlighter-rouge">focalDevice.manipulated</code> auf <code class="language-plaintext highlighter-rouge">MII PR Kardio Device</code> eingeschränkt: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/99">#99</a></li>
   <li>Rauchen: Kurzbeschreibungen und Definitionen der Components überarbeitet: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/101">#101</a></li>
   <li>Korrekturen an Descriptions (Atherosklerotisches Erstereignis, Anzahl KH-Aufenthalte, Invariante <code class="language-plaintext highlighter-rouge">mii-kardio-pos-int</code>) und an der Slicing-Description im Erstereignis-Profil: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100">#100</a></li>
+  <li>NYHA: Der LOINC-Code ist optional. Wenn er verwendet werden sollte, müssten die Ergebnisse in Observation.component, da es sich um ein Panel handelt, bestehend aus subjektiver und objektiver Einschätzung der Einschränkungen (https://loinc.org/93124-6). Später sollte das Profil dahingehend verbessert werden.</li>
 </ul>
 
-<h4 id="terminologie">Terminologie</h4>
+<h5 id="terminologie">Terminologie</h5>
 
 <ul>
+  <li>SNOMED: Wechsel von der internationalen Edition auf die deutsche</li>
   <li>SNOMED-PCE für operative Klappeneingriffe: Zugang auf „Percutaneous approach - access“ korrigiert: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/pull/96">#96</a></li>
   <li>Id des ValueSets <code class="language-plaintext highlighter-rouge">MII_VS_Kardio_Kardiale_Deviceimplantation_SNOMEDCT</code> korrigiert (<code class="language-plaintext highlighter-rouge">…-scnomedct</code> → <code class="language-plaintext highlighter-rouge">…-snomedct</code>); <strong>die Canonical-URL ändert sich dadurch</strong>: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100">#100</a></li>
   <li>Namens- und Titelkorrekturen: <code class="language-plaintext highlighter-rouge">MII_VS_Kardio_Atherosklerotisches_Ereignis_SNOMEDCT</code>, Titel „Deviceimplantation“ (3 ValueSets): <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100">#100</a></li>
 </ul>
 
-<h4 id="dokumentation">Dokumentation</h4>
+<h5 id="dokumentation">Dokumentation</h5>
 
 <ul>
   <li>IG-Texte überarbeitet: Widersprüche zwischen Text und Profilen, Akronym-Auflösungen (ACRIBiS, CAEHR), Tippfehler; Gliederung der Datensatzseite am Klassendiagramm ausgerichtet; Hinweis auf vorbereitete, noch nicht verwendete Terminologien: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100">#100</a></li>
@@ -359,7 +354,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Nicht abgestimmter Entwurf des CapabilityStatements entfernt: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100">#100</a></li>
 </ul>
 
-<h4 id="sonstiges">Sonstiges</h4>
+<h5 id="sonstiges">Sonstiges</h5>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">packageId</code> in <code class="language-plaintext highlighter-rouge">sushi-config.yaml</code> ergänzt: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/92">#92</a></li>
@@ -367,11 +362,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>QC-Regeln (<code class="language-plaintext highlighter-rouge">qc/custom.rules.yaml</code>) überarbeitet: Questionnaire und Library aufgenommen, ImplementationGuide von den Namenskonventionen ausgenommen, Prefix-Kürzel vereinheitlicht</li>
 </ul>
 
-<h2 id="version-202700-ballot-ballot-version">Version 2027.0.0-ballot (Ballot-Version)</h2>
+<h3 id="version-202700-ballot-ballot-version">Version 2027.0.0-ballot (Ballot-Version)</h3>
 
-<h3 id="änderungen-seit-202700-ballotrc1">Änderungen seit 2027.0.0-ballot.rc1</h3>
+<h4 id="änderungen-seit-202700-ballotrc1">Änderungen seit 2027.0.0-ballot.rc1</h4>
 
-<h4 id="terminologie-1">Terminologie</h4>
+<h5 id="terminologie-1">Terminologie</h5>
 
 <ul>
   <li>Vereinfachen der SNOMED PCE für schwere spontane Blutung: <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/87">#87</a></li>
@@ -380,23 +375,23 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Das VS-Binding im Profil <code class="language-plaintext highlighter-rouge">MII PR Kardio Kardiale Deviceimplantation</code> für <code class="language-plaintext highlighter-rouge">bodySite</code> wurde von <code class="language-plaintext highlighter-rouge">required</code> auf <code class="language-plaintext highlighter-rouge">extensible</code> geändert. Außerdem sind jetzt auch andere Codes als SNOMED per Slicing erlaubt.</li>
 </ul>
 
-<h4 id="dependency-updates">Dependency-Updates</h4>
+<h5 id="dependency-updates">Dependency-Updates</h5>
 <ul>
   <li>Update der Dependencies auf die Version 2027.0.0-ballot der KDS Module Basis und Meta</li>
 </ul>
 
-<h4 id="dokumentation-1">Dokumentation</h4>
+<h5 id="dokumentation-1">Dokumentation</h5>
 <ul>
   <li>Sprache für alle Ressourcen auf <code class="language-plaintext highlighter-rouge">de</code> gesetzt</li>
 </ul>
 
-<h2 id="version-202700-ballotrc1-release-candidate-für-ballot-in-q42026">Version 2027.0.0-ballot.rc1 (Release Candidate für Ballot in Q4/2026)</h2>
+<h3 id="version-202700-ballotrc1-release-candidate-für-ballot-in-q42026">Version 2027.0.0-ballot.rc1 (Release Candidate für Ballot in Q4/2026)</h3>
 
 <p>Ballot Release Candidate für den Release-Zyklus 2027. FHIR-Package: <code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.kardiologie</code> 2027.0.0-ballot.rc1 (auch als Asset an diesem Release angehängt).</p>
 
-<h3 id="änderungen-seit-202600-alpha3">Änderungen seit 2026.0.0-alpha.3</h3>
+<h4 id="änderungen-seit-202600-alpha3">Änderungen seit 2026.0.0-alpha.3</h4>
 
-<h4 id="terminologie--versions-pinning">Terminologie &amp; Versions-Pinning</h4>
+<h5 id="terminologie--versions-pinning">Terminologie &amp; Versions-Pinning</h5>
 
 <ul>
   <li>SNOMED-CT-Version auf 20260701 gesetzt gemäß MII Terminology Version Policy (Alias und Parameters-Datei)</li>
@@ -404,7 +399,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>ValueSets für ICD-10-GM, Alpha-ID und OPS auf MII-Versionen aktualisiert</li>
 </ul>
 
-<h4 id="profil-updates-1">Profil-Updates</h4>
+<h5 id="profil-updates-1">Profil-Updates</h5>
 
 <ul>
   <li>Profil <code class="language-plaintext highlighter-rouge">MII_PR_Kardio_Observation_Rauchen</code>: Komponenten und Beispiel aktualisiert</li>
@@ -413,7 +408,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">MII_PR_Kardio_FollowUp</code>: Verschiedene Issues behoben</li>
 </ul>
 
-<h4 id="beispiele--instanzen">Beispiele &amp; Instanzen</h4>
+<h5 id="beispiele--instanzen">Beispiele &amp; Instanzen</h5>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">MII_EXA_Kardio_Raucherstatus</code> aktualisiert</li>
@@ -421,14 +416,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Kleine Korrekturen in Questionnaire Response-Examples</li>
 </ul>
 
-<h4 id="ig-publikation--dokumentation">IG-Publikation &amp; Dokumentation</h4>
+<h5 id="ig-publikation--dokumentation">IG-Publikation &amp; Dokumentation</h5>
 
 <ul>
   <li>IG erstellt; Status: <code class="language-plaintext highlighter-rouge">draft</code></li>
   <li>UML-Diagramm aktualisiert</li>
 </ul>
 
-<h4 id="abhängigkeiten">Abhängigkeiten</h4>
+<h5 id="abhängigkeiten">Abhängigkeiten</h5>
 
 <ul>
   <li>ISiK Stufe 6 (<code class="language-plaintext highlighter-rouge">de.gematik.isik: 6.0.0</code>) hinzugefügt</li>
@@ -437,7 +432,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">de.medizininformatikinitiative.kerndatensatz.base</code> und <code class="language-plaintext highlighter-rouge">meta</code> auf 2026.0.x</li>
 </ul>
 
-<h3 id="cicd--infrastruktur">CI/CD &amp; Infrastruktur</h3>
+<h4 id="cicd--infrastruktur">CI/CD &amp; Infrastruktur</h4>
 
 <ul>
   <li>GitHub Actions Workflows für FHIR-Validierung integriert (reusable workflows von kerndatensatz-meta)</li>
@@ -446,11 +441,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <hr />
 
-<h2 id="version-202600-alpha3-aktuell---120626-1455">Version 2026.0.0-alpha.3 (aktuell - 12.06.26 14:55)</h2>
+<h3 id="version-202600-alpha3-aktuell---120626-1455">Version 2026.0.0-alpha.3 (aktuell - 12.06.26 14:55)</h3>
 
 <p>Diese Version ist die Veröffentlichung des MII Moduls Kardiologie vor dem ersten Ballot-Verfahren.</p>
 
-<h3 id="features">Features</h3>
+<h4 id="features">Features</h4>
 
 <ul>
   <li>Profile zur Abbildung von Datenitems im Kontext der ACRIBiS-Studie</li>
@@ -458,7 +453,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Hinweise und Hilfen zur Implementierung im zugehörigen Github-Repo/MII-Zulip-Chat</li>
 </ul>
 
-<h3 id="änderungen-und-verbesserungen">Änderungen und Verbesserungen</h3>
+<h4 id="änderungen-und-verbesserungen">Änderungen und Verbesserungen</h4>
 
 <ul>
   <li><code class="language-plaintext highlighter-rouge">feat</code>: Questionnaire MII_QN_Kardio_Acribis_Study_FollowUp</li>
@@ -471,19 +466,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <hr />
 
-<h2 id="version-202600-alpha2">Version 2026.0.0-alpha.2</h2>
+<h3 id="version-202600-alpha2">Version 2026.0.0-alpha.2</h3>
 
 <p>(Vorgängerversion — siehe Simplifier für Details)</p>
 
 <hr />
 
-<h2 id="version-202600-alpha1">Version 2026.0.0-alpha.1</h2>
+<h3 id="version-202600-alpha1">Version 2026.0.0-alpha.1</h3>
 
 <p>(Initialer Release — siehe Simplifier für Details)</p>
 
 <hr />
 
-<h2 id="release-zyklus">Release-Zyklus</h2>
+<h3 id="release-zyklus">Release-Zyklus</h3>
 
 <ul>
   <li><strong>Vorschauversionen (2026.0.0-alpha.1, 2026.0.0-alpha.2, …):</strong> Entwicklungsstand, aktive Diskussion und Iteration, keine ballotierten Inhalte</li>
@@ -506,9 +501,11 @@ https://simplifier.net/MII-Erweiterungsmodul-Kardiologie/~releases</p>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -517,7 +514,11 @@ https://simplifier.net/MII-Erweiterungsmodul-Kardiologie/~releases</p>
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Sun, Dec 13, 2026 17:18+0000">2026-12-13</span>
+          Erstellt 
+  <span title="2026-12-17 15:14:00 +0000">
+    2026-12-17
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -527,9 +528,8 @@ https://simplifier.net/MII-Erweiterungsmodul-Kardiologie/~releases</p>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -551,7 +551,9 @@ https://simplifier.net/MII-Erweiterungsmodul-Kardiologie/~releases</p>
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |

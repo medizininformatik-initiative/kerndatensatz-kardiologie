@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"15"}
     h3,h4,h5,h6{--heading-prefix:"15"}</style>
@@ -139,14 +141,14 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Modul Kardio DE</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-ballot - ballot
 
 
 
-  Germany
+  <img alt="Germany Flagge" src="../assets/images/deu.svg" height="16" title="Germany"/>
 
 
             </span>
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -178,7 +180,7 @@
     <a href="index.html">Home</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Modul
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Modul
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -197,7 +199,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Anwendungsfälle
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Anwendungsfälle
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -213,7 +215,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Technische Umsetzung
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Technische Umsetzung
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -262,7 +264,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Terminologien</b></li>
@@ -300,22 +302,27 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-    <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
-</div>
 
+    <p><!-- white space is critical inside of capture --></p>
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#codesysteme-des-modul-kardiologie" id="markdown-toc-codesysteme-des-modul-kardiologie">CodeSysteme des Modul Kardiologie</a></li>
+  <li><a href="#valuesets" id="markdown-toc-valuesets">ValueSets</a></li>
+  <li><a href="#verwendung-von-codesystemen" id="markdown-toc-verwendung-von-codesystemen">Verwendung von Codesystemen</a></li>
+</ul>
+
+</div>
 <p>Die im Kardiologie-Modul angelegten und verwendeten Codesysteme und ValueSets zur standardisierten Kodierung von kardiovaskulären Daten sind im folgenden aufgelistet.</p>
 
-<h2 id="codesysteme-des-modul-kardiologie">CodeSysteme des Modul Kardiologie</h2>
+<h3 id="codesysteme-des-modul-kardiologie">CodeSysteme des Modul Kardiologie</h3>
 
 <table class="grid"><tr><th>URL</th><th>Version</th><th>Name / Title</th><th>Status</th><th>Flags</th><th>Count</th></tr><tr><td><a href="CodeSystem-mii-cs-kardio-acribis-questionnaire-answer.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-acribis-questionnaire-answer</a></td><td>2027.0.0-ballot</td><td>MII_CS_Kardio_Acribis_Questionnaire_Answer<br />MII CS Kardio ACRIBiS Questionnaire Answer</td><td>active</td><td>flat </td><td>8 (complete)</td></tr><tr><td><a href="CodeSystem-mii-cs-kardio-atherosklerotisches-ereignis.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-atherosklerotisches-ereignis</a></td><td>2027.0.0-ballot</td><td>MII_CS_Kardio_Atherosklerotisches_Ereignis<br />MII CS Kardio Atherosklerotisches Ereignis</td><td>active</td><td>flat </td><td>2 (complete)</td></tr><tr><td><a href="CodeSystem-mii-cs-kardio-lebensmittelpunkt.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-lebensmittelpunkt</a></td><td>2027.0.0-ballot</td><td>MII_CS_Kardio_Lebensmittelpunkt<br />MII CS Kardio Lebensmittelpunkt</td><td>draft: experimental</td><td>flat </td><td>1 (complete)</td></tr><tr><td><a href="CodeSystem-mii-cs-kardio-modifizierte-rankin-skala.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala</a></td><td>2027.0.0-ballot</td><td>MII_CS_Kardio_Modifizierte_Rankin_Skala<br />MII CS Kardio Modifizierte Rankin Skala</td><td>active</td><td>flat </td><td>10 (complete)</td></tr><tr><td><a href="CodeSystem-mii-cs-kardio-supplement-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-supplement-snomedct</a></td><td>2027.0.0-ballot</td><td>MII_CS_Kardio_Supplement_SNOMEDCT<br />MII CS Kardio Supplement [SNOMED CT]</td><td>active</td><td>flat </td><td>3 (supplement)</td></tr></table>
 
-<h2 id="valuesets">ValueSets</h2>
+<h3 id="valuesets">ValueSets</h3>
 
 <table class="grid"><tr><th>URL</th><th>Name / Title</th><th>Status</th><th>Flags</th><th>Source</th></tr><tr><td><a href="ValueSet-mii-vs-kardio-allergene-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-allergene-snomedct</a></td><td>MII_VS_Kardio_Allergene_SNOMEDCT<br />MII VS Kardio Allergene [SNOMED CT]</td><td>draft:experimental</td><td><span title="Intensional">I </span><span title="Extensional">E </span></td><td>SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-atherosklerotisches-ereignis-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-atherosklerotisches-ereignis-snomedct</a></td><td>MII_VS_Kardio_Atherosklerotisches_Ereignis_SNOMEDCT<br />MII VS Kardio Atherosklerotisches Ereignis [SNOMED CT]</td><td>active</td><td><span title="All Code System">A </span><span title="Intensional">I </span></td><td>Internal, SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-ekg-annotation-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ekg-annotation-snomedct</a></td><td>MII_VS_Kardio_EKG_Annotation_SNOMEDCT<br />MII VS Kardio EKG Annotation [SNOMED CT]</td><td>draft:experimental</td><td><span title="Intensional">I </span></td><td>SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-ekg-dateiformat.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ekg-dateiformat</a></td><td>MII_VS_Kardio_EKG_Dateiformat<br />MII VS Kardio EKG Dateiformat</td><td>draft:experimental</td><td><span title="Extensional">E </span></td><td>de.gematik.isik</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-ekg-kanaele-mdc.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ekg-kanaele-mdc</a></td><td>MII_VS_Kardio_EKG_Kanaele_MDC<br />MII VS Kardio EKG Kanäle [MDC]</td><td>draft:experimental</td><td><span title="Intensional">I </span></td><td>hl7.terminology.r4</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-ekg-prozedur-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ekg-prozedur-snomedct</a></td><td>MII_VS_Kardio_EKG_Prozedur_SNOMEDCT<br />MII VS Kardio EKG Prozedur [SNOMED CT]</td><td>draft:experimental</td><td><span title="Intensional">I </span></td><td>SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-ethnie-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ethnie-snomedct</a></td><td>MII_VS_Kardio_Ethnie_SNOMEDCT<br />MII VS Kardio Ethnie [SNOMED CT]</td><td>draft:experimental</td><td><span title="Extensional">E </span></td><td>SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-extended-condition-severity-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-extended-condition-severity-snomedct</a></td><td>MII_VS_Kardio_Extended_Condition_Severity_SNOMEDCT<br />MII VS Kardio Extended Condition Severity [SNOMED CT]</td><td>active</td><td><span title="Extensional">E </span></td><td>SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-extended-mii-diagnosecodes-snomed.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-extended-mii-diagnosecodes-snomed</a></td><td>MII_VS_Kardio_Extended_MII_DiagnoseCodes_SNOMED<br />MII VS Kardio Extended MII DiagnoseCodes [SNOMED CT]</td><td>active</td><td><span title="Extensional">E </span><span title="Imports Valueset(s)">V </span></td><td>SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-geraeteprogrammierung-mdc.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-geraeteprogrammierung-mdc</a></td><td>MII_VS_Kardio_Geraeteprogrammierung_MDC<br />MII VS Kardio Geräteprogrammierung [MDC]</td><td>active</td><td><span title="Extensional">E </span></td><td>hl7.terminology.r4</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-geraetetyp-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-geraetetyp-snomedct</a></td><td>MII_VS_Kardio_Geraetetyp_SNOMEDCT<br />MII VS Kardio Gerätetyp [SNOMED CT]</td><td>active</td><td><span title="Intensional">I </span><span title="Extensional">E </span></td><td>SCT, THO</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-gewichtsveraenderung-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-gewichtsveraenderung-snomedct</a></td><td>MII_VS_Kardio_Gewichtsveraenderung_SNOMEDCT<br />MII VS Kardio Gewichtsveraenderung [SNOMED CT]</td><td>draft:experimental</td><td><span title="Extensional">E </span></td><td>SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-kardiale-deviceimplantation-koerperstelle-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-kardiale-deviceimplantation-koerperstelle-snomedct</a></td><td>MII_VS_Kardio_Kardiale_Deviceimplantation_Koerperstelle_SNOMEDCT<br />MII VS Kardio Kardiale Deviceimplantation Körperstelle [SNOMED CT]</td><td>active</td><td><span title="Extensional">E </span></td><td>SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-kardiale-deviceimplantation-ops.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-kardiale-deviceimplantation-ops</a></td><td>MII_VS_Kardio_Kardiale_Deviceimplantation_OPS<br />MII VS Kardio Kardiale Deviceimplantation [OPS]</td><td>active</td><td><span title="Intensional">I </span><span title="Extensional">E </span></td><td>THO, de.basisprofil.r4</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-kardiale-deviceimplantation-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-kardiale-deviceimplantation-snomedct</a></td><td>MII_VS_Kardio_Kardiale_Deviceimplantation_SNOMEDCT<br />MII VS Kardio Kardiale Deviceimplantation [SNOMED CT]</td><td>active</td><td><span title="Intensional">I </span></td><td>SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-klappenvitium-alphaid.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-alphaid</a></td><td>MII_VS_Kardio_Klappenvitium_ALPHAID<br />MII VS Kardio Klappenvitium [ALPHA-ID]</td><td>active</td><td><span title="Intensional">I </span></td><td>de.basisprofil.r4</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-klappenvitium-grad-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-grad-snomedct</a></td><td>MII_VS_Kardio_Klappenvitium_Grad_SNOMEDCT<br />MII VS Kardio Klappenvitium Grad [SNOMED CT]</td><td>active</td><td><span title="Intensional">I </span></td><td>SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-klappenvitium-icd.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd</a></td><td>MII_VS_Kardio_Klappenvitium_ICD<br />MII VS Kardio Klappenvitium [ICD 10 GM]</td><td>active</td><td><span title="Intensional">I </span><span title="Extensional">E </span></td><td>de.basisprofil.r4</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-klappenvitium-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-snomedct</a></td><td>MII_VS_Kardio_Klappenvitium_SNOMEDCT<br />MII VS Kardio Klappenvitium [SNOMED CT]</td><td>active</td><td><span title="Intensional">I </span><span title="Extensional">E </span></td><td>SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-lebensmittelpunkt-m49.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-lebensmittelpunkt-m49</a></td><td>MII_VS_Kardio_Lebensmittelpunkt_M49<br />MII VS Kardio Lebensmittelpunkt [M49]</td><td>draft:experimental</td><td><span title="All Code System">A </span><span title="Extensional">E </span></td><td>Internal, Other</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-metriken-ekg-annotationen-mdc.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-metriken-ekg-annotationen-mdc</a></td><td>MII_VS_Kardio_Metriken_EKG_Annotationen_MDC<br />MII VS Kardio Metriken EKG Annotationen [MDC]</td><td>draft:experimental</td><td><span title="Intensional">I </span></td><td>hl7.terminology.r4</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-modifizierte-rankin-skala.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-modifizierte-rankin-skala</a></td><td>MII_VS_Kardio_Modifizierte_Rankin_Skala<br />MII VS Kardio Modifizierte Rankin Skala</td><td>active</td><td><span title="All Code System">A </span></td><td>Internal</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-nein-unbekannt.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-nein-unbekannt</a></td><td>MII_VS_Kardio_Nein_Unbekannt<br />MII VS Kardio Nein Unbekannt</td><td>active</td><td><span title="Extensional">E </span></td><td>THO (V2)</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-nyha-klassen-snomedct.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-nyha-klassen-snomedct</a></td><td>MII_VS_Kardio_NYHA_Klassen_SNOMEDCT<br />MII VS Kardio NYHA Klassen [SNOMED CT]</td><td>active</td><td><span title="Intensional">I </span></td><td>SCT</td></tr><tr><td><a href="ValueSet-mii-vs-kardio-objekte-geraete-mdc.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-objekte-geraete-mdc</a></td><td>MII_VS_Kardio_Objekte_Geraete_MDC<br />MII VS Kardio MDC Objects Devices [MDC]</td><td>draft:experimental</td><td><span title="Intensional">I </span></td><td>hl7.terminology.r4</td></tr></table>
 
-<h3 id="hinweis-vorbereitete-terminologien">Hinweis: vorbereitete Terminologien</h3>
+<h4 id="hinweis-vorbereitete-terminologien">Hinweis: vorbereitete Terminologien</h4>
 
 <p>Die folgenden ValueSets bzw. CodeSysteme werden derzeit von keinem Profil des Moduls verwendet. Sie sind für zukünftige Umsetzungsstufen vorbereitet (vgl. <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/UML">Klassendiagramm</a>), mit Status <code class="language-plaintext highlighter-rouge">draft</code> und <code class="language-plaintext highlighter-rouge">experimental</code> gekennzeichnet und sollten bis dahin nicht implementiert werden:</p>
 
@@ -326,9 +333,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><code class="language-plaintext highlighter-rouge">MII_VS_Kardio_Allergene_SNOMEDCT</code> – Allergene; Allergien werden perspektivisch im KDS-Modul Basis/Person abgebildet</li>
 </ul>
 
-<h2 id="verwendung-von-codesystemen">Verwendung von Codesystemen</h2>
+<h3 id="verwendung-von-codesystemen">Verwendung von Codesystemen</h3>
 
-<table class="grid"><tr><th>URL</th><th>Version</th><th>Name / Title</th><th>Status</th><th>Flags</th><th>Count</th><th>References</th></tr><tr><td><a href="https://simplifier.net/resolve?scope=de.gematik.ti@1.3.1&amp;canonical=http://fhir.de/CodeSystem/bfarm/alpha-id">http://fhir.de/CodeSystem/bfarm/alpha-id</a></td><td></td><td>AlphaId<br />Alpha-ID</td><td>active</td><td>flat </td><td>0 (not-present)</td><td><a href="ValueSet-mii-vs-kardio-klappenvitium-alphaid.html">MII VS Kardio Klappenvitium [ALPHA-ID]</a>, <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/ValueSet-mii-vs-diagnose-alphaid.html">MII VS Diagnose Alpha-ID</a></td></tr><tr><td><a href="https://simplifier.net/resolve?scope=de.gematik.ti@1.3.1&amp;canonical=http://fhir.de/CodeSystem/bfarm/icd-10-gm">http://fhir.de/CodeSystem/bfarm/icd-10-gm</a></td><td></td><td>ICD10GM<br />ICD-10-GM</td><td>active</td><td>flat </td><td>0 (not-present)</td><td><a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0-ballot/ValueSet-mii-vs-diagnose-icd10gm.html">MII VS Diagnose ICD-10-GM</a>, <a href="ValueSet-mii-vs-kardio-klappenvitium-icd.html">MII VS Kardio Klappenvitium [ICD 10 GM]</a></td></tr><tr><td><a href="https://simplifier.net/resolve?scope=de.gematik.ti@1.3.1&amp;canonical=http://fhir.de/CodeSystem/bfarm/ops">http://fhir.de/CodeSystem/bfarm/ops</a></td><td></td><td>OPS<br />OPS</td><td>active</td><td>flat </td><td>0 (not-present)</td><td><a href="ValueSet-mii-vs-kardio-kardiale-deviceimplantation-ops.html">MII VS Kardio Kardiale Deviceimplantation [OPS]</a></td></tr><tr><td><a href="http://hl7.org/fhir/R4/codesystem-snomedct.html">http://snomed.info/sct</a></td><td></td><td>SNOMED_CT<br />SNOMED CT (all versions)</td><td>active</td><td>is-a flat compositional </td><td>0 (not-present)</td><td>16 references</td></tr><tr><td><a href="http://terminology.hl7.org/7.3.0/CodeSystem-data-absent-reason.html">http://terminology.hl7.org/CodeSystem/data-absent-reason</a></td><td>2.0.0</td><td>DataAbsentReason<br />DataAbsentReason</td><td>active / FMM5</td><td></td><td>15 (complete)</td><td><a href="ValueSet-mii-vs-kardio-geraetetyp-snomedct.html">MII VS Kardio Gerätetyp [SNOMED CT]</a>, <a href="ValueSet-mii-vs-kardio-kardiale-deviceimplantation-ops.html">MII VS Kardio Kardiale Deviceimplantation [OPS]</a></td></tr><tr><td><a href="http://terminology.hl7.org/7.3.0/CodeSystem-observation-category.html">http://terminology.hl7.org/CodeSystem/observation-category</a></td><td>2.0.0</td><td>ObservationCategoryCodes<br />Observation Category Codes</td><td>active</td><td>flat </td><td>10 (complete)</td><td><a href="http://hl7.org/fhir/R4/valueset-observation-category.html">Observation Category Codes</a></td></tr><tr><td><a href="http://terminology.hl7.org/7.3.0/CodeSystem-v2-0532.html">http://terminology.hl7.org/CodeSystem/v2-0532</a></td><td>3.0.0</td><td>ExpandedYesNoIndicator<br />expandedYes-NoIndicator</td><td>active</td><td>is-a flat </td><td>9 (complete)</td><td><a href="http://terminology.hl7.org/7.3.0/ValueSet-v2-0532.html">hl7VS-expandedYes-NoIndicator</a>, <a href="ValueSet-mii-vs-kardio-nein-unbekannt.html">MII VS Kardio Nein Unbekannt</a></td></tr><tr><td><a href="CodeSystem-mii-cs-kardio-atherosklerotisches-ereignis.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-atherosklerotisches-ereignis</a></td><td>2027.0.0-ballot</td><td>MII_CS_Kardio_Atherosklerotisches_Ereignis<br />MII CS Kardio Atherosklerotisches Ereignis</td><td>active</td><td>flat </td><td>2 (complete)</td><td><a href="ValueSet-mii-vs-kardio-atherosklerotisches-ereignis-snomedct.html">MII VS Kardio Atherosklerotisches Ereignis [SNOMED CT]</a></td></tr><tr><td><a href="CodeSystem-mii-cs-kardio-lebensmittelpunkt.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-lebensmittelpunkt</a></td><td>2027.0.0-ballot</td><td>MII_CS_Kardio_Lebensmittelpunkt<br />MII CS Kardio Lebensmittelpunkt</td><td>draft: experimental</td><td>flat </td><td>1 (complete)</td><td><a href="ValueSet-mii-vs-kardio-lebensmittelpunkt-m49.html">MII VS Kardio Lebensmittelpunkt [M49]</a></td></tr><tr><td><a href="CodeSystem-mii-cs-kardio-modifizierte-rankin-skala.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala</a></td><td>2027.0.0-ballot</td><td>MII_CS_Kardio_Modifizierte_Rankin_Skala<br />MII CS Kardio Modifizierte Rankin Skala</td><td>active</td><td>flat </td><td>10 (complete)</td><td><a href="ValueSet-mii-vs-kardio-modifizierte-rankin-skala.html">MII VS Kardio Modifizierte Rankin Skala</a></td></tr><tr><td><a href="https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=urn:ietf:bcp:13">urn:ietf:bcp:13</a></td><td>6.0.0</td><td>MimeTypeCS<br />MIME Types (Fragment)</td><td>active</td><td>flat </td><td>4 (fragment)</td><td><a href="ValueSet-mii-vs-kardio-ekg-dateiformat.html">MII VS Kardio EKG Dateiformat</a></td></tr><tr><td><a href="http://terminology.hl7.org/6.5.0/CodeSystem-v3-mdc.html">urn:iso:std:iso:11073:10101</a></td><td>20250520</td><td>Mdc<br />ISO/IEEE 11073 Medical Device Communication Nomenclature</td><td>active</td><td>flat </td><td>0 (not-present)</td><td><a href="ValueSet-mii-vs-kardio-metriken-ekg-annotationen-mdc.html">MII VS Kardio Metriken EKG Annotationen [MDC]</a>, <a href="ValueSet-mii-vs-kardio-objekte-geraete-mdc.html">MII VS Kardio MDC Objects Devices [MDC]</a>, <a href="http://hl7.org/fhir/R4/valueset-devicemetric-type.html">Device Metric and Component Types</a>, <a href="ValueSet-mii-vs-kardio-ekg-kanaele-mdc.html">MII VS Kardio EKG Kanäle [MDC]</a>, <a href="ValueSet-mii-vs-kardio-geraeteprogrammierung-mdc.html">MII VS Kardio Geräteprogrammierung [MDC]</a></td></tr></table>
+<table class="grid"><tr><th>URL</th><th>Version</th><th>Name / Title</th><th>Status</th><th>Flags</th><th>Count</th><th>References</th></tr><tr><td><a href="https://simplifier.net/resolve?scope=de.gematik.ti@1.3.1&amp;canonical=http://fhir.de/CodeSystem/bfarm/alpha-id">http://fhir.de/CodeSystem/bfarm/alpha-id</a></td><td></td><td>AlphaId<br />Alpha-ID</td><td>active</td><td>flat </td><td>0 (not-present)</td><td><a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/ValueSet-mii-vs-diagnose-alphaid.html">MII VS Diagnose Alpha-ID</a>, <a href="ValueSet-mii-vs-kardio-klappenvitium-alphaid.html">MII VS Kardio Klappenvitium [ALPHA-ID]</a></td></tr><tr><td><a href="https://simplifier.net/resolve?scope=de.gematik.ti@1.3.1&amp;canonical=http://fhir.de/CodeSystem/bfarm/icd-10-gm">http://fhir.de/CodeSystem/bfarm/icd-10-gm</a></td><td></td><td>ICD10GM<br />ICD-10-GM</td><td>active</td><td>flat </td><td>0 (not-present)</td><td><a href="ValueSet-mii-vs-kardio-klappenvitium-icd.html">MII VS Kardio Klappenvitium [ICD 10 GM]</a>, <a href="https://medizininformatik-initiative.github.io/kerndatensatz-basis/2027.0.0/ValueSet-mii-vs-diagnose-icd10gm.html">MII VS Diagnose ICD-10-GM</a></td></tr><tr><td><a href="https://simplifier.net/resolve?scope=de.gematik.ti@1.3.1&amp;canonical=http://fhir.de/CodeSystem/bfarm/ops">http://fhir.de/CodeSystem/bfarm/ops</a></td><td></td><td>OPS<br />OPS</td><td>active</td><td>flat </td><td>0 (not-present)</td><td><a href="ValueSet-mii-vs-kardio-kardiale-deviceimplantation-ops.html">MII VS Kardio Kardiale Deviceimplantation [OPS]</a></td></tr><tr><td><a href="http://hl7.org/fhir/R4/codesystem-snomedct.html">http://snomed.info/sct</a></td><td></td><td>SNOMED_CT<br />SNOMED CT (all versions)</td><td>active</td><td>is-a flat compositional </td><td>0 (not-present)</td><td>16 references</td></tr><tr><td><a href="http://terminology.hl7.org/7.5.0/CodeSystem-data-absent-reason.html">http://terminology.hl7.org/CodeSystem/data-absent-reason</a></td><td>2.0.0</td><td>DataAbsentReason<br />DataAbsentReason</td><td>active / FMM5</td><td></td><td>15 (complete)</td><td><a href="ValueSet-mii-vs-kardio-kardiale-deviceimplantation-ops.html">MII VS Kardio Kardiale Deviceimplantation [OPS]</a>, <a href="ValueSet-mii-vs-kardio-geraetetyp-snomedct.html">MII VS Kardio Gerätetyp [SNOMED CT]</a></td></tr><tr><td><a href="http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html">http://terminology.hl7.org/CodeSystem/observation-category</a></td><td>2.0.0</td><td>ObservationCategoryCodes<br />Observation Category Codes</td><td>active</td><td>flat </td><td>10 (complete)</td><td><a href="http://hl7.org/fhir/R4/valueset-observation-category.html">Observation Category Codes</a></td></tr><tr><td><a href="http://terminology.hl7.org/7.5.0/CodeSystem-v2-0532.html">http://terminology.hl7.org/CodeSystem/v2-0532</a></td><td>3.0.0</td><td>ExpandedYesNoIndicator<br />expandedYes-NoIndicator</td><td>active</td><td>is-a flat </td><td>9 (complete)</td><td><a href="http://terminology.hl7.org/7.5.0/ValueSet-v2-0532.html">hl7VS-expandedYes-NoIndicator</a>, <a href="ValueSet-mii-vs-kardio-nein-unbekannt.html">MII VS Kardio Nein Unbekannt</a></td></tr><tr><td><a href="CodeSystem-mii-cs-kardio-atherosklerotisches-ereignis.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-atherosklerotisches-ereignis</a></td><td>2027.0.0-ballot</td><td>MII_CS_Kardio_Atherosklerotisches_Ereignis<br />MII CS Kardio Atherosklerotisches Ereignis</td><td>active</td><td>flat </td><td>2 (complete)</td><td><a href="ValueSet-mii-vs-kardio-atherosklerotisches-ereignis-snomedct.html">MII VS Kardio Atherosklerotisches Ereignis [SNOMED CT]</a></td></tr><tr><td><a href="CodeSystem-mii-cs-kardio-lebensmittelpunkt.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-lebensmittelpunkt</a></td><td>2027.0.0-ballot</td><td>MII_CS_Kardio_Lebensmittelpunkt<br />MII CS Kardio Lebensmittelpunkt</td><td>draft: experimental</td><td>flat </td><td>1 (complete)</td><td><a href="ValueSet-mii-vs-kardio-lebensmittelpunkt-m49.html">MII VS Kardio Lebensmittelpunkt [M49]</a></td></tr><tr><td><a href="CodeSystem-mii-cs-kardio-modifizierte-rankin-skala.html">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala</a></td><td>2027.0.0-ballot</td><td>MII_CS_Kardio_Modifizierte_Rankin_Skala<br />MII CS Kardio Modifizierte Rankin Skala</td><td>active</td><td>flat </td><td>10 (complete)</td><td><a href="ValueSet-mii-vs-kardio-modifizierte-rankin-skala.html">MII VS Kardio Modifizierte Rankin Skala</a></td></tr><tr><td><a href="https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=urn:ietf:bcp:13">urn:ietf:bcp:13</a></td><td>6.0.0</td><td>MimeTypeCS<br />MIME Types (Fragment)</td><td>active</td><td>flat </td><td>4 (fragment)</td><td><a href="ValueSet-mii-vs-kardio-ekg-dateiformat.html">MII VS Kardio EKG Dateiformat</a></td></tr><tr><td><a href="http://terminology.hl7.org/6.5.0/CodeSystem-v3-mdc.html">urn:iso:std:iso:11073:10101</a></td><td>20250520</td><td>Mdc<br />ISO/IEEE 11073 Medical Device Communication Nomenclature</td><td>active</td><td>flat </td><td>0 (not-present)</td><td><a href="ValueSet-mii-vs-kardio-ekg-kanaele-mdc.html">MII VS Kardio EKG Kanäle [MDC]</a>, <a href="ValueSet-mii-vs-kardio-geraeteprogrammierung-mdc.html">MII VS Kardio Geräteprogrammierung [MDC]</a>, <a href="http://hl7.org/fhir/R4/valueset-devicemetric-type.html">Device Metric and Component Types</a>, <a href="ValueSet-mii-vs-kardio-metriken-ekg-annotationen-mdc.html">MII VS Kardio Metriken EKG Annotationen [MDC]</a>, <a href="ValueSet-mii-vs-kardio-objekte-geraete-mdc.html">MII VS Kardio MDC Objects Devices [MDC]</a></td></tr></table>
 
 
 
@@ -344,9 +351,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -355,7 +364,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Sun, Dec 13, 2026 17:18+0000">2026-12-13</span>
+          Erstellt 
+  <span title="2026-12-17 15:14:00 +0000">
+    2026-12-17
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -365,9 +378,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -389,7 +401,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |

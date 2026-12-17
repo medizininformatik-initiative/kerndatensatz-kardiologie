@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"5"}
     h3,h4,h5,h6{--heading-prefix:"5"}</style>
@@ -139,14 +141,14 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Modul Kardio DE</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-ballot - ballot
 
 
 
-  Germany
+  <img alt="Germany Flagge" src="../assets/images/deu.svg" height="16" title="Germany"/>
 
 
             </span>
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -178,7 +180,7 @@
     <a href="index.html">Home</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Modul
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Modul
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -197,7 +199,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Anwendungsfälle
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Anwendungsfälle
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -213,7 +215,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Technische Umsetzung
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Technische Umsetzung
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -262,7 +264,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Anwendungsszenarien</b></li>
@@ -300,27 +302,20 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
+
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#anwendungsszenarien" id="markdown-toc-anwendungsszenarien">Anwendungsszenarien</a>    <ul>
-      <li><a href="#acribis-studie-stufe-1-aktuell" id="markdown-toc-acribis-studie-stufe-1-aktuell">ACRIBiS-Studie (Stufe 1, aktuell)</a></li>
-      <li><a href="#followup-befragung-acribis" id="markdown-toc-followup-befragung-acribis">FollowUp-Befragung (ACRIBiS)</a></li>
-      <li><a href="#highmed-use-case-cardio-stufe-2" id="markdown-toc-highmed-use-case-cardio-stufe-2">HiGHmed Use Case Cardio (Stufe 2)</a></li>
-      <li><a href="#caehr-stufe-2" id="markdown-toc-caehr-stufe-2">CAEHR (Stufe 2)</a></li>
-      <li><a href="#gesamte-kardiologie-stufe-3" id="markdown-toc-gesamte-kardiologie-stufe-3">Gesamte Kardiologie (Stufe 3)</a></li>
-    </ul>
-  </li>
+  <li><a href="#anwendungsszenarien" id="markdown-toc-anwendungsszenarien">Anwendungsszenarien</a></li>
   <li><a href="#datenmanagement-in-den-diz" id="markdown-toc-datenmanagement-in-den-diz">Datenmanagement in den DIZ</a></li>
 </ul>
 
 </div>
-
-<h2 id="anwendungsszenarien">Anwendungsszenarien</h2>
+<h3 id="anwendungsszenarien">Anwendungsszenarien</h3>
 
 <p>Das Modul Kardiologie ist primär für die standardisierte Erfassung und Aufbereitung kardiovaskulärer Daten in den Datenintegrationszentren (DIZ) der Medizininformatik Initiative konzipiert.</p>
 
-<h3 id="acribis-studie-stufe-1-aktuell">ACRIBiS-Studie (Stufe 1, aktuell)</h3>
+<h4 id="acribis-studie-stufe-1-aktuell">ACRIBiS-Studie (Stufe 1, aktuell)</h4>
 
 <p>Die initialen Profile wurden im Kontext der <strong>ACRIBiS-Studie</strong> (Advancing Cardiovascular Risk Identification with Structured Clinical Documentation and Biosignal Derived Phenotypes Synthesis) entwickelt. Die ACRIBiS-Studie fokussiert sich auf die Weiterentwicklung der für Prävention, Diagnostik und Therapie wichtigen Risikoabschätzung bei Patienten mit Herz-Kreislauf-Erkrankungen. Ziel ist es, durch Standardisierung der Datenerfassung in der Routineversorgung patientenindividuellen Risiken von Herz-Kreislauf-Erkrankungen zu verbessern oder erst zu ermöglichen.</p>
 
@@ -338,25 +333,25 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li>Klappenvitium (MII_PR_Kardio_Klappenvitium)</li>
 </ul>
 
-<h3 id="followup-befragung-acribis">FollowUp-Befragung (ACRIBiS)</h3>
+<h4 id="followup-befragung-acribis">FollowUp-Befragung (ACRIBiS)</h4>
 
 <p>Über ein standardisiertes Questionnaire (MII_QST_Kardio_Acribis_Study_FollowUp) wird die FollowUp-Befragung durchgeführt, um Langzeitdaten zu sammeln.</p>
 
-<h3 id="highmed-use-case-cardio-stufe-2">HiGHmed Use Case Cardio (Stufe 2)</h3>
+<h4 id="highmed-use-case-cardio-stufe-2">HiGHmed Use Case Cardio (Stufe 2)</h4>
 
 <p>Integration weiterer Vorarbeiten aus dem HiGHmed "Use-Case Cardio" (Strukturierte Daten für die Kardiologie, langfristige Verbesserung der Patientenversorgung).</p>
 
-<h3 id="caehr-stufe-2">CAEHR (Stufe 2)</h3>
+<h4 id="caehr-stufe-2">CAEHR (Stufe 2)</h4>
 
 <p>Integration von Vorarbeiten aus dem CAEHR Projekt (Austausch strukturierter Informationen entlang der Patient Journey, Verbesserung der Notfallversorgung bei Schlaganfall).</p>
 
-<h3 id="gesamte-kardiologie-stufe-3">Gesamte Kardiologie (Stufe 3)</h3>
+<h4 id="gesamte-kardiologie-stufe-3">Gesamte Kardiologie (Stufe 3)</h4>
 
 <p>Schrittweise Erweiterung um alle relevanten Bereiche der Kardiologie (Anamnese, Diagnostik, Therapie, FollowUp).</p>
 
 <hr />
 
-<h2 id="datenmanagement-in-den-diz">Datenmanagement in den DIZ</h2>
+<h3 id="datenmanagement-in-den-diz">Datenmanagement in den DIZ</h3>
 
 <p>Die Datenaufbereitung erfolgt in den Datenintegrationszentren (DIZ) orientiert am Kerndatensatz der MII/NUM:</p>
 
@@ -383,9 +378,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -394,7 +391,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Sun, Dec 13, 2026 17:18+0000">2026-12-13</span>
+          Erstellt 
+  <span title="2026-12-17 15:14:00 +0000">
+    2026-12-17
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -404,9 +405,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -428,7 +428,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |

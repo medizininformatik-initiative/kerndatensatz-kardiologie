@@ -1,18 +1,6 @@
 # MII VS Kardio Ethnie [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio Ethnie [SNOMED CT]**
-
 ## ValueSet: MII VS Kardio Ethnie [SNOMED CT] (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ethnie-snomedct | *Version*:2027.0.0-ballot |
-| Draft Stand: 2025-08-12 | *Maschinenlesbarer Name*:MII_VS_Kardio_Ethnie_SNOMEDCT |
-
- 
-SNOMED CT Codes für die Ethnie (in SNOMED CT derzeit als "racial group") im Kerndatensatz Kardiologie 
 
  **References** 
 

@@ -1,9 +1,5 @@
 # MII EXA Kardio Atherosklerotisches Erstereignis - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio Atherosklerotisches Erstereignis**
-
 ## Beispiel Observation: MII EXA Kardio Atherosklerotisches Erstereignis
 
 
@@ -69,9 +65,9 @@
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "439401001",
-        "display" : "Diagnosis"
+        "display" : "Diagnose"
       }]
     },
     "valueCodeableConcept" : {
@@ -87,7 +83,7 @@
     "code" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "432213005",
         "display" : "Date of diagnosis"
       }]

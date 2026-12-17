@@ -1,22 +1,10 @@
 # MII PR Kardio Diagnose Prozedur Nein Unbekannt - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio Diagnose Prozedur Nein Unbekannt**
-
 ## Ressourcenprofil: MII PR Kardio Diagnose Prozedur Nein Unbekannt 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-diagnose-prozedur-nein-unbekannt | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-09-04 | *Maschinenlesbarer Name*:MII_PR_Kardio_Diagnose_Prozedur_Nein_Unbekannt |
-
- 
-Dieses Profil bildet das anamnestische Nichtvorliegen einer Diagnose, bzw. Prozedur, oder Unklarheit darüber ab. 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-kardio-herzinsuffizienz-unbekannt](Observation-mii-exa-kardio-herzinsuffizienz-unbekannt.md), [Observation/mii-exa-kardio-hoehergradiges-vitium-nein](Observation-mii-exa-kardio-hoehergradiges-vitium-nein.md), [Observation/mii-exa-kardio-kein-device](Observation-mii-exa-kardio-kein-device.md) and [Observation/mii-exa-kardio-pci-nein](Observation-mii-exa-kardio-pci-nein.md)
+* Examples for this Profil: [Observation/mii-exa-kardio-herzinsuffizienz-unbekannt](Observation-mii-exa-kardio-herzinsuffizienz-unbekannt.md), [Observation/mii-exa-kardio-hoehergradiges-vitium-nein](Observation-mii-exa-kardio-hoehergradiges-vitium-nein.md), [Observation/mii-exa-kardio-kein-device](Observation-mii-exa-kardio-kein-device.md) and [Observation/mii-exa-kardio-pci-nein](Observation-mii-exa-kardio-pci-nein.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-diagnose-prozedur-nein-unbekannt.json)
 
@@ -44,25 +32,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 3 elements(3 nested mandatory elements)
- Must-Support: 14 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Coding-Profil für ICD-10-GM (http://fhir.de/StructureDefinition/CodingICD10GM|1.6.0)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/CodingICD10GM)
-* [Coding-Profil für Alpha-ID (http://fhir.de/StructureDefinition/CodingAlphaID|1.6.0)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/CodingAlphaID)
-* [Patient (http://hl7.org/fhir/StructureDefinition/Patient|4.0.1)](http://hl7.org/fhir/R4/patient.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -82,25 +51,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 #### Constraints
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
-
-** Summary **
-
-Mandatory: 3 elements(3 nested mandatory elements)
- Must-Support: 14 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Coding-Profil für ICD-10-GM (http://fhir.de/StructureDefinition/CodingICD10GM|1.6.0)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/CodingICD10GM)
-* [Coding-Profil für Alpha-ID (http://fhir.de/StructureDefinition/CodingAlphaID|1.6.0)](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/CodingAlphaID)
-* [Patient (http://hl7.org/fhir/StructureDefinition/Patient|4.0.1)](http://hl7.org/fhir/R4/patient.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
 
  
 
@@ -243,7 +193,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "mustSupport" : true,
       "binding" : {
         "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0-ballot"
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0"
       }
     },
     {
@@ -272,7 +222,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "mustSupport" : true,
       "binding" : {
         "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-sct|2027.0.0-ballot"
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/ValueSet/procedures-sct|2027.0.0"
       }
     },
     {
@@ -296,7 +246,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "mustSupport" : true,
       "binding" : {
         "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-alphaid|2027.0.0-ballot"
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-alphaid|2027.0.0"
       }
     },
     {
@@ -311,7 +261,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "mustSupport" : true,
       "binding" : {
         "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet|2027.0.0-ballot"
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-orphanet|2027.0.0"
       }
     },
     {

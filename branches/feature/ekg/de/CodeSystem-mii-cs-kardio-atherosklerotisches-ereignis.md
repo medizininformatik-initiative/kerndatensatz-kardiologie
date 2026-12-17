@@ -1,18 +1,6 @@
 # MII CS Kardio Atherosklerotisches Ereignis - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Kardio Atherosklerotisches Ereignis**
-
 ## CodeSystem: MII CS Kardio Atherosklerotisches Ereignis 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-atherosklerotisches-ereignis | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-09-03 | *Maschinenlesbarer Name*:MII_CS_Kardio_Atherosklerotisches_Ereignis |
-
- 
-Code für ein unbestimmtes atherosklerotisches Ereignis 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 

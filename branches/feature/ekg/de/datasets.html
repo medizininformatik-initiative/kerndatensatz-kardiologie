@@ -1,7 +1,7 @@
 
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
+
 
 
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
@@ -21,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -48,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -63,10 +64,11 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
     <style type="text/css">h2{--heading-prefix:"6"}
     h3,h4,h5,h6{--heading-prefix:"6"}</style>
@@ -139,14 +141,14 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Modul Kardio DE</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-ballot - ballot
 
 
 
-  Germany
+  <img alt="Germany Flagge" src="../assets/images/deu.svg" height="16" title="Germany"/>
 
 
             </span>
@@ -155,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -178,7 +180,7 @@
     <a href="index.html">Home</a>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Modul
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Modul
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -197,7 +199,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Anwendungsfälle
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Anwendungsfälle
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -213,7 +215,7 @@
     </ul>
   </li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Technische Umsetzung
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Technische Umsetzung
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
@@ -262,7 +264,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Datensätze und Beschreibungen</b></li>
@@ -300,11 +302,22 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
 
-    <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
-</div>
 
+    <p><!-- white space is critical inside of capture --></p>
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#1-allgemeine-patientendaten" id="markdown-toc-1-allgemeine-patientendaten">1. Allgemeine Patientendaten</a></li>
+  <li><a href="#2-anamnese" id="markdown-toc-2-anamnese">2. Anamnese</a></li>
+  <li><a href="#3-skalen" id="markdown-toc-3-skalen">3. Skalen</a></li>
+  <li><a href="#4-risikofaktoren" id="markdown-toc-4-risikofaktoren">4. Risikofaktoren</a></li>
+  <li><a href="#5-kardiologische-devices" id="markdown-toc-5-kardiologische-devices">5. Kardiologische Devices</a></li>
+  <li><a href="#6-diagnostik" id="markdown-toc-6-diagnostik">6. Diagnostik</a></li>
+  <li><a href="#7-ekg-metadaten" id="markdown-toc-7-ekg-metadaten">7. EKG-Metadaten</a></li>
+  <li><a href="#8-sonstige-follow-up-fragebogen-questionnaire-kein-profil" id="markdown-toc-8-sonstige-follow-up-fragebogen-questionnaire-kein-profil">8. Sonstige: Follow-Up-Fragebogen (Questionnaire, kein Profil)</a></li>
+  <li><a href="#abbildung-der-profilgruppen-im-klassendiagramm" id="markdown-toc-abbildung-der-profilgruppen-im-klassendiagramm">Abbildung der Profilgruppen im Klassendiagramm</a></li>
+</ul>
+
+</div>
 <p>Das Kardiologie-Modul umfasst derzeit <strong>19 Profile</strong>. Die Gliederung folgt dem <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/UML">Klassendiagramm</a>:</p>
 
 <ul>
@@ -327,11 +340,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <p>Die Profile sind im Folgenden aufgelistet. Details zur technischen Umsetzung sowie Links auf die zugehörigen Artefakte finden sich im Bereich "Technische Umsetzung" dieses Implementation Guides.</p>
 
-<h2 id="1-allgemeine-patientendaten">1. Allgemeine Patientendaten</h2>
+<h3 id="1-allgemeine-patientendaten">1. Allgemeine Patientendaten</h3>
 
 <p>Diese Kategorie bündelt demografische und soziodemografische Basisangaben (u. a. Geburtsdatum, Geschlecht, Vitalstatus, Todesursache). Dabei wird teilweise auf die Modul-Profile aus Basis / Person und Soziodemografische Daten (Herkunft) sowie Seltene Erkrankungen (BMI) zurückgegriffen. Es handelt sich nicht um originär kardiologische Inhalte, sondern um die Grundlage für die Verwendung der übrigen Datenelemente. Darüber hinaus sind zusätzliche Angaben abzubilden, die als Eingangsgrößen für die Berechnung von Risikoscores benötigt werden (z. B. Ethnie, Lebensmittelpunkt). Diese können perspektivisch, als nicht medizinische Angaben, auch in anderen KDS-Modulen eingeschlossen werden.</p>
 
-<h2 id="2-anamnese">2. Anamnese</h2>
+<h3 id="2-anamnese">2. Anamnese</h3>
 
 <p>Die Anamnese bildet den fachlichen Schwerpunkt des KDS-Moduls. Sie umfasst eine Vielzahl, im Rahmen der Patientenvorgeschichte und -befragung, zu erhebenden Angaben: kardiologische Diagnosen, Vitalparameter, Medikation sowie eine Reihe kardiologisch relevanter Einzelangaben (u. a. Klappenvitien, Krankenhausaufenthalte im letzten Jahr oder atherosklerotische Ereignisse). Zahlreiche Einzelangaben sind im KDS-Modell als Symptome zusammengefasst (z. B. Nykturie, subjektive Herzrhythmusstörungen, Schwindel, Synkopen, Gewichtsveränderungen etc.). Angaben wie Blutdruck oder Medikation sind bereits in KDS-Modulen (Intensivmedizin, Medikation) verfügbar. Angaben zu Allergien werden perspektivisch in 2027 im KDS Modul Basis / Person abgebildet.</p>
 
@@ -372,7 +385,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<h2 id="3-skalen">3. Skalen</h2>
+<h3 id="3-skalen">3. Skalen</h3>
 
 <p>Innerhalb der Anamnese bildet die Erfassung relevanter Datenitems für die Nutzung von Skalen den Kern des KDS-Moduls: etablierte Klassifikationen (wie NYHA-Klasse, modifizierte Rankin-Skala, CCS-Grad, Fontaine-Stadium) sowie Kardio-Risikoscore (SMART, CHA2DS2-VASc, BCN-HF, weitere) werden oder sollen zukünftig abgebildet werden. Strukturierte PRO-Fragebögen (initial mindestens PROMIS-29 und EQ-5D-5L) sind bereits im KDS-Modul PROs, PROMs und abgeleitete Metriken abgebildet.</p>
 
@@ -395,7 +408,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<h2 id="4-risikofaktoren">4. Risikofaktoren</h2>
+<h3 id="4-risikofaktoren">4. Risikofaktoren</h3>
 
 <p>Hier werden zusätzliche, für die Risikostratifizierung relevante Faktoren erfasst: Alkoholkonsum, familiäre Prädisposition und Raucherstatus. Der Raucherstatus wird nicht neu modelliert, sondern erweitert das bestehende ISiK-Profil (ISiK-Raucherstatus, aufbauend auf ISiK-Lebenszustand). Das KDS-Modul stützt sich damit nicht nur auf die KDS-Module der Medizininformatik-Initiative (MII), sondern nutzt gezielt auch Profile aus dem ISiK-Kontext (Informationstechnische Systeme in Kliniken) – ein Beispiel für die angestrebte Interoperabilität über die MII hinaus.</p>
 
@@ -414,7 +427,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<h2 id="5-kardiologische-devices">5. Kardiologische Devices</h2>
+<h3 id="5-kardiologische-devices">5. Kardiologische Devices</h3>
 
 <p>Ein weiterer Aspekt der Anamnese ist die Erfassung kardialer Devices in der Patientenvorgeschichte mit zu erhebenden Angaben zu z.B. Herzschrittmacher, Defibrillator, ventrikuläres Unterstützungssystem oder sonstiges implantiertes Device.</p>
 
@@ -445,7 +458,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<h2 id="6-diagnostik">6. Diagnostik</h2>
+<h3 id="6-diagnostik">6. Diagnostik</h3>
 
 <p>Diese Kategorie umfasst objektiv erhobene Mess- und Befunddaten. Laborwerte werden dabei nicht neu modelliert, sondern über das KDS-Modul Labor über das Laborbefund-Profil referenziert bzw. wiederverwendet. Echokardiografie-Parameter (Code, Zeitpunkt/Periode, Messwert, Einheit, Referenzintervall) werden hingegen durch das KDS-Modul Kardiologie eingeführt. Des Weiteren werden andere Messwerte wie Körpergröße, Körpergewicht, BMI oder Ergebnisse zu multiresistenten Erregern bereits in bestehenden KDS-Modulen abgebildet.</p>
 
@@ -464,7 +477,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<h2 id="7-ekg-metadaten">7. EKG-Metadaten</h2>
+<h3 id="7-ekg-metadaten">7. EKG-Metadaten</h3>
 
 <p>Ergänzend werden zukünftig EKG-Metadaten abgebildet, die perspektivisch die Grundlage für eine biosignalbasierte Risikoprädiktion bilden. Die Verortung der Abbildung von EKG-Metadaten im KDS-Modul Kardiologie dient der initialen Umsetzung. Die Rohdaten eines EKGs sollen dabei nicht in FHIR abgebildet werden. Stattdessen werden Metadaten, z. B. Informationen zum EKG-Gerät und zur Untersuchung, zusammen mit einer Referenz auf die Rohdaten abgebildet. Die Rohdaten selbst sind an einem anderen Ort in einem geeigneteren Format abgespeichert. Einzelne berechnete oder abgeleitete Werte sollen in FHIR abgebildet werden.</p>
 
@@ -503,7 +516,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<h2 id="8-sonstige-follow-up-fragebogen-questionnaire-kein-profil">8. Sonstige: Follow-Up-Fragebogen (Questionnaire, kein Profil)</h2>
+<h3 id="8-sonstige-follow-up-fragebogen-questionnaire-kein-profil">8. Sonstige: Follow-Up-Fragebogen (Questionnaire, kein Profil)</h3>
 
 <table>
   <thead>
@@ -522,7 +535,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <hr />
 
-<h2 id="abbildung-der-profilgruppen-im-klassendiagramm">Abbildung der Profilgruppen im Klassendiagramm</h2>
+<h3 id="abbildung-der-profilgruppen-im-klassendiagramm">Abbildung der Profilgruppen im Klassendiagramm</h3>
 
 <p>Die Profilgruppen sind im <a href="https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/wiki/UML"><code class="language-plaintext highlighter-rouge">information-model/Klassendiagramm</code></a> grafisch abgebildet. Das Diagramm stellt die Gruppierung sowie Beziehungen zwischen den verschiedenen Konzepten / Klassen (Patient, Diagnose, Prozedur, Observation, Device, etc.) im Modul Kardiologie dar. Es bildet ebenfalls für zukünftige Umsetzungsstufen geplante Konzepte / Profile ab.</p>
 
@@ -540,9 +553,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -551,7 +566,11 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Sun, Dec 13, 2026 17:18+0000">2026-12-13</span>
+          Erstellt 
+  <span title="2026-12-17 15:14:00 +0000">
+    2026-12-17
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -561,9 +580,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -585,7 +603,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
      The QA link is root-relative and carries the rootpath prefix: '../'
      from a language-folder page, '' on a root page such as the root copy of
      validate.html - a '../' from the site root would escape the output
-     folder and the publisher's HTML check aborts the build. -->
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
 
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Inhaltsverzeichnis</a> |

@@ -1,18 +1,6 @@
 # MII CS Kardio Lebensmittelpunkt - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Kardio Lebensmittelpunkt**
-
 ## CodeSystem: MII CS Kardio Lebensmittelpunkt (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-lebensmittelpunkt | *Version*:2027.0.0-ballot |
-| Draft Stand: 2025-01-30 | *Maschinenlesbarer Name*:MII_CS_Kardio_Lebensmittelpunkt |
-
- 
-Lebensmittelpunkt des Patienten 
 
 Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
 

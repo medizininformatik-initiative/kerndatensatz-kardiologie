@@ -1,9 +1,5 @@
 # MII EXA Kardio MRS - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio MRS**
-
 ## Beispiel Observation: MII EXA Kardio MRS
 
 
@@ -56,7 +52,7 @@
     "status" : "finished",
     "class" : {
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
-      "version" : "10.0.0",
+      "version" : "11.0.0",
       "code" : "IMP"
     },
     "subject" : {
@@ -81,7 +77,7 @@
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "1255866005",
       "display" : "Modified Rankin Scale score"
     },

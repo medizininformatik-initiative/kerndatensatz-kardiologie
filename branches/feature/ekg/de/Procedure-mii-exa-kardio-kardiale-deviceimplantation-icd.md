@@ -1,9 +1,5 @@
 # MII EXA Kardio Kardiale Deviceimplantation ICD - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio Kardiale Deviceimplantation ICD**
-
 ## Beispiel Procedure: MII EXA Kardio Kardiale Deviceimplantation ICD
 
 
@@ -65,17 +61,17 @@
   "category" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "387713003",
-      "display" : "Surgical procedure"
+      "display" : "Chirurgische Prozedur"
     }]
   },
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "395218007",
-      "display" : "Implantation of internal cardiac defibrillator"
+      "display" : "Implantation eines internen Herzdefibrillators"
     }]
   },
   "subject" : {
@@ -85,7 +81,7 @@
   "bodySite" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "80891009",
       "display" : "Heart structure"
     }]
@@ -97,7 +93,7 @@
     "action" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "129338005",
         "display" : "Surgical implantation - action"
       }]

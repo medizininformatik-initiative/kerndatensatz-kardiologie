@@ -1,18 +1,6 @@
 # MII VS Kardio Klappenvitium [ICD 10 GM] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio Klappenvitium [ICD 10 GM]**
-
 ## ValueSet: MII VS Kardio Klappenvitium [ICD 10 GM] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-06-12 | *Maschinenlesbarer Name*:MII_VS_Kardio_Klappenvitium_ICD |
-
- 
-ICD-Codes für Klappenerkrankungen 
 
  **References** 
 

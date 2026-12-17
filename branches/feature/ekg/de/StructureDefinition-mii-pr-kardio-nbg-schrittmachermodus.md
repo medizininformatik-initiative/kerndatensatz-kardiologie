@@ -1,22 +1,10 @@
 # MII PR Kardio NBG Schrittmachermodus - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio NBG Schrittmachermodus**
-
 ## Ressourcenprofil: MII PR Kardio NBG Schrittmachermodus 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-nbg-schrittmachermodus | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-05-13 | *Maschinenlesbarer Name*:MII_PR_Kardio_NBG_Schrittmachermodus |
-
- 
-Dieses Profil bildet die Einstellungsmöglichkeit eines Herzschrittmacher nach dem NBG-Standard ab. Die konkrete Programmierung eines Herzschrittmachers zu einem bestimmmten Zeitpunkt oder in einem Zeitraum wird in einer Observation abgebildet. 
 
 **Usages:**
 
-* Examples for this Profile: [DeviceMetric/mii-exa-kardio-nbg-schrittmachermodus](DeviceMetric-mii-exa-kardio-nbg-schrittmachermodus.md)
+* Examples for this Profil: [DeviceMetric/mii-exa-kardio-nbg-schrittmachermodus](DeviceMetric-mii-exa-kardio-nbg-schrittmachermodus.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-nbg-schrittmachermodus.json)
 
@@ -44,11 +32,6 @@ Diese Struktur ist abgeleitet von [DeviceMetric](http://hl7.org/fhir/R4/deviceme
 
 Diese Struktur ist abgeleitet von [DeviceMetric](http://hl7.org/fhir/R4/devicemetric.html) 
 
-** Summary **
-
-Mandatory: 5 elements
- Must-Support: 7 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -68,11 +51,6 @@ Diese Struktur ist abgeleitet von [DeviceMetric](http://hl7.org/fhir/R4/deviceme
 #### Constraints
 
 Diese Struktur ist abgeleitet von [DeviceMetric](http://hl7.org/fhir/R4/devicemetric.html) 
-
-** Summary **
-
-Mandatory: 5 elements
- Must-Support: 7 elements
 
  
 

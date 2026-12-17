@@ -1,14 +1,10 @@
 # MII EXA Kardio EKG Kanal I - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio EKG Kanal I**
-
 ## Beispiel Device: MII EXA Kardio EKG Kanal I
 
 Language: de
 
-Profile: [MII PR Kardio EKG Kanal](StructureDefinition-mii-pr-kardio-ekg-kanal.md)
+Profil: [MII PR Kardio EKG Kanal](StructureDefinition-mii-pr-kardio-ekg-kanal.md)
 
 **status**: Active
 

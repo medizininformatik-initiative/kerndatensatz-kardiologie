@@ -1,13 +1,10 @@
 # Profilübersicht - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Profilübersicht**
-
 ## Profilübersicht
 
 Übersicht über die aktuell angelegten Profile des Kardiologie-Moduls.
 
-## Liste aller Profile
+### Liste aller Profile
 
 [MII PR Kardio Anzahl KH Aufenthalte wg HF](StructureDefinition-mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf.md)
 

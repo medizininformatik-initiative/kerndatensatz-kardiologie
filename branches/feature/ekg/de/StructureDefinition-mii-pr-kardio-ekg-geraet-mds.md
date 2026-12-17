@@ -1,22 +1,10 @@
 # MII PR Kardio EKG Gerät MDS - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio EKG Gerät MDS**
-
 ## Ressourcenprofil: MII PR Kardio EKG Gerät MDS ( Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraet-mds | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-12-11 | *Maschinenlesbarer Name*:MII_PR_Kardio_EKG_Geraet_MDS |
-
- 
-Profil zur Abbildung eines EKG-Gerätes. 
 
 **Usages:**
 
-* This Profile is not used by any profiles in this Specification
+* This Profil is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-ekg-geraet-mds.json)
 
@@ -42,17 +30,6 @@ Diese Struktur ist abgeleitet von [MdsDevice](http://hl7.org/fhir/uv/pocd/1.0.0-
 
 Diese Struktur ist abgeleitet von [MdsDevice](http://hl7.org/fhir/uv/pocd/1.0.0-202609-ballot3/StructureDefinition-MdsDevice.html) 
 
-** Summary **
-
-Mandatory: 4 elements
- Must-Support: 8 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Device.deviceName
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -70,17 +47,6 @@ Diese Struktur ist abgeleitet von [MdsDevice](http://hl7.org/fhir/uv/pocd/1.0.0-
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MdsDevice](http://hl7.org/fhir/uv/pocd/1.0.0-202609-ballot3/StructureDefinition-MdsDevice.html) 
-
-** Summary **
-
-Mandatory: 4 elements
- Must-Support: 8 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Device.deviceName
 
  
 

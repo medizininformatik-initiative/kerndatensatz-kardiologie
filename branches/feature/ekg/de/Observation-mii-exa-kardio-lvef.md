@@ -1,9 +1,5 @@
 # MII EXA Kardio LVEF - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio LVEF**
-
 ## Beispiel Observation: MII EXA Kardio LVEF
 
 
@@ -56,7 +52,7 @@
     "status" : "finished",
     "class" : {
       "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
-      "version" : "10.0.0",
+      "version" : "11.0.0",
       "code" : "IMP"
     },
     "subject" : {
@@ -89,9 +85,9 @@
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "250908004",
-      "display" : "Left ventricular ejection fraction"
+      "display" : "Linksventrikuläre Ejektionsfraktion"
     },
     {
       "system" : "http://loinc.org",
@@ -127,7 +123,7 @@
   "bodySite" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "87878005",
       "display" : "Left cardiac ventricular structure"
     }],
@@ -136,9 +132,9 @@
   "method" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "40701008",
-      "display" : "Echocardiography"
+      "display" : "Echokardiographie"
     }],
     "text" : "Echokardiographie"
   },

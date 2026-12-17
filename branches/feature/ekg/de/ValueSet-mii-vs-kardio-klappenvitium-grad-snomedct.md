@@ -1,18 +1,6 @@
 # MII VS Kardio Klappenvitium Grad [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio Klappenvitium Grad [SNOMED CT]**
-
 ## ValueSet: MII VS Kardio Klappenvitium Grad [SNOMED CT] 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-grad-snomedct | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-09-18 | *Maschinenlesbarer Name*:MII_VS_Kardio_Klappenvitium_Grad_SNOMEDCT |
-
- 
-SNOMED CT Codes für den Grad Klappenerkrankungen 
 
  **References** 
 

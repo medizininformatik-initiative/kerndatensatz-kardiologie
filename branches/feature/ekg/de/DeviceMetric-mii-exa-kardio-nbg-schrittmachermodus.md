@@ -1,18 +1,14 @@
 # MII EXA Kardio NBG Schrittmachermodus - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio NBG Schrittmachermodus**
-
 ## Beispiel DeviceMetric: MII EXA Kardio NBG Schrittmachermodus
 
 Language: de
 
-Profile: [MII PR Kardio NBG Schrittmachermodus](StructureDefinition-mii-pr-kardio-nbg-schrittmachermodus.md)
+Profil: [MII PR Kardio NBG Schrittmachermodus](StructureDefinition-mii-pr-kardio-nbg-schrittmachermodus.md)
 
 **type**: The brady pacing mode according to the NBG standard.
 
-**source**: [Device: status = active; manufacturer = Medtronic; type = Implantable defibrillator](Device-mii-exa-kardio-device-icd.md)
+**source**: [Device: status = active; manufacturer = Medtronic; type = Implantierbarer Defibrillator](Device-mii-exa-kardio-device-icd.md)
 
 **category**: Setting
 

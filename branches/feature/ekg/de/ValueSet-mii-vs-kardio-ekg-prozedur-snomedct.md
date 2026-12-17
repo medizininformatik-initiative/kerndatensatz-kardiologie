@@ -1,18 +1,6 @@
 # MII VS Kardio EKG Prozedur [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio EKG Prozedur [SNOMED CT]**
-
 ## ValueSet: MII VS Kardio EKG Prozedur [SNOMED CT] (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ekg-prozedur-snomedct | *Version*:2027.0.0-ballot |
-| Draft Stand: 2025-09-30 | *Maschinenlesbarer Name*:MII_VS_Kardio_EKG_Prozedur_SNOMEDCT |
-
- 
-SNOMED CT Codes für verschieden EKG-Prozeduren. 
 
  **References** 
 

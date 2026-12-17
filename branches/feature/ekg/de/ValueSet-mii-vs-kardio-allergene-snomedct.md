@@ -1,19 +1,6 @@
 # MII VS Kardio Allergene [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio Allergene [SNOMED CT]**
-
 ## ValueSet: MII VS Kardio Allergene [SNOMED CT] (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-allergene-snomedct | *Version*:2027.0.0-ballot |
-| Draft Stand: 2025-08-29 | *Maschinenlesbarer Name*:MII_VS_Kardio_Allergene_SNOMEDCT |
-| **Copyright/Rechtliches**: This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement. | |
-
- 
-Liste von Substanzen 
 
  **References** 
 

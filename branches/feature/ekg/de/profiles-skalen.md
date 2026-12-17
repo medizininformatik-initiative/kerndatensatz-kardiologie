@@ -1,15 +1,12 @@
 # Profile: Skalen - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* **Profile: Skalen**
-
 ## Profile: Skalen
 
 Diese Gruppe umfasst standardisierte klinische Skalen zur Bewertung des funktionellen Status und der Herzinsuffizienz-Schwere.
 
-## Profile
+### Profile
 
-### MII PR Kardio Score NYHA — StructureDefinition
+#### MII PR Kardio Score NYHA — StructureDefinition
 
 **Zweck:** Einstufung der Herzinsuffizienz nach NYHA-Klassifikation.
 
@@ -23,7 +20,7 @@ Diese Gruppe umfasst standardisierte klinische Skalen zur Bewertung des funktion
 * `value[x]` als `CodeableConcept`
 * `valueCodeableConcept` aus ValueSet `MII_VS_Kardio_NYHA_Klassen_SNOMEDCT` (required)
 
-### MII PR Kardio Score modifizierte Rankin Skala — StructureDefinition
+#### MII PR Kardio Score modifizierte Rankin Skala — StructureDefinition
 
 **Zweck:** Outcome-Erfassung eines Schlaganfalls mittels mRS.
 

@@ -1,14 +1,10 @@
 # MII EXA Kardio EKG Geraet Mortara - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII EXA Kardio EKG Geraet Mortara**
-
 ## Beispiel Device: MII EXA Kardio EKG Geraet Mortara
 
 Language: de
 
-Profile: [MII PR Kardio EKG Gerät VMD](StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.md)
+Profil: [MII PR Kardio EKG Gerät VMD](StructureDefinition-mii-pr-kardio-ekg-geraet-vmd.md)
 
 **definition**: [DeviceDefinition: manufacturer[x] = Mortara Instrument, Inc.; onlineInformation = https://www.hillrom.de/de/products/eli-380-electrocardiograph/](DeviceDefinition-mii-exa-kardio-ekg-geraetedefinition-mortara.md)
 

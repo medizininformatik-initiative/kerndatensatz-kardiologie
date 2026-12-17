@@ -1,23 +1,6 @@
 # MII VS Kardio EKG Annotation [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio EKG Annotation [SNOMED CT]**
-
 ## ValueSet: MII VS Kardio EKG Annotation [SNOMED CT] (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ekg-annotation-snomedct | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-11-06 | *Maschinenlesbarer Name*:MII_VS_Kardio_EKG_Annotation_SNOMEDCT |
-
- 
-
-| | | |
-| :--- | :--- | :--- |
-| SNOMED CT Codes (Observable entity) zur zusätzlichen Codierung von EKG-Annotationen, z.B. 251208001 | QRS complex duration | . |
-
- 
 
  **References** 
 

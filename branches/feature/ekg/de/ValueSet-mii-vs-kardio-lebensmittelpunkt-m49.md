@@ -1,18 +1,6 @@
 # MII VS Kardio Lebensmittelpunkt [M49] - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS Kardio Lebensmittelpunkt [M49]**
-
 ## ValueSet: MII VS Kardio Lebensmittelpunkt [M49] (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-lebensmittelpunkt-m49 | *Version*:2027.0.0-ballot |
-| Draft Stand: 2025-03-03 | *Maschinenlesbarer Name*:MII_VS_Kardio_Lebensmittelpunkt_M49 |
-
- 
-Dieses Value Set bildet den aktuellen Lebensmittelpunkt des Patienten unabhängig von seiner Herkunft ab. Damit wird der Parameter 'Geographic region' des SMART-REACH-Scores mit der Ergänzung Deutschland abgebildet. 
 
  **References** 
 
@@ -23,8 +11,6 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
  
 
 ### Expansion
-
-No Expansion for this valueset (Unknown Code System)
 
 -------
 

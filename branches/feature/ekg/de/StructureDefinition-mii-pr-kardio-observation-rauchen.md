@@ -1,22 +1,10 @@
 # MII PR Kardio Observation Rauchen - MII IG Modul Kardio DE v2027.0.0-ballot
 
-* [**Table of Contents**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR Kardio Observation Rauchen**
-
 ## Ressourcenprofil: MII PR Kardio Observation Rauchen 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-observation-rauchen | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-12-13 | *Maschinenlesbarer Name*:MII_PR_Kardio_Observation_Rauchen |
-
- 
-Profil zur Erfassung des Rauchverhaltens einer Person im Kontext des Modul Kardiologie. 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-kardio-raucherstatus](Observation-mii-exa-kardio-raucherstatus.md)
+* Examples for this Profil: [Observation/mii-exa-kardio-raucherstatus](Observation-mii-exa-kardio-raucherstatus.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.kardiologie|current/StructureDefinition/StructureDefinition-mii-pr-kardio-observation-rauchen.json)
 
@@ -34,7 +22,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ISiKRaucherStatus](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKRaucherStatus) 
+Diese Struktur ist abgeleitet von [ISiKRaucherStatus](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKRaucherStatus) 
 
 #### Terminology Bindings (Differential)
 
@@ -42,30 +30,7 @@ Diese Struktur ist abgeleitet von [ISiKRaucherStatus](https://simplifier.net/res
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ISiKRaucherStatus](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKRaucherStatus) 
-
-** Summary **
-
-Mandatory: 4 elements(6 nested mandatory elements)
- Must-Support: 14 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Patient (http://hl7.org/fhir/StructureDefinition/Patient|4.0.1)](http://hl7.org/fhir/R4/patient.html)
-* [Observation (http://hl7.org/fhir/StructureDefinition/Observation|4.0.1)](http://hl7.org/fhir/R4/observation.html)
-* [QuestionnaireResponse (http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse|4.0.1)](http://hl7.org/fhir/R4/questionnaireresponse.html)
-* [DocumentReference (http://hl7.org/fhir/StructureDefinition/DocumentReference|4.0.1)](http://hl7.org/fhir/R4/documentreference.html)
-* [Media (http://hl7.org/fhir/StructureDefinition/Media|4.0.1)](http://hl7.org/fhir/R4/media.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.component
-* The element 1 is sliced based on the value of Observation.component.value[x]
+Diese Struktur ist abgeleitet von [ISiKRaucherStatus](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKRaucherStatus) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -75,7 +40,7 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [ISiKRaucherStatus](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKRaucherStatus) 
+Diese Struktur ist abgeleitet von [ISiKRaucherStatus](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKRaucherStatus) 
 
 #### Terminology Bindings (Differential)
 
@@ -85,30 +50,7 @@ Diese Struktur ist abgeleitet von [ISiKRaucherStatus](https://simplifier.net/res
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [ISiKRaucherStatus](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKRaucherStatus) 
-
-** Summary **
-
-Mandatory: 4 elements(6 nested mandatory elements)
- Must-Support: 14 elements
- Prohibited: 1 element
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [Patient (http://hl7.org/fhir/StructureDefinition/Patient|4.0.1)](http://hl7.org/fhir/R4/patient.html)
-* [Observation (http://hl7.org/fhir/StructureDefinition/Observation|4.0.1)](http://hl7.org/fhir/R4/observation.html)
-* [QuestionnaireResponse (http://hl7.org/fhir/StructureDefinition/QuestionnaireResponse|4.0.1)](http://hl7.org/fhir/R4/questionnaireresponse.html)
-* [DocumentReference (http://hl7.org/fhir/StructureDefinition/DocumentReference|4.0.1)](http://hl7.org/fhir/R4/documentreference.html)
-* [Media (http://hl7.org/fhir/StructureDefinition/Media|4.0.1)](http://hl7.org/fhir/R4/media.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.component
-* The element 1 is sliced based on the value of Observation.component.value[x]
+Diese Struktur ist abgeleitet von [ISiKRaucherStatus](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/ISiKRaucherStatus) 
 
  
 
@@ -129,7 +71,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
   "title" : "MII PR Kardio Observation Rauchen",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-13T17:18:29+00:00",
+  "date" : "2026-12-17T15:14:33+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

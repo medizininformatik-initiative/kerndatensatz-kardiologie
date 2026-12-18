@@ -71,7 +71,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
   "title" : "MII PR Kardio Score NYHA",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18T14:10:34+00:00",
+  "date" : "2026-12-18T14:17:21+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

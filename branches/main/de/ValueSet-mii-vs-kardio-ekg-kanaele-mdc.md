@@ -1,4 +1,4 @@
-# MII VS Kardio EKG Kanäle [MDC] - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio EKG Kanäle [MDC] - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio EKG Kanäle [MDC] (Experimentell) 
 
@@ -26,7 +26,7 @@
   "id" : "mii-vs-kardio-ekg-kanaele-mdc",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ekg-kanaele-mdc",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_EKG_Kanaele_MDC",
   "title" : "MII VS Kardio EKG Kanäle [MDC]",
   "status" : "draft",

@@ -1,4 +1,4 @@
-# MII PR Kardio NBG Schrittmachermodus - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII PR Kardio NBG Schrittmachermodus - MII IG Modul Kardio DE v2027.0.0
 
 ## Ressourcenprofil: MII PR Kardio NBG Schrittmachermodus 
 
@@ -66,7 +66,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
   "id" : "mii-pr-kardio-nbg-schrittmachermodus",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-nbg-schrittmachermodus",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Kardio_NBG_Schrittmachermodus",
   "title" : "MII PR Kardio NBG Schrittmachermodus",
   "status" : "active",

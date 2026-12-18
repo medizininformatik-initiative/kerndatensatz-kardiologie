@@ -1,4 +1,4 @@
-# MII VS Kardio Extended MII DiagnoseCodes [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio Extended MII DiagnoseCodes [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio Extended MII DiagnoseCodes [SNOMED CT] 
 
@@ -29,10 +29,10 @@ This value set cannot be expanded because the terminology server(s) deemed it to
   "language" : "de",
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/valueset-supplement",
-    "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-supplement-snomedct|2027.0.0-ballot"
+    "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-supplement-snomedct|2027.0.0"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-extended-mii-diagnosecodes-snomed",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Extended_MII_DiagnoseCodes_SNOMED",
   "title" : "MII VS Kardio Extended MII DiagnoseCodes [SNOMED CT]",
   "status" : "active",

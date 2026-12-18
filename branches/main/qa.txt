@@ -1,10 +1,10 @@
 MII_IG_MODUL_KARDIO_DE : Validation Results
 =========================================
 
-err = 1, warn = 6, info = 1, broken links = 1
-IG Publisher Version: 3.0.11 Out of date - current version is null
-Generated Fri Dec 18 13:29:02 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio)
- Build Errors : 2 / 2 / 0
+err = 1, warn = 4, info = 2, broken links = 1
+IG Publisher Version: 3.0.11
+Generated Fri Dec 18 14:06:05 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio)
+ Build Errors : 2 / 0 / 0
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/CodeSystem-mii-cs-kardio-acribis-questionnaire-answer : 0 / 1 / 2
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/CodeSystem-mii-cs-kardio-atherosklerotisches-ereignis : 0 / 1 / 2
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/CodeSystem-mii-cs-kardio-lebensmittelpunkt : 0 / 1 / 2
@@ -30,15 +30,15 @@ Generated Fri Dec 18 13:29:02 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-herzinsuffizienz-unbekannt : 0 / 0 / 4
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-hoehergradiges-vitium-nein : 0 / 0 / 6
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-kein-device : 0 / 0 / 4
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-lvef : 0 / 1 / 5
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-lvef : 0 / 1 / 6
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-mrs : 0 / 1 / 4
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-pci-nein : 0 / 0 / 3
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-raucherstatus : 0 / 4 / 5
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-score-nyha-ii : 0 / 1 / 4
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/PractitionerRole-mii-exa-kardio-rolle-kardiologe : 0 / 0 / 2
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-ekg-durchfuehrung : 0 / 2 / 5
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-kardiale-deviceimplantation-icd : 0 / 2 / 5
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Questionnaire-mii-qst-kardio-acribis-study-followup : 0 / 22 / 49
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/PractitionerRole-mii-exa-kardio-rolle-kardiologe : 0 / 0 / 3
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-ekg-durchfuehrung : 0 / 3 / 5
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-kardiale-deviceimplantation-icd : 0 / 3 / 5
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Questionnaire-mii-qst-kardio-acribis-study-followup : 0 / 21 / 48
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-andere : 0 / 2 / 4
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-angehoerige : 0 / 2 / 4
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-arzt : 0 / 2 / 4
@@ -89,9 +89,7 @@ Generated Fri Dec 18 13:29:02 UTC 2026. FHIR version 4.0.1 for de.medizininforma
 </table>
 
 == n/a ==
-WARNING: ImplementationGuide: The IG's repository has 17 scripts or programs in sub-folders: scripts/build-local.sh, scripts/check-updates.mjs, scripts/convention-check.mjs, scripts/copy-localized-table-backgrounds.sh, scripts/fix-cloud-redirects.mjs, scripts/fix-ig-registry-entry.mjs, scripts/fix-publication-history-links.mjs, scripts/install-history-template.mjs, scripts/language-model-check.sh, scripts/merge-publication-webroot.mjs, .... The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
 ERROR: ImplementationGuide/mii-kerndatensatzmodul-kardiologie: This IG is for FHIR version 4.0.1, while the package 'hl7.fhir.uv.subscriptions-backport.r4#1.1.0' is for FHIR version 4.0.0
-WARNING: ImplementationGuide.id: The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.kardiologie
 ERROR: validate.html#/html/body/div/div/div/p/span/img at Line 161, column 4: The image source '../assets/images/deu.svg' cannot be resolved
 
 
@@ -188,6 +186,7 @@ WARNING: Observation/mii-exa-kardio-raucherstatus: Observation.component[3].code
 
 
 == fsh-generated/resources/PractitionerRole-mii-exa-kardio-rolle-kardiologe.json ==
+INFORMATION: PractitionerRole/mii-exa-kardio-rolle-kardiologe: PractitionerRole.specialty[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/c80-practice-codes|4.0.1
 
 
 == fsh-generated/resources/Procedure-mii-exa-kardio-ekg-durchfuehrung.json ==

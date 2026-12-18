@@ -1,4 +1,4 @@
-# MII EXA Kardio EKG Durchführung - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII EXA Kardio EKG Durchführung - MII IG Modul Kardio DE v2027.0.0
 
 ## Beispiel Procedure: MII EXA Kardio EKG Durchführung
 
@@ -53,6 +53,7 @@
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht",
     "valueCoding" : {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "261004008",
       "display" : "Diagnostic intent"
     }

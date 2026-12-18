@@ -3,7 +3,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
-    <title> - MII IG Modul Kardio DE v2027.0.0-ballot</title>
+    <title> - MII IG Modul Kardio DE v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -140,7 +140,7 @@
         <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Modul Kardio DE</span>
             <br/>
-            <span style="display:inline-block;"><a name="l143">​</a>2027.0.0-ballot - ballot
+            <span style="display:inline-block;"><a name="l143">​</a>2027.0.0 - Release
 
 
 
@@ -274,7 +274,7 @@
           <div class="inner-wrapper">
 
 <div class="col-12">
-  <!-- ReleaseHeader --><p id="publish-box">MII IG Modul Kardio DE - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the <a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/history.html">Directory of published versions</a></p><!-- EndReleaseHeader -->
+  <!-- ReleaseHeader --><p id="publish-box">MII IG Modul Kardio DE - Local Development build (v2027.0.0) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the <a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/history.html">Directory of published versions</a></p><!-- EndReleaseHeader -->
 
 
 <h2 data-page-title="Instanz validieren">Instanz validieren</h2>
@@ -286,7 +286,7 @@ aus diesem Build - nichts muss nachgeschlagen werden:</p>
 
 <table style="width:auto" class="table table-condensed">
   <tbody>
-    <tr><th scope="row">Paket</th><td><code>de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0-ballot</code></td></tr>
+    <tr><th scope="row">Paket</th><td><code>de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0</code></td></tr>
     <tr><th scope="row">Canonical</th><td><code>https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio</code></td></tr>
     <tr><th scope="row">FHIR-Version</th><td><code>4.0.1</code></td></tr>
     <tr><th scope="row">Terminologieserver</th><td><code>https://tx.fhir.org</code></td></tr>
@@ -312,8 +312,8 @@ Instanz an diesen externen Dienst.</p>
   <li><a rel="noopener" href="https://validator.fhir.org/" target="_blank">https://validator.fhir.org/</a> öffnen.</li>
   <li>Unter <em>FHIR Version</em> <code>4.0.1</code> belassen.</li>
   <li>Unter <em>Implementation Guides</em> <code>de.medizininformatikinitiative.kerndatensatz.kardiologie</code>
-      eingeben und die Version <code>2027.0.0-ballot</code> wählen -
-      also den Eintrag <code>de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0-ballot</code>. Fehlt die Version, liegt das
+      eingeben und die Version <code>2027.0.0</code> wählen -
+      also den Eintrag <code>de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0</code>. Fehlt die Version, liegt das
       Paket nicht in der Registry, die der Validator liest (etwa ein CI-Build):
       dann Weg B mit der Paketdatei nutzen.</li>
   <li>Unter <em>Profiles</em> die kanonische URL des zu prüfenden Profils
@@ -327,7 +327,7 @@ Instanz an diesen externen Dienst.</p>
 <p><code>validator_cli.jar</code> aus den
 <a rel="noopener" href="https://github.com/hapifhir/org.hl7.fhir.core/releases/latest" target="_blank">HL7-FHIR-Core-Releases</a>
 herunterladen (Java 11 oder neuer), dann:</p>
-<pre><code>java -jar validator_cli.jar -version 4.0.1 -ig de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0-ballot -tx https://tx.fhir.org instance.json</code></pre>
+<pre><code>java -jar validator_cli.jar -version 4.0.1 -ig de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0 -tx https://tx.fhir.org instance.json</code></pre>
 <p><code>-profile &lt;canonical&gt;</code> erzwingt ein Profil,
 <code>-ig pfad/zu/package.tgz</code> ersetzt die Registry, wenn die Version
 dort nicht liegt. <code>-tx n/a</code> schaltet Terminologieprüfungen ganz ab.</p>
@@ -362,7 +362,7 @@ sobald ein Terminologieserver bereitsteht. Er gehört zum FDPG-Data-Node-Stack:<
 sowie seine
 <a rel="noopener" href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html" target="_blank">Seite in der Data-Node-Dokumentation</a>.
 Welche Leitfäden er lädt, steht beim Start des Containers fest und wird über
-<code>IG_PARAMS</code> gesetzt - dort <code>-ig de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0-ballot</code> ergänzen oder
+<code>IG_PARAMS</code> gesetzt - dort <code>-ig de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0</code> ergänzen oder
 auf eine Paketdatei zeigen, wenn die Version nicht in der Registry liegt.</p>
 <p><strong>Seine Schnittstelle ist nicht die aus Weg C.</strong> Er beantwortet
 <code>POST /validateResource</code> mit der Ressource als Rumpf, den Optionen
@@ -392,7 +392,7 @@ oben). Auf dieser Website wird nichts gespeichert. Der erste Lauf lädt das
 Paket auf dem Validator und kann eine Minute dauern; weitere Läufe nutzen diese
 Sitzung.</p>
 </div>
-<form data-msg-failed="Validierung fehlgeschlagen:" data-msg-done="Ergebnis:" data-label-message="Meldung" data-label-errors="Fehler" data-fhir-version="4.0.1" data-msg-empty="Bitte zuerst eine Instanz einfügen." data-label-severity="Schweregrad" data-label-information="Hinweise" data-locale="de" data-msg-nopackage="Der Validator konnte das Paket dieses Leitfadens nicht laden. Ein Paket ist erst auflösbar, wenn es in einer FHIR-Paket-Registry veröffentlicht ist - ein Vorschau-Build ist das nicht." data-msg-timeout="Der Validator hat nicht innerhalb von drei Minuten geantwortet." data-validator-url="https://validator.fhir.org" data-msg-noprofile="Der Validator konnte diese kanonische Profil-URL nicht auflösen - er hat mit einem leeren Fehler geantwortet. Auflösbar ist ein Profil nur aus einem Paket, das der Validator geladen hat. Prüfen Sie die URL, oder validieren Sie ohne Profil." data-label-location="Ort" data-label-none="Keine Meldungen - die Instanz ist gegen die geprüften Profile gültig." data-label-warnings="Warnungen" data-package-id="de.medizininformatikinitiative.kerndatensatz.kardiologie" data-msg-busy="Validierung läuft - der erste Lauf lädt das Paket und kann eine Minute dauern." data-label-line="Zeile:Spalte" class="ig-validate" data-package-version="2027.0.0-ballot">
+<form data-msg-failed="Validierung fehlgeschlagen:" data-msg-done="Ergebnis:" data-label-message="Meldung" data-label-errors="Fehler" data-fhir-version="4.0.1" data-msg-empty="Bitte zuerst eine Instanz einfügen." data-label-severity="Schweregrad" data-label-information="Hinweise" data-locale="de" data-msg-nopackage="Der Validator konnte das Paket dieses Leitfadens nicht laden. Ein Paket ist erst auflösbar, wenn es in einer FHIR-Paket-Registry veröffentlicht ist - ein Vorschau-Build ist das nicht." data-msg-timeout="Der Validator hat nicht innerhalb von drei Minuten geantwortet." data-validator-url="https://validator.fhir.org" data-msg-noprofile="Der Validator konnte diese kanonische Profil-URL nicht auflösen - er hat mit einem leeren Fehler geantwortet. Auflösbar ist ein Profil nur aus einem Paket, das der Validator geladen hat. Prüfen Sie die URL, oder validieren Sie ohne Profil." data-label-location="Ort" data-label-none="Keine Meldungen - die Instanz ist gegen die geprüften Profile gültig." data-label-warnings="Warnungen" data-package-id="de.medizininformatikinitiative.kerndatensatz.kardiologie" data-msg-busy="Validierung läuft - der erste Lauf lädt das Paket und kann eine Minute dauern." data-label-line="Zeile:Spalte" class="ig-validate" data-package-version="2027.0.0">
   <div class="form-group">
     <label for="ig-validate-instance-de">FHIR-Instanz (JSON oder XML)</label>
     <textarea spellcheck="false" style="font-family:monospace" id="ig-validate-instance-de" rows="12" class="form-control"></textarea>
@@ -456,9 +456,9 @@ Sitzung.</p>
 
 
           IG &copy; 2025+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de">Medizininformatik-Initiative</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Package de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-18 13:27:00 +0000">
+  <span title="2026-12-18 14:02:00 +0000">
     2026-12-18
   </span>
 

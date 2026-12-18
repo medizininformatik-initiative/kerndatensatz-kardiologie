@@ -1,4 +1,4 @@
-# MII PR Kardio Diagnose - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII PR Kardio Diagnose - MII IG Modul Kardio DE v2027.0.0
 
 ## Ressourcenprofil: MII PR Kardio Diagnose 
 
@@ -172,7 +172,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-diagnose",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Kardio_Diagnose",
   "title" : "MII PR Kardio Diagnose",
   "status" : "active",
@@ -245,7 +245,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "mustSupport" : true,
       "binding" : {
         "strength" : "preferred",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-extended-condition-severity-snomedct|2027.0.0-ballot"
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-extended-condition-severity-snomedct|2027.0.0"
       }
     },
     {

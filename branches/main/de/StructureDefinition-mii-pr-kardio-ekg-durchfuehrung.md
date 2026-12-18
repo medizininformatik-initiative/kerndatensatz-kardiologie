@@ -1,4 +1,4 @@
-# MII PR Kardio EKG Durchführung - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII PR Kardio EKG Durchführung - MII IG Modul Kardio DE v2027.0.0
 
 ## Ressourcenprofil: MII PR Kardio EKG Durchführung ( Experimentell ) 
 
@@ -171,7 +171,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-durchfuehrung",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Kardio_EKG_Durchfuehrung",
   "title" : "MII PR Kardio EKG Durchführung",
   "status" : "draft",
@@ -260,7 +260,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "sliceName" : "sct",
       "binding" : {
         "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ekg-prozedur-snomedct|2027.0.0-ballot"
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-ekg-prozedur-snomedct|2027.0.0"
       }
     },
     {

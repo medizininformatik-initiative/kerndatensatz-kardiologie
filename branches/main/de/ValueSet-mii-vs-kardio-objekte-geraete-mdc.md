@@ -1,4 +1,4 @@
-# MII VS Kardio MDC Objects Devices [MDC] - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio MDC Objects Devices [MDC] - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio MDC Objects Devices [MDC] (Experimentell) 
 
@@ -27,7 +27,7 @@
   "id" : "mii-vs-kardio-objekte-geraete-mdc",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-objekte-geraete-mdc",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Objekte_Geraete_MDC",
   "title" : "MII VS Kardio MDC Objects Devices [MDC]",
   "status" : "draft",

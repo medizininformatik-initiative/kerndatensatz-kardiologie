@@ -1,4 +1,4 @@
-# MII PR Kardio Atherosklerotisches Erstereignis - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII PR Kardio Atherosklerotisches Erstereignis - MII IG Modul Kardio DE v2027.0.0
 
 ## Ressourcenprofil: MII PR Kardio Atherosklerotisches Erstereignis 
 
@@ -66,7 +66,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
   "id" : "mii-pr-kardio-atherosklerotisches-erstereignis",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-atherosklerotisches-erstereignis",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Kardio_Atherosklerotisches_Erstereignis",
   "title" : "MII PR Kardio Atherosklerotisches Erstereignis",
   "status" : "active",
@@ -249,8 +249,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "patternCodeableConcept" : {
         "coding" : [{
           "system" : "http://snomed.info/sct",
-          "code" : "439401001",
-          "display" : "Diagnose"
+          "code" : "439401001"
         }]
       }
     },
@@ -262,7 +261,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       }],
       "binding" : {
         "strength" : "required",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-atherosklerotisches-ereignis-snomedct|2027.0.0-ballot"
+        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-atherosklerotisches-ereignis-snomedct|2027.0.0"
       }
     },
     {

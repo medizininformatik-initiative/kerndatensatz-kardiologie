@@ -1,4 +1,4 @@
-# MII VS Kardio Lebensmittelpunkt [M49] - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio Lebensmittelpunkt [M49] - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio Lebensmittelpunkt [M49] (Experimentell) 
 
@@ -26,7 +26,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "id" : "mii-vs-kardio-lebensmittelpunkt-m49",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-lebensmittelpunkt-m49",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Lebensmittelpunkt_M49",
   "title" : "MII VS Kardio Lebensmittelpunkt [M49]",
   "status" : "draft",
@@ -73,7 +73,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-lebensmittelpunkt",
-      "version" : "2027.0.0-ballot",
+      "version" : "2027.0.0",
       "concept" : [{
         "code" : "ao"
       }]

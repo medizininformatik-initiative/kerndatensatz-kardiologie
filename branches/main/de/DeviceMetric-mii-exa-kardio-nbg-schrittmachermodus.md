@@ -1,4 +1,4 @@
-# MII EXA Kardio NBG Schrittmachermodus - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII EXA Kardio NBG Schrittmachermodus - MII IG Modul Kardio DE v2027.0.0
 
 ## Beispiel DeviceMetric: MII EXA Kardio NBG Schrittmachermodus
 

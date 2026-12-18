@@ -1,4 +1,4 @@
-# MII VS Kardio Gewichtsveraenderung [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio Gewichtsveraenderung [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio Gewichtsveraenderung [SNOMED CT] (Experimentell) 
 
@@ -26,7 +26,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "id" : "mii-vs-kardio-gewichtsveraenderung-snomedct",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-gewichtsveraenderung-snomedct",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Gewichtsveraenderung_SNOMEDCT",
   "title" : "MII VS Kardio Gewichtsveraenderung [SNOMED CT]",
   "status" : "draft",
@@ -56,6 +56,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "11717701000119108"
       },

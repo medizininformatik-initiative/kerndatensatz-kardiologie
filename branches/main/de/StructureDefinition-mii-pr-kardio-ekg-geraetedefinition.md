@@ -1,4 +1,4 @@
-# MII PR Kardio EKG Gerätedefinition - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII PR Kardio EKG Gerätedefinition - MII IG Modul Kardio DE v2027.0.0
 
 ## Ressourcenprofil: MII PR Kardio EKG Gerätedefinition ( Experimentell ) 
 
@@ -62,7 +62,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
   "id" : "mii-pr-kardio-ekg-geraetedefinition",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-ekg-geraetedefinition",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Kardio_EKG_Geraetedefinition",
   "title" : "MII PR Kardio EKG Gerätedefinition",
   "status" : "draft",

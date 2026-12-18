@@ -1,4 +1,4 @@
-# Datensätze und Beschreibungen - MII IG Modul Kardio DE v2027.0.0-ballot
+# Datensätze und Beschreibungen - MII IG Modul Kardio DE v2027.0.0
 
 ## Datensätze und Beschreibungen
 

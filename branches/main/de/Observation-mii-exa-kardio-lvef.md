@@ -1,4 +1,4 @@
-# MII EXA Kardio LVEF - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII EXA Kardio LVEF - MII IG Modul Kardio DE v2027.0.0
 
 ## Beispiel Observation: MII EXA Kardio LVEF
 
@@ -93,7 +93,7 @@
       "system" : "http://loinc.org",
       "version" : "2.83",
       "code" : "10230-1",
-      "display" : "Left ventricular ejection fraction"
+      "display" : "Left ventricular Ejection fraction"
     }],
     "text" : "Linksventrikuläre Ejektionsfraktion"
   },

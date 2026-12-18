@@ -1,4 +1,4 @@
-# Informationsmodell (UML) - MII IG Modul Kardio DE v2027.0.0-ballot
+# Informationsmodell (UML) - MII IG Modul Kardio DE v2027.0.0
 
 ## Informationsmodell (UML)
 

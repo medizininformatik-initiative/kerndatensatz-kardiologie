@@ -1,4 +1,4 @@
-# Home - MII IG Modul Kardio DE v2027.0.0-ballot
+# Home - MII IG Modul Kardio DE v2027.0.0
 
 ## Home
 
@@ -8,9 +8,9 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatens
 
 | | |
 | :--- | :--- |
-| Datum | 2026-12-18T13:27:24+00:00 |
-| Version | 2027.0.0-ballot |
-| Status | draft |
+| Datum | 2026-12-18T14:02:35+00:00 |
+| Version | 2027.0.0 |
+| Status | active |
 | Realm | DE |
 
 #### Fragen / Feedback

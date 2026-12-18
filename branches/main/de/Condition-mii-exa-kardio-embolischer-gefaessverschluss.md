@@ -1,4 +1,4 @@
-# MII EXA Kardio Embolischer Gefäßverschluss - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII EXA Kardio Embolischer Gefäßverschluss - MII IG Modul Kardio DE v2027.0.0
 
 ## Beispiel Condition: MII EXA Kardio Embolischer Gefäßverschluss
 
@@ -66,7 +66,7 @@
   "code" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-atherosklerotisches-ereignis",
-      "version" : "2027.0.0-ballot",
+      "version" : "2027.0.0",
       "code" : "eg-cv",
       "display" : "Embolischer Gefäßverschluss cerebro-vaskulär"
     }]

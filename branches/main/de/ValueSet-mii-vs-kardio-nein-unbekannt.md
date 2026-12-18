@@ -1,4 +1,4 @@
-# MII VS Kardio Nein Unbekannt - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio Nein Unbekannt - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio Nein Unbekannt 
 
@@ -26,7 +26,7 @@
   "id" : "mii-vs-kardio-nein-unbekannt",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-nein-unbekannt",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Nein_Unbekannt",
   "title" : "MII VS Kardio Nein Unbekannt",
   "status" : "active",

@@ -1,4 +1,4 @@
-# MII EXA Kardio Herzinsuffizienz Unbekannt - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII EXA Kardio Herzinsuffizienz Unbekannt - MII IG Modul Kardio DE v2027.0.0
 
 ## Beispiel Observation: MII EXA Kardio Herzinsuffizienz Unbekannt
 

@@ -1,4 +1,4 @@
-# Terminologien - MII IG Modul Kardio DE v2027.0.0-ballot
+# Terminologien - MII IG Modul Kardio DE v2027.0.0
 
 ## Terminologien
 
@@ -7,31 +7,31 @@ Die im Kardiologie-Modul angelegten und verwendeten Codesysteme und ValueSets zu
 ### CodeSysteme des Modul Kardiologie
 
 * URL: [https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-acribis-questionnaire-answer](CodeSystem-mii-cs-kardio-acribis-questionnaire-answer.md)
-  * Version: 2027.0.0-ballot
+  * Version: 2027.0.0
   * Name / Title: MII_CS_Kardio_Acribis_Questionnaire_AnswerMII CS Kardio ACRIBiS Questionnaire Answer
   * Status: active
   * Flags: flat
   * Count: 8 (complete)
 * URL: [https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-atherosklerotisches-ereignis](CodeSystem-mii-cs-kardio-atherosklerotisches-ereignis.md)
-  * Version: 2027.0.0-ballot
+  * Version: 2027.0.0
   * Name / Title: MII_CS_Kardio_Atherosklerotisches_EreignisMII CS Kardio Atherosklerotisches Ereignis
   * Status: active
   * Flags: flat
   * Count: 2 (complete)
 * URL: [https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-lebensmittelpunkt](CodeSystem-mii-cs-kardio-lebensmittelpunkt.md)
-  * Version: 2027.0.0-ballot
+  * Version: 2027.0.0
   * Name / Title: MII_CS_Kardio_LebensmittelpunktMII CS Kardio Lebensmittelpunkt
   * Status: draft: experimental
   * Flags: flat
   * Count: 1 (complete)
 * URL: [https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala](CodeSystem-mii-cs-kardio-modifizierte-rankin-skala.md)
-  * Version: 2027.0.0-ballot
+  * Version: 2027.0.0
   * Name / Title: MII_CS_Kardio_Modifizierte_Rankin_SkalaMII CS Kardio Modifizierte Rankin Skala
   * Status: active
   * Flags: flat
   * Count: 10 (complete)
 * URL: [https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-supplement-snomedct](CodeSystem-mii-cs-kardio-supplement-snomedct.md)
-  * Version: 2027.0.0-ballot
+  * Version: 2027.0.0
   * Name / Title: MII_CS_Kardio_Supplement_SNOMEDCTMII CS Kardio Supplement [SNOMED CT]
   * Status: active
   * Flags: flat
@@ -200,7 +200,7 @@ Die folgenden ValueSets bzw. CodeSysteme werden derzeit von keinem Profil des Mo
   * Status: active / FMM5
   * Flags: 
   * Count: 15 (complete)
-  * References: [MII VS Kardio Kardiale Deviceimplantation [OPS]](ValueSet-mii-vs-kardio-kardiale-deviceimplantation-ops.md),[MII VS Kardio Gerätetyp [SNOMED CT]](ValueSet-mii-vs-kardio-geraetetyp-snomedct.md)
+  * References: [MII VS Kardio Gerätetyp [SNOMED CT]](ValueSet-mii-vs-kardio-geraetetyp-snomedct.md),[MII VS Kardio Kardiale Deviceimplantation [OPS]](ValueSet-mii-vs-kardio-kardiale-deviceimplantation-ops.md)
 * URL: [http://terminology.hl7.org/CodeSystem/observation-category](http://terminology.hl7.org/7.5.0/CodeSystem-observation-category.html)
   * Version: 2.0.0
   * Name / Title: ObservationCategoryCodesObservation Category Codes
@@ -216,21 +216,21 @@ Die folgenden ValueSets bzw. CodeSysteme werden derzeit von keinem Profil des Mo
   * Count: 9 (complete)
   * References: [MII VS Kardio Nein Unbekannt](ValueSet-mii-vs-kardio-nein-unbekannt.md),[hl7VS-expandedYes-NoIndicator](http://terminology.hl7.org/7.5.0/ValueSet-v2-0532.html)
 * URL: [https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-atherosklerotisches-ereignis](CodeSystem-mii-cs-kardio-atherosklerotisches-ereignis.md)
-  * Version: 2027.0.0-ballot
+  * Version: 2027.0.0
   * Name / Title: MII_CS_Kardio_Atherosklerotisches_EreignisMII CS Kardio Atherosklerotisches Ereignis
   * Status: active
   * Flags: flat
   * Count: 2 (complete)
   * References: [MII VS Kardio Atherosklerotisches Ereignis [SNOMED CT]](ValueSet-mii-vs-kardio-atherosklerotisches-ereignis-snomedct.md)
 * URL: [https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-lebensmittelpunkt](CodeSystem-mii-cs-kardio-lebensmittelpunkt.md)
-  * Version: 2027.0.0-ballot
+  * Version: 2027.0.0
   * Name / Title: MII_CS_Kardio_LebensmittelpunktMII CS Kardio Lebensmittelpunkt
   * Status: draft: experimental
   * Flags: flat
   * Count: 1 (complete)
   * References: [MII VS Kardio Lebensmittelpunkt [M49]](ValueSet-mii-vs-kardio-lebensmittelpunkt-m49.md)
 * URL: [https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala](CodeSystem-mii-cs-kardio-modifizierte-rankin-skala.md)
-  * Version: 2027.0.0-ballot
+  * Version: 2027.0.0
   * Name / Title: MII_CS_Kardio_Modifizierte_Rankin_SkalaMII CS Kardio Modifizierte Rankin Skala
   * Status: active
   * Flags: flat
@@ -242,5 +242,5 @@ Die folgenden ValueSets bzw. CodeSysteme werden derzeit von keinem Profil des Mo
   * Status: active
   * Flags: flat
   * Count: 0 (not-present)
-  * References: [MII VS Kardio MDC Objects Devices [MDC]](ValueSet-mii-vs-kardio-objekte-geraete-mdc.md),[Device Metric and Component Types](http://hl7.org/fhir/R4/valueset-devicemetric-type.html),[MII VS Kardio Metriken EKG Annotationen [MDC]](ValueSet-mii-vs-kardio-metriken-ekg-annotationen-mdc.md),[MII VS Kardio EKG Kanäle [MDC]](ValueSet-mii-vs-kardio-ekg-kanaele-mdc.md),[MII VS Kardio Geräteprogrammierung [MDC]](ValueSet-mii-vs-kardio-geraeteprogrammierung-mdc.md)
+  * References: [Device Metric and Component Types](http://hl7.org/fhir/R4/valueset-devicemetric-type.html),[MII VS Kardio MDC Objects Devices [MDC]](ValueSet-mii-vs-kardio-objekte-geraete-mdc.md),[MII VS Kardio Metriken EKG Annotationen [MDC]](ValueSet-mii-vs-kardio-metriken-ekg-annotationen-mdc.md),[MII VS Kardio EKG Kanäle [MDC]](ValueSet-mii-vs-kardio-ekg-kanaele-mdc.md),[MII VS Kardio Geräteprogrammierung [MDC]](ValueSet-mii-vs-kardio-geraeteprogrammierung-mdc.md)
 

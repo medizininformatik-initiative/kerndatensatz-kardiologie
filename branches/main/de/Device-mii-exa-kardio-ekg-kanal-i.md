@@ -1,4 +1,4 @@
-# MII EXA Kardio EKG Kanal I - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII EXA Kardio EKG Kanal I - MII IG Modul Kardio DE v2027.0.0
 
 ## Beispiel Device: MII EXA Kardio EKG Kanal I
 

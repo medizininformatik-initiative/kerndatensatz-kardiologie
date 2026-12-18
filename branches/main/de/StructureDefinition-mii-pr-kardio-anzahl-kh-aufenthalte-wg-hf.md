@@ -1,4 +1,4 @@
-# MII PR Kardio Anzahl KH Aufenthalte wg HF - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII PR Kardio Anzahl KH Aufenthalte wg HF - MII IG Modul Kardio DE v2027.0.0
 
 ## Ressourcenprofil: MII PR Kardio Anzahl KH Aufenthalte wg HF 
 
@@ -70,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
   "id" : "mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Kardio_Anzahl_KH_Aufenthalte_wg_HF",
   "title" : "MII PR Kardio Anzahl KH Aufenthalte wg HF",
   "status" : "active",
@@ -232,7 +232,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
         "severity" : "error",
         "human" : "Die Anzahl der Krankenhausaufenthalte kann nicht negativ sein. Wenn ein Integer übermittelt wird, muss dieser größer oder gleich 0 sein.",
         "expression" : "$this >= 0",
-        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf|2027.0.0-ballot"
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf|2027.0.0"
       }],
       "mustSupport" : true
     },

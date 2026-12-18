@@ -1,4 +1,4 @@
-# MII EXA Kardio Kardiale Deviceimplantation ICD - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII EXA Kardio Kardiale Deviceimplantation ICD - MII IG Modul Kardio DE v2027.0.0
 
 ## Beispiel Procedure: MII EXA Kardio Kardiale Deviceimplantation ICD
 
@@ -53,6 +53,7 @@
     "url" : "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht",
     "valueCoding" : {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "262202000",
       "display" : "Therapeutic"
     }

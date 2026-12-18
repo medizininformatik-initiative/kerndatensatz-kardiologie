@@ -1,4 +1,4 @@
-# MII VS Kardio Atherosklerotisches Ereignis [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio Atherosklerotisches Ereignis [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio Atherosklerotisches Ereignis [SNOMED CT] 
 
@@ -26,7 +26,7 @@
   "id" : "mii-vs-kardio-atherosklerotisches-ereignis-snomedct",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-atherosklerotisches-ereignis-snomedct",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Atherosklerotisches_Ereignis_SNOMEDCT",
   "title" : "MII VS Kardio Atherosklerotisches Ereignis [SNOMED CT]",
   "status" : "active",
@@ -55,10 +55,11 @@
   "compose" : {
     "include" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-atherosklerotisches-ereignis",
-      "version" : "2027.0.0-ballot"
+      "version" : "2027.0.0"
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -67,6 +68,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -75,6 +77,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -83,6 +86,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -91,6 +95,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -99,6 +104,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -107,6 +113,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -115,6 +122,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",

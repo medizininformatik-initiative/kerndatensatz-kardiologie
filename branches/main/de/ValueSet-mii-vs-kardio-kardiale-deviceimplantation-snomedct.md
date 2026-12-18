@@ -1,4 +1,4 @@
-# MII VS Kardio Kardiale Deviceimplantation [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio Kardiale Deviceimplantation [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio Kardiale Deviceimplantation [SNOMED CT] 
 
@@ -26,7 +26,7 @@
   "id" : "mii-vs-kardio-kardiale-deviceimplantation-snomedct",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-kardiale-deviceimplantation-snomedct",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Kardiale_Deviceimplantation_SNOMEDCT",
   "title" : "MII VS Kardio Kardiale Deviceimplantation [SNOMED CT]",
   "status" : "active",
@@ -56,6 +56,7 @@
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -64,6 +65,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -72,6 +74,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -80,6 +83,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -88,6 +92,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",

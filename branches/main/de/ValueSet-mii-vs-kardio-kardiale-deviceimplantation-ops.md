@@ -1,4 +1,4 @@
-# MII VS Kardio Kardiale Deviceimplantation [OPS] - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio Kardiale Deviceimplantation [OPS] - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio Kardiale Deviceimplantation [OPS] 
 
@@ -26,7 +26,7 @@
   "id" : "mii-vs-kardio-kardiale-deviceimplantation-ops",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-kardiale-deviceimplantation-ops",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Kardiale_Deviceimplantation_OPS",
   "title" : "MII VS Kardio Kardiale Deviceimplantation [OPS]",
   "status" : "active",

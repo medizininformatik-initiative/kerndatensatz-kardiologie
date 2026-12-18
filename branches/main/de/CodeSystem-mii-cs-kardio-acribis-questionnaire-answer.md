@@ -1,4 +1,4 @@
-# MII CS Kardio ACRIBiS Questionnaire Answer - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII CS Kardio ACRIBiS Questionnaire Answer - MII IG Modul Kardio DE v2027.0.0
 
 ## CodeSystem: MII CS Kardio ACRIBiS Questionnaire Answer 
 
@@ -20,7 +20,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "id" : "mii-cs-kardio-acribis-questionnaire-answer",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-acribis-questionnaire-answer",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Kardio_Acribis_Questionnaire_Answer",
   "title" : "MII CS Kardio ACRIBiS Questionnaire Answer",
   "status" : "active",

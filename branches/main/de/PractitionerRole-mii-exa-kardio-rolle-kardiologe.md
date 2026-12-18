@@ -1,4 +1,4 @@
-# MII EXA Kardio Rolle Kardiologe - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII EXA Kardio Rolle Kardiologe - MII IG Modul Kardio DE v2027.0.0
 
 ## Beispiel PractitionerRole: MII EXA Kardio Rolle Kardiologe
 
@@ -12,7 +12,7 @@ Language: de
 | :--- | :--- |
 | Organization: | Klinikum Musterstadt |
 | Role: | Cardiologist |
-| Specialty: | Cardiology |
+| Specialty: | Kardiologie |
 
 
 
@@ -39,7 +39,7 @@ Language: de
       "system" : "http://snomed.info/sct",
       "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "394579002",
-      "display" : "Cardiology"
+      "display" : "Kardiologie"
     }]
   }]
 }

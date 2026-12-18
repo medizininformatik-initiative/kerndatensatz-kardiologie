@@ -1,4 +1,4 @@
-# MII PR Kardio Linksventrikulaere Ejektionsfraktion - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII PR Kardio Linksventrikulaere Ejektionsfraktion - MII IG Modul Kardio DE v2027.0.0
 
 ## Ressourcenprofil: MII PR Kardio Linksventrikulaere Ejektionsfraktion 
 
@@ -66,7 +66,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
   "id" : "mii-pr-kardio-linksventrikulaere-ejektionsfraktion",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-linksventrikulaere-ejektionsfraktion",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Kardio_Linksventrikulaere_Ejektionsfraktion",
   "title" : "MII PR Kardio Linksventrikulaere Ejektionsfraktion",
   "status" : "active",
@@ -137,7 +137,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
         "severity" : "error",
         "human" : "Ist kein value[x] angegeben, muss ein dataAbsentReason angegeben werden.",
         "expression" : "value.exists().not() implies dataAbsentReason.exists()",
-        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-linksventrikulaere-ejektionsfraktion|2027.0.0-ballot"
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-linksventrikulaere-ejektionsfraktion|2027.0.0"
       }]
     },
     {

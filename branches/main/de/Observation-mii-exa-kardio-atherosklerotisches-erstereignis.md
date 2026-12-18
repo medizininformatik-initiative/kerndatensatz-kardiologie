@@ -1,4 +1,4 @@
-# MII EXA Kardio Atherosklerotisches Erstereignis - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII EXA Kardio Atherosklerotisches Erstereignis - MII IG Modul Kardio DE v2027.0.0
 
 ## Beispiel Observation: MII EXA Kardio Atherosklerotisches Erstereignis
 
@@ -49,7 +49,7 @@
   "code" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-atherosklerotisches-ereignis",
-      "version" : "2027.0.0-ballot",
+      "version" : "2027.0.0",
       "code" : "ae",
       "display" : "Atherosklerotisches Ereignis"
     }]
@@ -73,7 +73,7 @@
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-atherosklerotisches-ereignis",
-        "version" : "2027.0.0-ballot",
+        "version" : "2027.0.0",
         "code" : "ae",
         "display" : "Atherosklerotisches Ereignis"
       }]

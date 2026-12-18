@@ -1,4 +1,4 @@
-# MII CS Kardio Modifizierte Rankin Skala - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII CS Kardio Modifizierte Rankin Skala - MII IG Modul Kardio DE v2027.0.0
 
 ## CodeSystem: MII CS Kardio Modifizierte Rankin Skala 
 
@@ -20,7 +20,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "id" : "mii-cs-kardio-modifizierte-rankin-skala",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Kardio_Modifizierte_Rankin_Skala",
   "title" : "MII CS Kardio Modifizierte Rankin Skala",
   "status" : "active",

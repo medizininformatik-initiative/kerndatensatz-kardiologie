@@ -1,4 +1,4 @@
-# MII VS Kardio Geräteprogrammierung [MDC] - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio Geräteprogrammierung [MDC] - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio Geräteprogrammierung [MDC] 
 
@@ -26,7 +26,7 @@
   "id" : "mii-vs-kardio-geraeteprogrammierung-mdc",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-geraeteprogrammierung-mdc",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Geraeteprogrammierung_MDC",
   "title" : "MII VS Kardio Geräteprogrammierung [MDC]",
   "status" : "active",

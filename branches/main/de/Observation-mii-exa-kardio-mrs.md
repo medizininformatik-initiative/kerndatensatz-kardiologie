@@ -1,4 +1,4 @@
-# MII EXA Kardio MRS - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII EXA Kardio MRS - MII IG Modul Kardio DE v2027.0.0
 
 ## Beispiel Observation: MII EXA Kardio MRS
 
@@ -102,7 +102,7 @@
   "valueCodeableConcept" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala",
-      "version" : "2027.0.0-ballot",
+      "version" : "2027.0.0",
       "code" : "mRSbigger3",
       "display" : "Die Einstufung auf der mRS-Skala liegt bei mehr als 3 (Patient kann nicht ohne fremde Hilfe gehen)"
     }]

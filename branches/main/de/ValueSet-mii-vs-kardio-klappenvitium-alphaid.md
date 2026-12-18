@@ -1,4 +1,4 @@
-# MII VS Kardio Klappenvitium [ALPHA-ID] - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio Klappenvitium [ALPHA-ID] - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio Klappenvitium [ALPHA-ID] 
 
@@ -26,7 +26,7 @@
   "id" : "mii-vs-kardio-klappenvitium-alphaid",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-alphaid",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Klappenvitium_ALPHAID",
   "title" : "MII VS Kardio Klappenvitium [ALPHA-ID]",
   "status" : "active",

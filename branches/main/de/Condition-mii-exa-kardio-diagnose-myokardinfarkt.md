@@ -1,4 +1,4 @@
-# MII Kardio Diagnose Myokardinfarkt - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII Kardio Diagnose Myokardinfarkt - MII IG Modul Kardio DE v2027.0.0
 
 ## Beispiel Condition: MII Kardio Diagnose Myokardinfarkt
 

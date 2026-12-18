@@ -1,4 +1,4 @@
-# MII VS Kardio Modifizierte Rankin Skala - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio Modifizierte Rankin Skala - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio Modifizierte Rankin Skala 
 
@@ -26,7 +26,7 @@
   "id" : "mii-vs-kardio-modifizierte-rankin-skala",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-modifizierte-rankin-skala",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Modifizierte_Rankin_Skala",
   "title" : "MII VS Kardio Modifizierte Rankin Skala",
   "status" : "active",
@@ -56,7 +56,7 @@
   "compose" : {
     "include" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-modifizierte-rankin-skala",
-      "version" : "2027.0.0-ballot"
+      "version" : "2027.0.0"
     }]
   }
 }

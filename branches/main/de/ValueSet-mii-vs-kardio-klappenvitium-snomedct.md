@@ -1,4 +1,4 @@
-# MII VS Kardio Klappenvitium [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII VS Kardio Klappenvitium [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0
 
 ## ValueSet: MII VS Kardio Klappenvitium [SNOMED CT] 
 
@@ -27,10 +27,10 @@
   "language" : "de",
   "extension" : [{
     "url" : "http://hl7.org/fhir/StructureDefinition/valueset-supplement",
-    "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-supplement-snomedct|2027.0.0-ballot"
+    "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-supplement-snomedct|2027.0.0"
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-snomedct",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Klappenvitium_SNOMEDCT",
   "title" : "MII VS Kardio Klappenvitium [SNOMED CT]",
   "status" : "active",

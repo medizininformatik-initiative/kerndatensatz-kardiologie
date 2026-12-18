@@ -1,4 +1,4 @@
-# MII CS Kardio Supplement [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII CS Kardio Supplement [SNOMED CT] - MII IG Modul Kardio DE v2027.0.0
 
 ## CodeSystem: MII CS Kardio Supplement [SNOMED CT] 
 
@@ -21,7 +21,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "id" : "mii-cs-kardio-supplement-snomedct",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/CodeSystem/mii-cs-kardio-supplement-snomedct",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Kardio_Supplement_SNOMEDCT",
   "title" : "MII CS Kardio Supplement [SNOMED CT]",
   "status" : "active",

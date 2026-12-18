@@ -1,4 +1,4 @@
-# MII Param Kardio Manifest - MII IG Modul Kardio DE v2027.0.0-ballot
+# MII Param Kardio Manifest - MII IG Modul Kardio DE v2027.0.0
 
 ## Parameters: MII Param Kardio Manifest
 

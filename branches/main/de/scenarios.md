@@ -1,4 +1,4 @@
-# Anwendungsszenarien - MII IG Modul Kardio DE v2027.0.0-ballot
+# Anwendungsszenarien - MII IG Modul Kardio DE v2027.0.0
 
 ## Anwendungsszenarien
 

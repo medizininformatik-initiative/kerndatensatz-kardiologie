@@ -55,6 +55,7 @@
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -63,6 +64,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -71,6 +73,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "descendent-of",

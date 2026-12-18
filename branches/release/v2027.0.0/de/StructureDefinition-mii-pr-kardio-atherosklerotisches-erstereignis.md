@@ -249,8 +249,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
       "patternCodeableConcept" : {
         "coding" : [{
           "system" : "http://snomed.info/sct",
-          "code" : "439401001",
-          "display" : "Diagnose"
+          "code" : "439401001"
         }]
       }
     },

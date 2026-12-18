@@ -57,6 +57,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -65,6 +66,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -73,6 +75,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -81,6 +84,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -89,6 +93,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -97,6 +102,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -105,6 +111,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -113,6 +120,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -121,6 +129,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -129,6 +138,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -137,6 +147,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -145,6 +156,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "372786004"
       },
@@ -154,6 +166,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -162,6 +175,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -170,6 +184,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -178,6 +193,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -186,6 +202,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -194,6 +211,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -202,6 +220,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -210,6 +229,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -218,6 +238,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -226,6 +247,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",
@@ -234,6 +256,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
     },
     {
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "filter" : [{
         "property" : "concept",
         "op" : "is-a",

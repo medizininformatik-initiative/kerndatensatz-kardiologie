@@ -53,6 +53,7 @@
     "valueCodeableConcept" : {
       "coding" : [{
         "system" : "http://snomed.info/sct",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "110465008",
         "display" : "Clinical trial"
       }]
@@ -204,6 +205,7 @@
             "linkId" : "first_telefon_erfolgreich",
             "code" : [{
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "385668008",
               "display" : "Success of action"
             }],
@@ -233,6 +235,7 @@
             "linkId" : "second_telefon_erfolgreich",
             "code" : [{
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "385668008",
               "display" : "Success of action"
             }],
@@ -262,6 +265,7 @@
             "linkId" : "third_telefon_erfolgreich",
             "code" : [{
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "385668008",
               "display" : "Success of action"
             }],
@@ -302,6 +306,7 @@
             "linkId" : "fourth_telefon_erfolgreich",
             "code" : [{
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "385668008",
               "display" : "Success of action"
             }],
@@ -331,6 +336,7 @@
             "linkId" : "fifth_telefon_erfolgreich",
             "code" : [{
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "385668008",
               "display" : "Success of action"
             }],
@@ -360,6 +366,7 @@
             "linkId" : "sixth_telefon_erfolgreich",
             "code" : [{
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "385668008",
               "display" : "Success of action"
             }],
@@ -400,6 +407,7 @@
             "linkId" : "seventh_telefon_erfolgreich",
             "code" : [{
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "385668008",
               "display" : "Success of action"
             }],
@@ -429,6 +437,7 @@
             "linkId" : "eighth_telefon_erfolgreich",
             "code" : [{
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "385668008",
               "display" : "Success of action"
             }],
@@ -458,6 +467,7 @@
             "linkId" : "ninth_telefon_erfolgreich",
             "code" : [{
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "385668008",
               "display" : "Success of action"
             }],
@@ -706,6 +716,7 @@
       "linkId" : "o_2",
       "code" : [{
         "system" : "http://snomed.info/sct",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "419099009",
         "display" : "Tot"
       }],
@@ -773,6 +784,7 @@
         "linkId" : "o_2a",
         "code" : [{
           "system" : "http://snomed.info/sct",
+          "version" : "http://snomed.info/sct/11000274103/version/20261115",
           "code" : "399753006",
           "display" : "Date of death"
         }],
@@ -862,6 +874,7 @@
           "linkId" : "o_2c",
           "code" : [{
             "system" : "http://snomed.info/sct",
+            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "184305005",
             "display" : "Cause of death"
           }],
@@ -881,6 +894,7 @@
           "answerOption" : [{
             "valueCoding" : {
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "22298006",
               "display" : "Myokardinfarkt"
             }
@@ -888,6 +902,7 @@
           {
             "valueCoding" : {
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "422504002",
               "display" : "Ischämischer Schlaganfall"
             }
@@ -895,6 +910,7 @@
           {
             "valueCoding" : {
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "274100004",
               "display" : "Intrazerebrale Blutung"
             }
@@ -902,6 +918,7 @@
           {
             "valueCoding" : {
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "21454007",
               "display" : "Subarachnoidalblutung"
             }
@@ -968,6 +985,7 @@
         "linkId" : "o_3",
         "code" : [{
           "system" : "http://snomed.info/sct",
+          "version" : "http://snomed.info/sct/11000274103/version/20261115",
           "code" : "22298006",
           "display" : "Myokardinfarkt"
         }],
@@ -1007,6 +1025,7 @@
           "linkId" : "o_3a",
           "code" : [{
             "system" : "http://snomed.info/sct",
+            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "432213005",
             "display" : "Date of diagnosis"
           }],
@@ -1079,6 +1098,7 @@
           "linkId" : "o_4a",
           "code" : [{
             "system" : "http://snomed.info/sct",
+            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "432213005",
             "display" : "Date of diagnosis"
           }],
@@ -1123,6 +1143,7 @@
             "answerOption" : [{
               "valueCoding" : {
                 "system" : "http://snomed.info/sct",
+                "version" : "http://snomed.info/sct/11000274103/version/20261115",
                 "code" : "422504002",
                 "display" : "Ischämischer Schlaganfall"
               }
@@ -1130,6 +1151,7 @@
             {
               "valueCoding" : {
                 "system" : "http://snomed.info/sct",
+                "version" : "http://snomed.info/sct/11000274103/version/20261115",
                 "code" : "274100004",
                 "display" : "Intrazerebrale Blutung"
               }
@@ -1137,6 +1159,7 @@
             {
               "valueCoding" : {
                 "system" : "http://snomed.info/sct",
+                "version" : "http://snomed.info/sct/11000274103/version/20261115",
                 "code" : "21454007",
                 "display" : "Subarachnoidalblutung"
               }
@@ -1186,6 +1209,7 @@
         "linkId" : "o_5",
         "code" : [{
           "system" : "http://snomed.info/sct",
+          "version" : "http://snomed.info/sct/11000274103/version/20261115",
           "code" : "131148009:{42752001=789750003,246112005=24484000}",
           "display" : "131148009|Bleeding|:{42752001|Due to|=789750003|Spontaneous event|,246112005|Severity|=24484000|Severe|}"
         }],
@@ -1225,6 +1249,7 @@
           "linkId" : "o_5a",
           "code" : [{
             "system" : "http://snomed.info/sct",
+            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "432213005",
             "display" : "Date of diagnosis"
           }],
@@ -1279,6 +1304,7 @@
         "linkId" : "o_6",
         "code" : [{
           "system" : "http://snomed.info/sct",
+          "version" : "http://snomed.info/sct/11000274103/version/20261115",
           "code" : "266257000",
           "display" : "TIA - Transitorische ischämische Attacke"
         }],
@@ -1318,6 +1344,7 @@
           "linkId" : "o_6a",
           "code" : [{
             "system" : "http://snomed.info/sct",
+            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "432213005",
             "display" : "Date of diagnosis"
           }],
@@ -1372,6 +1399,7 @@
         "linkId" : "o_7",
         "code" : [{
           "system" : "http://snomed.info/sct",
+          "version" : "http://snomed.info/sct/11000274103/version/20261115",
           "code" : "49436004",
           "display" : "Vorhofflimmern"
         }],
@@ -1411,6 +1439,7 @@
           "linkId" : "o_7a",
           "code" : [{
             "system" : "http://snomed.info/sct",
+            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "432213005",
             "display" : "Date of diagnosis"
           }],
@@ -1449,6 +1478,7 @@
         "linkId" : "o_8",
         "code" : [{
           "system" : "http://snomed.info/sct",
+          "version" : "http://snomed.info/sct/11000274103/version/20261115",
           "code" : "48447003",
           "display" : "Chronische Herzinsuffizienz"
         }],
@@ -1488,6 +1518,7 @@
           "linkId" : "o_8a",
           "code" : [{
             "system" : "http://snomed.info/sct",
+            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "432213005",
             "display" : "Date of diagnosis"
           }],
@@ -1554,6 +1585,7 @@
           "linkId" : "o_9a",
           "code" : [{
             "system" : "http://snomed.info/sct",
+            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "298060002",
             "display" : "Number of admissions"
           }],
@@ -1575,6 +1607,7 @@
           "linkId" : "o_9b",
           "code" : [{
             "system" : "http://snomed.info/sct",
+            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "399423000",
             "display" : "Aufnahmedatum"
           }],
@@ -1677,6 +1710,7 @@
           "linkId" : "o_10a",
           "code" : [{
             "system" : "http://snomed.info/sct",
+            "version" : "http://snomed.info/sct/11000274103/version/20261115",
             "code" : "439401001",
             "display" : "Diagnose"
           }],
@@ -1693,11 +1727,12 @@
           }],
           "enableBehavior" : "all",
           "repeats" : true,
-          "answerValueSet" : "http://snomed.info/sct?fhir_vs=isa/49601007",
+          "answerValueSet" : "http://snomed.info/sct/11000274103/version/20261115?fhir_vs=isa/49601007",
           "item" : [{
             "linkId" : "o_10b",
             "code" : [{
               "system" : "http://snomed.info/sct",
+              "version" : "http://snomed.info/sct/11000274103/version/20261115",
               "code" : "432213005",
               "display" : "Date of diagnosis"
             }],

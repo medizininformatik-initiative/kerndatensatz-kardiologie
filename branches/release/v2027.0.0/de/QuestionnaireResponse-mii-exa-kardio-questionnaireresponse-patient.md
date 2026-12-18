@@ -238,6 +238,7 @@ Language: de
                 "answer" : [{
                   "valueCoding" : {
                     "system" : "http://snomed.info/sct",
+                    "version" : "http://snomed.info/sct/11000274103/version/20261115",
                     "code" : "422504002",
                     "display" : "Ischämischer Schlaganfall"
                   }
@@ -252,6 +253,7 @@ Language: de
                 "answer" : [{
                   "valueCoding" : {
                     "system" : "http://snomed.info/sct",
+                    "version" : "http://snomed.info/sct/11000274103/version/20261115",
                     "code" : "21454007",
                     "display" : "Subarachnoidalblutung"
                   }
@@ -411,6 +413,7 @@ Language: de
             "answer" : [{
               "valueCoding" : {
                 "system" : "http://snomed.info/sct",
+                "version" : "http://snomed.info/sct/11000274103/version/20261115",
                 "code" : "233916004",
                 "display" : "Heart block"
               },
@@ -425,6 +428,7 @@ Language: de
             {
               "valueCoding" : {
                 "system" : "http://snomed.info/sct",
+                "version" : "http://snomed.info/sct/11000274103/version/20261115",
                 "code" : "307409006",
                 "display" : "Ischämischer Finger"
               },

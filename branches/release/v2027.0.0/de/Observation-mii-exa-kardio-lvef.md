@@ -93,7 +93,7 @@
       "system" : "http://loinc.org",
       "version" : "2.83",
       "code" : "10230-1",
-      "display" : "Left ventricular ejection fraction"
+      "display" : "Left ventricular Ejection fraction"
     }],
     "text" : "Linksventrikuläre Ejektionsfraktion"
   },

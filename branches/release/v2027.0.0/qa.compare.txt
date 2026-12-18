@@ -1,7 +1,7 @@
 MII_IG_MODUL_KARDIO_DE : Validation Results
 =========================================
 
-err = 1, warn = 107, info = 2340, broken links = 1
+err = 1, warn = 108, info = 2341, broken links = 1
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.kardiologie#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio)
  Build Errors : 2 / 2 / 0
@@ -30,15 +30,15 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-herzinsuffizienz-unbekannt : 0 / 0 / 4
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-hoehergradiges-vitium-nein : 0 / 0 / 6
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-kein-device : 0 / 0 / 4
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-lvef : 0 / 1 / 5
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-lvef : 0 / 1 / 6
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-mrs : 0 / 1 / 4
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-pci-nein : 0 / 0 / 3
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-raucherstatus : 0 / 4 / 5
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-score-nyha-ii : 0 / 1 / 4
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/PractitionerRole-mii-exa-kardio-rolle-kardiologe : 0 / 0 / 2
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-ekg-durchfuehrung : 0 / 2 / 5
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-kardiale-deviceimplantation-icd : 0 / 2 / 5
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Questionnaire-mii-qst-kardio-acribis-study-followup : 0 / 22 / 49
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/PractitionerRole-mii-exa-kardio-rolle-kardiologe : 0 / 0 / 3
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-ekg-durchfuehrung : 0 / 3 / 5
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-kardiale-deviceimplantation-icd : 0 / 3 / 5
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Questionnaire-mii-qst-kardio-acribis-study-followup : 0 / 21 / 48
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-andere : 0 / 2 / 4
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-angehoerige : 0 / 2 / 4
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-arzt : 0 / 2 / 4
@@ -231,6 +231,7 @@ INFORMATION: Observation/mii-exa-kardio-kein-device: Observation.method.coding[0
 
 == fsh-generated/resources/Observation-mii-exa-kardio-lvef.json ==
 WARNING: Observation/mii-exa-kardio-lvef: Observation.identifier[0].system: URL-Wert 'http://hospital.demo.org/observation-lvef' löst nicht auf
+INFORMATION: Observation/mii-exa-kardio-lvef: Observation.code.coding[1].display: There are no valid display names found for the code http://loinc.org#10230-1 for language(s) 'de'. The display is 'Left ventricular Ejection fraction' which is a valid display for the default language
 INFORMATION: Observation/mii-exa-kardio-lvef: Observation.interpretation[0].coding[0].display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation#N for language(s) 'de'. The display is 'Normal' which is a valid display for the default language
 INFORMATION: Observation/mii-exa-kardio-lvef: Observation.bodySite.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#87878005 for language(s) 'de'. The display is 'Left cardiac ventricular structure' which is a valid display for the default language
 
@@ -260,10 +261,12 @@ INFORMATION: Observation/mii-exa-kardio-score-nyha-ii: Observation.code.coding[0
 
 == fsh-generated/resources/PractitionerRole-mii-exa-kardio-rolle-kardiologe.json ==
 INFORMATION: PractitionerRole/mii-exa-kardio-rolle-kardiologe: PractitionerRole.code[0].coding[0].display: There are no valid display names found for the code http://snomed.info/sct#17561000 for language(s) 'de'. The display is 'Cardiologist' which is a valid display for the default language
+INFORMATION: PractitionerRole/mii-exa-kardio-rolle-kardiologe: PractitionerRole.specialty[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/c80-practice-codes|4.0.1
 
 
 == fsh-generated/resources/Procedure-mii-exa-kardio-ekg-durchfuehrung.json ==
 INFORMATION: Procedure/mii-exa-kardio-ekg-durchfuehrung: Procedure.extension[1].value.ofType(Coding).display: There are no valid display names found for the code http://snomed.info/sct#261004008 for language(s) 'de'. The display is 'Diagnostic intent' which is a valid display for the default language
+WARNING: Procedure/mii-exa-kardio-ekg-durchfuehrung: Procedure.extension[1].value.ofType(Coding): There are no valid display names found for the code http://snomed.info/sct#261004008 for language(s) 'de'. The display is 'Diagnostic intent' which is a valid display for the default language
 WARNING: Procedure/mii-exa-kardio-ekg-durchfuehrung: Procedure.extension[1].value.ofType(Coding): There are no valid display names found for the code http://snomed.info/sct#261004008 for language(s) 'de'. The display is 'Diagnostic intent' which is a valid display for the default language für 'http://snomed.info/sct#261004008'
 INFORMATION: Procedure/mii-exa-kardio-ekg-durchfuehrung: Procedure.code.coding[0].display: There are no valid display names found for the code http://snomed.info/sct#447113005 for language(s) 'de'. The display is '12 lead electrocardiogram at rest' which is a valid display for the default language
 WARNING: Procedure/mii-exa-kardio-ekg-durchfuehrung: Procedure.code.coding[0]: There are no valid display names found for the code http://snomed.info/sct#447113005 for language(s) 'de'. The display is '12 lead electrocardiogram at rest' which is a valid display for the default language
@@ -272,6 +275,7 @@ INFORMATION: Procedure/mii-exa-kardio-ekg-durchfuehrung: Procedure.bodySite[0].c
 
 == fsh-generated/resources/Procedure-mii-exa-kardio-kardiale-deviceimplantation-icd.json ==
 INFORMATION: Procedure/mii-exa-kardio-kardiale-deviceimplantation-icd: Procedure.extension[1].value.ofType(Coding).display: There are no valid display names found for the code http://snomed.info/sct#262202000 for language(s) 'de'. The display is 'Therapeutic' which is a valid display for the default language
+WARNING: Procedure/mii-exa-kardio-kardiale-deviceimplantation-icd: Procedure.extension[1].value.ofType(Coding): There are no valid display names found for the code http://snomed.info/sct#262202000 for language(s) 'de'. The display is 'Therapeutic' which is a valid display for the default language
 WARNING: Procedure/mii-exa-kardio-kardiale-deviceimplantation-icd: Procedure.extension[1].value.ofType(Coding): There are no valid display names found for the code http://snomed.info/sct#262202000 for language(s) 'de'. The display is 'Therapeutic' which is a valid display for the default language für 'http://snomed.info/sct#262202000'
 INFORMATION: Procedure/mii-exa-kardio-kardiale-deviceimplantation-icd: Procedure.bodySite[0].coding[0].display: There are no valid display names found for the code http://snomed.info/sct#80891009 for language(s) 'de'. The display is 'Heart structure' which is a valid display for the default language
 WARNING: Procedure/mii-exa-kardio-kardiale-deviceimplantation-icd: Procedure.bodySite[0].coding[0]: There are no valid display names found for the code http://snomed.info/sct#80891009 for language(s) 'de'. The display is 'Heart structure' which is a valid display for the default language
@@ -317,8 +321,6 @@ INFORMATION: Questionnaire/mii-qst-kardio-acribis-study-followup: Questionnaire.
 WARNING: Questionnaire/mii-qst-kardio-acribis-study-followup: Questionnaire.item[3].item[1].item[0].item[0].code[0]: There are no valid display names found for the code http://snomed.info/sct#432213005 for language(s) 'de'. The display is 'Date of diagnosis' which is a valid display for the default language für 'http://snomed.info/sct#432213005'
 INFORMATION: Questionnaire/mii-qst-kardio-acribis-study-followup: Questionnaire.item[3].item[1].item[0].item[0].item[0].extension[0].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/questionnaire-item-control|4.0.1
 INFORMATION: Questionnaire/mii-qst-kardio-acribis-study-followup: Questionnaire.item[3].item[2].item[0].extension[0].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/questionnaire-item-control|4.0.1
-INFORMATION: Questionnaire/mii-qst-kardio-acribis-study-followup: Questionnaire.item[3].item[2].item[0].code[0].display: There are no valid display names found for the code http://snomed.info/sct#131148009:{42752001=789750003,246112005=24484000} for language(s) 'de'. The display is '131148009|Bleeding|:{42752001|Due to|=789750003|Spontaneous event|,246112005|Severity|=24484000|Severe|}' which is a valid display for the default language
-WARNING: Questionnaire/mii-qst-kardio-acribis-study-followup: Questionnaire.item[3].item[2].item[0].code[0]: There are no valid display names found for the code http://snomed.info/sct#131148009:{42752001=789750003,246112005=24484000} for language(s) 'de'. The display is '131148009|Bleeding|:{42752001|Due to|=789750003|Spontaneous event|,246112005|Severity|=24484000|Severe|}' which is a valid display for the default language für 'http://snomed.info/sct#131148009:{42752001=789750003,246112005=24484000}'
 INFORMATION: Questionnaire/mii-qst-kardio-acribis-study-followup: Questionnaire.item[3].item[2].item[0].item[0].code[0].display: There are no valid display names found for the code http://snomed.info/sct#432213005 for language(s) 'de'. The display is 'Date of diagnosis' which is a valid display for the default language
 WARNING: Questionnaire/mii-qst-kardio-acribis-study-followup: Questionnaire.item[3].item[2].item[0].item[0].code[0]: There are no valid display names found for the code http://snomed.info/sct#432213005 for language(s) 'de'. The display is 'Date of diagnosis' which is a valid display for the default language für 'http://snomed.info/sct#432213005'
 INFORMATION: Questionnaire/mii-qst-kardio-acribis-study-followup: Questionnaire.item[3].item[2].item[1].extension[0].value.ofType(CodeableConcept): Reference to draft CodeSystem http://hl7.org/fhir/questionnaire-item-control|4.0.1

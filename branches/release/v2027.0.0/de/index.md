@@ -8,7 +8,7 @@ Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatens
 
 | | |
 | :--- | :--- |
-| Datum | 2026-12-18T10:04:17+00:00 |
+| Datum | 2026-12-18T13:13:34+00:00 |
 | Version | 2027.0.0 |
 | Status | active |
 | Realm | DE |

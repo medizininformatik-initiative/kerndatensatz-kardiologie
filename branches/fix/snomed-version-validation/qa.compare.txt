@@ -1,7 +1,7 @@
 MII_IG_MODUL_KARDIO_DE : Validation Results
 =========================================
 
-err = 9, warn = 108, info = 2340, broken links = 1
+err = 1, warn = 108, info = 2340, broken links = 1
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.kardiologie#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio)
  Build Errors : 2 / 2 / 0
@@ -39,10 +39,10 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-ekg-durchfuehrung : 0 / 3 / 5
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-kardiale-deviceimplantation-icd : 0 / 3 / 5
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Questionnaire-mii-qst-kardio-acribis-study-followup : 0 / 21 / 48
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-andere : 2 / 2 / 4
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-angehoerige : 2 / 2 / 4
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-arzt : 2 / 2 / 4
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-patient : 2 / 2 / 4
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-andere : 0 / 2 / 4
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-angehoerige : 0 / 2 / 4
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-arzt : 0 / 2 / 4
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-patient : 0 / 2 / 4
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/StructureDefinition-mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf : 0 / 0 / 97
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/StructureDefinition-mii-pr-kardio-atherosklerotisches-erstereignis : 0 / 0 / 114
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/StructureDefinition-mii-pr-kardio-device : 0 / 0 / 93
@@ -355,37 +355,29 @@ INFORMATION: Resource: The resource Questionnaire/mii-qst-kardio-acribis-study-f
 == fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-andere.json ==
 INFORMATION: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-andere: QuestionnaireResponse.item[2].item[6].item[0].answer[0].item[0].answer[0].value.ofType(Coding).display: There are no valid display names found for the code http://snomed.info/sct#233916004 for language(s) 'de'. The display is 'Heart block' which is a valid display for the default language
 WARNING: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-andere: QuestionnaireResponse.item[2].item[6].item[0].answer[0].item[0].answer[0].value.ofType(Coding): There are no valid display names found for the code http://snomed.info/sct#233916004 for language(s) 'de'. The display is 'Heart block' which is a valid display for the default language für 'http://snomed.info/sct#233916004'
-ERROR: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-andere: QuestionnaireResponse.item[2].item[6].item[0].answer[0].item[0].answer[1].value.ofType(Coding).display: Wrong Display Name 'Ischemic finger' for http://snomed.info/sct#307409006. Valid display is 'Ischämischer Finger' (de-x-sctlang-31000274-107) (for the language(s) 'de')
 INFORMATION: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-andere: QuestionnaireResponse.item[3].item[0].answer[0].value.ofType(Coding).display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-ParticipationMode#ONLINEWRIT for language(s) 'de'. The display is 'online written' which is a valid display for the default language
 WARNING: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-andere: QuestionnaireResponse.item[2].item[6].item[0].item[0].answer[0]: There are no valid display names found for the code http://snomed.info/sct#233916004 for language(s) 'de'. The display is 'Heart block' which is a valid display for the default language
-ERROR: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-andere: QuestionnaireResponse.item[2].item[6].item[0].item[0].answer[1]: Der angegebene Wert (http://snomed.info/sct::307409006) ist nicht in den im Fragebogen gesetzten options value set enthalten.
 
 
 == fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-angehoerige.json ==
 INFORMATION: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-angehoerige: QuestionnaireResponse.item[2].item[6].item[0].answer[0].item[0].answer[0].value.ofType(Coding).display: There are no valid display names found for the code http://snomed.info/sct#233916004 for language(s) 'de'. The display is 'Heart block' which is a valid display for the default language
 WARNING: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-angehoerige: QuestionnaireResponse.item[2].item[6].item[0].answer[0].item[0].answer[0].value.ofType(Coding): There are no valid display names found for the code http://snomed.info/sct#233916004 for language(s) 'de'. The display is 'Heart block' which is a valid display for the default language für 'http://snomed.info/sct#233916004'
-ERROR: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-angehoerige: QuestionnaireResponse.item[2].item[6].item[0].answer[0].item[0].answer[1].value.ofType(Coding).display: Wrong Display Name 'Ischemic finger' for http://snomed.info/sct#307409006. Valid display is 'Ischämischer Finger' (de-x-sctlang-31000274-107) (for the language(s) 'de')
 INFORMATION: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-angehoerige: QuestionnaireResponse.item[3].item[0].answer[0].value.ofType(Coding).display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-ParticipationMode#ONLINEWRIT for language(s) 'de'. The display is 'online written' which is a valid display for the default language
 WARNING: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-angehoerige: QuestionnaireResponse.item[2].item[6].item[0].item[0].answer[0]: There are no valid display names found for the code http://snomed.info/sct#233916004 for language(s) 'de'. The display is 'Heart block' which is a valid display for the default language
-ERROR: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-angehoerige: QuestionnaireResponse.item[2].item[6].item[0].item[0].answer[1]: Der angegebene Wert (http://snomed.info/sct::307409006) ist nicht in den im Fragebogen gesetzten options value set enthalten.
 
 
 == fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-arzt.json ==
 INFORMATION: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-arzt: QuestionnaireResponse.item[2].item[6].item[0].answer[0].item[0].answer[0].value.ofType(Coding).display: There are no valid display names found for the code http://snomed.info/sct#233916004 for language(s) 'de'. The display is 'Heart block' which is a valid display for the default language
 WARNING: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-arzt: QuestionnaireResponse.item[2].item[6].item[0].answer[0].item[0].answer[0].value.ofType(Coding): There are no valid display names found for the code http://snomed.info/sct#233916004 for language(s) 'de'. The display is 'Heart block' which is a valid display for the default language für 'http://snomed.info/sct#233916004'
-ERROR: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-arzt: QuestionnaireResponse.item[2].item[6].item[0].answer[0].item[0].answer[1].value.ofType(Coding).display: Wrong Display Name 'Ischemic finger' for http://snomed.info/sct#307409006. Valid display is 'Ischämischer Finger' (de-x-sctlang-31000274-107) (for the language(s) 'de')
 INFORMATION: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-arzt: QuestionnaireResponse.item[3].item[0].answer[0].value.ofType(Coding).display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-ParticipationMode#ONLINEWRIT for language(s) 'de'. The display is 'online written' which is a valid display for the default language
 WARNING: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-arzt: QuestionnaireResponse.item[2].item[6].item[0].item[0].answer[0]: There are no valid display names found for the code http://snomed.info/sct#233916004 for language(s) 'de'. The display is 'Heart block' which is a valid display for the default language
-ERROR: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-arzt: QuestionnaireResponse.item[2].item[6].item[0].item[0].answer[1]: Der angegebene Wert (http://snomed.info/sct::307409006) ist nicht in den im Fragebogen gesetzten options value set enthalten.
 
 
 == fsh-generated/resources/QuestionnaireResponse-mii-exa-kardio-questionnaireresponse-patient.json ==
 INFORMATION: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-patient: QuestionnaireResponse.item[1].item[6].item[0].answer[0].item[0].answer[0].value.ofType(Coding).display: There are no valid display names found for the code http://snomed.info/sct#233916004 for language(s) 'de'. The display is 'Heart block' which is a valid display for the default language
 WARNING: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-patient: QuestionnaireResponse.item[1].item[6].item[0].answer[0].item[0].answer[0].value.ofType(Coding): There are no valid display names found for the code http://snomed.info/sct#233916004 for language(s) 'de'. The display is 'Heart block' which is a valid display for the default language für 'http://snomed.info/sct#233916004'
-ERROR: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-patient: QuestionnaireResponse.item[1].item[6].item[0].answer[0].item[0].answer[1].value.ofType(Coding).display: Wrong Display Name 'Ischemic finger' for http://snomed.info/sct#307409006. Valid display is 'Ischämischer Finger' (de-x-sctlang-31000274-107) (for the language(s) 'de')
 INFORMATION: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-patient: QuestionnaireResponse.item[2].item[0].answer[0].value.ofType(Coding).display: There are no valid display names found for the code http://terminology.hl7.org/CodeSystem/v3-ParticipationMode#ONLINEWRIT for language(s) 'de'. The display is 'online written' which is a valid display for the default language
 WARNING: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-patient: QuestionnaireResponse.item[1].item[6].item[0].item[0].answer[0]: There are no valid display names found for the code http://snomed.info/sct#233916004 for language(s) 'de'. The display is 'Heart block' which is a valid display for the default language
-ERROR: QuestionnaireResponse/mii-exa-kardio-questionnaireresponse-patient: QuestionnaireResponse.item[1].item[6].item[0].item[0].answer[1]: Der angegebene Wert (http://snomed.info/sct::307409006) ist nicht in den im Fragebogen gesetzten options value set enthalten.
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-kardio-anzahl-kh-aufenthalte-wg-hf.json ==

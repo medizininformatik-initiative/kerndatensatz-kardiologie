@@ -71,7 +71,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-kardi
   "title" : "MII PR Kardio Score Modifizierte Rankin Skala",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-18T11:33:30+00:00",
+  "date" : "2026-12-18T11:40:07+00:00",
   "publisher" : "Medizininformatik-Initiative",
   "contact" : [{
     "name" : "Medizininformatik-Initiative",

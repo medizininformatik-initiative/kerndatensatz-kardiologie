@@ -706,7 +706,7 @@ Language: de
                 "system" : "http://snomed.info/sct",
                 "version" : "http://snomed.info/sct/11000274103/version/20261115",
                 "code" : "307409006",
-                "display" : "Ischemic finger"
+                "display" : "Ischämischer Finger"
               },
               "item" : [{
                 "linkId" : "o_10b",

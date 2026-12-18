@@ -1,26 +1,44 @@
-# Dependabot: weekly update pull requests for the GitHub Actions used in
-# .github/workflows/, against this module's integration branch.
-# Dependabot does not understand FHIR packages, the IG Publisher jar or the IG
-# template. The root package.json is a FHIR package manifest, not an npm one,
-# so there is no npm entry: its dependencies do not exist on npmjs.
+# Dependabot (monitoring layer A — standard ecosystems only).
+# Weekly update PRs against the integration branch (in the template: dev);
+# minor/patch grouped to limit PR noise.
+# Dependabot does NOT understand FHIR packages, the IG Publisher jar, or the
+# IG templates (de.medizininformatikinitiative.template / fhir2.base.template)
+# — those are watched by layer B (.github/workflows/dependency-check.yml).
+# See docs/maintenance.md. Modules receive this file through the sync
+# (scripts/sync-scripts.sh, ADR 0016); the sync keeps their own target-branch
+# and leaves out the part marked "template repository only". The
+# target-branch names the integration branch and is mandatory in a module:
+# Dependabot and the sync jobs both open their pull requests there
+# (docs/workflows.md).
 #
-# target-branch names the branch pull requests go to in this module. It is
-# mandatory for modules that use mii-kds-module-template: Dependabot and the
-# template's sync jobs both open their pull requests there.
+# There is no vars.ENABLE_* toggle for Dependabot: it is switched by this
+# file's presence and the repository's Dependabot settings, not by a job `if:`.
 version: 2
 updates:
+  # GitHub Actions used in .github/workflows/ (all pinned to commit SHAs;
+  # Dependabot updates the SHA and the trailing version comment together).
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
       interval: weekly
       day: monday
-    target-branch: main
+    target-branch: main # updates land on the integration branch
     groups:
-      # Pins of the module template's reusable workflows and actions get their
-      # own pull request, so the template's release notes are not buried in a
-      # batch of third-party updates.
+      # Pins of this template's reusable workflows and actions (ci_build.yml,
+      # ci_*_validation.yml, actions/zts-packages) get their OWN pull request, so
+      # a module sees the template's release notes instead of finding the bump
+      # inside a batch of third-party updates (docs/adr/0006).
       mii-kds-module-template:
         patterns: ["medizininformatik-initiative/mii-kds-module-template*"]
       actions:
         patterns: ["*"]
         exclude-patterns: ["medizininformatik-initiative/mii-kds-module-template*"]
+
+
+  # bundler — enable when a Gemfile (Jekyll) is committed at the repo root.
+  # - package-ecosystem: bundler
+  #   directory: "/"
+  #   schedule:
+  #     interval: weekly
+  #     day: monday
+  #   target-branch: main

@@ -203,7 +203,10 @@ jobs:
       # The org variable JAVA_VALIDATION_OPTIONS carries the MII-wide option
       # set (-forPublication, -resolution-context, ...); it includes the
       # advisor file. Without the variable, only the advisor file is wired.
-      JAVA_VALIDATION_OPTIONS: ${{ vars.JAVA_VALIDATION_OPTIONS || '-advisor-file advisor.json' }}
+      # -sct: the module pins the SNOMED CT German Edition (manifest in
+      # input/resources/); without it the validator checks every coding and
+      # ValueSet include that has no version against the International Edition.
+      JAVA_VALIDATION_OPTIONS: ${{ vars.JAVA_VALIDATION_OPTIONS || '-advisor-file advisor.json' }} -sct 11000274103
       # FHIR packages that exist only on the BfArM ZTS (#55); empty = no-op.
       ZTS_ACCEPTED_DOWNLOAD_CONDITIONS: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
       ZTS_PACKAGES: ${{ vars.ZTS_PACKAGES }}

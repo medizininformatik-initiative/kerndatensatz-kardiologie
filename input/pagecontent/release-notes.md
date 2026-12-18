@@ -1,40 +1,40 @@
 Auf dieser Seite werden die Unterschiede zwischen den Versionen nachgehalten.
 
-Die aktuelle Version des Kardiologie-Moduls ist **2027.0.0-ballot**.
+Die aktuelle Version des Kardiologie-Moduls ist **2027.0.0**.
 
-## Stand des Main-Branches
+## Version 2027.0.0
+ 
+Finale Version für den Release-Zyklus 2027. FHIR-Package: `de.medizininformatikinitiative.kerndatensatz.kardiologie` 2027.0.0.
+ 
+### Änderungen seit 2027.0.0-ballot (Ballot-Kommentierung)
 
-### Änderungen seit 2027.0.0-ballot (Ballot-Kommentierung, noch nicht veröffentlicht)
-
+#### Breaking Changes
+ 
+- LVEF: Referenzbereich auf einen codierten Normalbereich umgestellt (`type` = normal, `low` = 50 %), Bewertung des Messwerts über `interpretation` (z. B. N/L); das bisherige Slicing nach `text` (Normal/Reduced) entfällt: [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
+- Canonical-URL geändert: ValueSet `MII_VS_Kardio_Kardiale_Deviceimplantation_SNOMEDCT` (Id `…-scnomedct` → `…-snomedct`): [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
+- Canonical-URL geändert: Questionnaire gemäß Namenskonvention umbenannt (`MII_QN_Kardio_Acribis_Study_FollowUp` → `MII_QST_Kardio_Acribis_Study_FollowUp`, Id `mii-qst-kardio-acribis-study-followup`)
+ 
 #### Profil-Updates
-
- - LVEF: Referenzbereiche gemäß ESC-Leitlinie Herzinsuffizienz 2026 aktualisiert (Kategorie HFmrEF entfällt): [#93](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/93)
- - LVEF: Referenzbereich auf einen codierten Normalbereich umgestellt (`type` = normal, `low` = 50 %), Bewertung des Messwerts über `interpretation` (z. B. N/L); das bisherige Slicing nach `text` (Normal/Reduced) entfällt (**Breaking Change**): [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
- - LVEF: redundante Invarianten (`vs-de-2`, `mii-icu-1`, `code-coding-icu`) entfernt; Prüfung auf value/dataAbsentReason über die zentrale Invariante `mii-inv-kardio-dataabsentreason`: [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
- - Fix: Invariante `mii-kardio-pos-int` (Anzahl KH-Aufenthalte) griff durch eine fehlerhafte FHIRPath-Expression nicht; negative Werte werden jetzt abgelehnt: [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
- - Kardiale Deviceimplantation: `focalDevice` nicht mehr verpflichtend, `focalDevice.manipulated` auf `MII PR Kardio Device` eingeschränkt: [#99](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/99)
- - Rauchen: Kurzbeschreibungen und Definitionen der Components überarbeitet: [#101](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/101)
- - Korrekturen an Descriptions (Atherosklerotisches Erstereignis, Anzahl KH-Aufenthalte, Invariante `mii-kardio-pos-int`) und an der Slicing-Description im Erstereignis-Profil: [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
- - NYHA: Der LOINC-Code ist optional. Wenn er verwendet werden sollte, müssten die Ergebnisse in Observation.component, da es sich um ein Panel handelt, bestehend aus subjektiver und objektiver Einschätzung der Einschränkungen (https://loinc.org/93124-6). Später sollte das Profil dahingehend verbessert werden.
-
+ 
+- LVEF: Referenzbereiche gemäß ESC-Leitlinie Herzinsuffizienz 2026 aktualisiert (Kategorie HFmrEF entfällt): [#93](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/93)
+- NYHA: LOINC-Coding (`93124-6`) ist nicht mehr verpflichtend [#107](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/107)
+- Kardiale Deviceimplantation: `focalDevice` nicht mehr verpflichtend, `focalDevice.manipulated` auf `MII PR Kardio Device` eingeschränkt: [#99](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/99)
+- Redaktionelle Korrekturen an Descriptions (u. a. Atherosklerotisches Erstereignis, Anzahl KH-Aufenthalte): [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
+ 
 #### Terminologie
-
- - SNOMED: Wechsel von der internationalen Edition auf die deutsche
- - SNOMED-PCE für operative Klappeneingriffe: Zugang auf „Percutaneous approach - access“ korrigiert: [#96](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/pull/96)
- - Id des ValueSets `MII_VS_Kardio_Kardiale_Deviceimplantation_SNOMEDCT` korrigiert (`…-scnomedct` → `…-snomedct`); **die Canonical-URL ändert sich dadurch**: [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
- - Namens- und Titelkorrekturen: `MII_VS_Kardio_Atherosklerotisches_Ereignis_SNOMEDCT`, Titel „Deviceimplantation“ (3 ValueSets): [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
-
+ 
+- SNOMED CT: Wechsel von der internationalen auf die deutsche Edition (`http://snomed.info/sct/11000274103/version/20261115`)
+- SNOMED-PCE für operative Klappeneingriffe: Zugang auf „Percutaneous approach - access“ korrigiert: [#96](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/pull/96)
+ 
+#### Dependency-Updates
+ 
+- KDS Meta 2027.0.0 und KDS Basis 2027.0.0 (statt 2027.0.0-ballot): [#111](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/pull/111)
+- `hl7.terminology.r4` 7.1.0 → 7.5.0 (gemäß Pinning in KDS Meta): [#111](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/pull/111)
+ 
 #### Dokumentation
-
- - IG-Texte überarbeitet: Widersprüche zwischen Text und Profilen, Akronym-Auflösungen (ACRIBiS, CAEHR), Tippfehler; Gliederung der Datensatzseite am Klassendiagramm ausgerichtet; Hinweis auf vorbereitete, noch nicht verwendete Terminologien: [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
- - UML-Klassendiagramm aktualisiert (Herkunftsland, Ethnie, Lebensmittelpunkt): [#97](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/97)
- - Nicht abgestimmter Entwurf des CapabilityStatements entfernt: [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
-
-#### Sonstiges
-
- - `packageId` in `sushi-config.yaml` ergänzt: [#92](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/92)
- - Questionnaire gemäß Namenskonvention (Prefix `qst`) umbenannt: `MII_QN_Kardio_Acribis_Study_FollowUp` → `MII_QST_Kardio_Acribis_Study_FollowUp`, id `mii-qn-kardio-…` → `mii-qst-kardio-acribis-study-followup`; **die Canonical-URL ändert sich dadurch**
- - QC-Regeln (`qc/custom.rules.yaml`) überarbeitet: Questionnaire und Library aufgenommen, ImplementationGuide von den Namenskonventionen ausgenommen, Prefix-Kürzel vereinheitlicht
+ 
+- IG-Texte redaktionell überarbeitet: [#100](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/100)
+- UML-Klassendiagramm aktualisiert (Herkunftsland, Ethnie, Lebensmittelpunkt): [#97](https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/97)
 
 ## Version 2027.0.0-ballot (Ballot-Version)
 

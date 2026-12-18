@@ -7,9 +7,8 @@ Das vorliegende Projekt beschreibt die FHIR-Spezifikation des Erweiterungsmoduls
 
 ### Status:
 
-- Aktuelle stabile Version: keine </br>  <!-- Link Release -->
-- Vorschauversion: [2027.0.0-ballot](https://simplifier.net/mii-erweiterungsmodul-kardiologie/~releases) </br>  <!--[yyyy-x.x.x](https://simplifier.net/MII-Erweiterungsmodul-Kardiologie/~packages)-->
-- Reifegrad: Draft / Experimental
+- Aktuelle stabile Version: [2027.0.0](https://simplifier.net/mii-erweiterungsmodul-kardiologie/~releases) </br>
+- Reifegrad: Active
 
 > Alle veröffentlichen FHIR-Artefakte innerhalb des Projektes verfügen über einen Status durch welchen der jeweilige Reifegrad abgeleitet werden kann.
 Profile mit dem Status 'Draft' wurden noch nicht ballotiert und können noch diversen und substantiellen Änderungen unterliegen. Verpflichtende und ballotierte Ergebnisse sind zukünftig <!-- "zukünftig" --> unter dem Tab 'Packages' zu finden. Siehe [Übersicht der Versionen der Kerndatensatz-Module](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/%C3%9Cbersicht-%C3%BCber-Versionen-der-Kerndatensatz%E2%80%90Module)

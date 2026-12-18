@@ -85,8 +85,8 @@ e: {
     }]
   }],
   "expansion" : {
-    "identifier" : "urn:uuid:33316234-b6d4-42f1-bb3c-b8a301946f20",
-    "timestamp" : "2026-12-16T14:58:39.699Z",
+    "identifier" : "urn:uuid:bdc15595-1423-41fc-9723-344a8e7d3acd",
+    "timestamp" : "2026-12-18T09:17:50.264Z",
     "offset" : 0,
     "parameter" : [{
       "name" : "excludeNested",
@@ -6109,7 +6109,7 @@ e: {
   "error" : ""
 }
 -------------------------------------------------------------------------------------
-{"hierarchical" : false, "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd", "version": "2027.0.0-ballot", "parameters" : {
+{"hierarchical" : false, "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd", "version": "2027.0.0", "parameters" : {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
@@ -6158,7 +6158,7 @@ e: {
   "resourceType" : "ValueSet",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Klappenvitium_ICD",
   "title" : "MII VS Kardio Klappenvitium [ICD 10 GM]",
   "status" : "active",
@@ -6172,8 +6172,8 @@ e: {
     }]
   }],
   "expansion" : {
-    "identifier" : "urn:uuid:c0fe6350-4c90-413c-a9de-5e537d8679bc",
-    "timestamp" : "2026-12-16T18:24:13.218Z",
+    "identifier" : "urn:uuid:329af704-5142-4138-a6b4-956bcca81307",
+    "timestamp" : "2026-12-18T09:41:03.946Z",
     "total" : 44,
     "offset" : 0,
     "parameter" : [{
@@ -6455,7 +6455,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I05 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I05\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I05\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I05 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I05\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I05\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -6638,7 +6638,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I08 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I08\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I08\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I08 (\"undefined\")]\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I08\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I08\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -6730,8 +6730,8 @@ e: {
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd-inc-4",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:9c9ab153-fd25-4572-82f2-4c7fffc56366",
-    "timestamp" : "2026-12-16T18:24:23.148Z",
+    "identifier" : "urn:uuid:33595553-5aff-42ee-9a38-3884c948eb4c",
+    "timestamp" : "2026-12-18T09:41:15.488Z",
     "total" : 1,
     "offset" : 0,
     "parameter" : [{
@@ -6920,7 +6920,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I36 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I36\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I36\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I36 (\"undefined\")]\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I36\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I36\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -7042,7 +7042,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I05 (\"undefined\")]\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I05\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n3ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I05\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I05 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I05\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I05\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -7225,7 +7225,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I08 (\"undefined\")]\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I08\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I08\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I08 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I08\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I08\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -7255,7 +7255,7 @@ v: {
 {"code" : {
   "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
   "code" : "I09.8"
-}, "valueSet" :null, "langs":"de", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "exampleOK":"true", "membershipOnly":"false", "displayWarningMode":"true", "versionFlexible":"true", "externalSource":"ValueSet[https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd|2027.0.0-ballot]", "profile": {
+}, "valueSet" :null, "langs":"de", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "exampleOK":"true", "membershipOnly":"false", "displayWarningMode":"true", "versionFlexible":"true", "externalSource":"ValueSet[https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd|2027.0.0]", "profile": {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
@@ -7286,7 +7286,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I09.8 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I09.8\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I09.8\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I09.8 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I09.8\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I09.8\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -7347,7 +7347,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I34 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I34\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I34\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I34 (\"undefined\")]\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I34\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I34\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -7408,7 +7408,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I35 (\"undefined\")]\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I35\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I35\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I35 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I35\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I35\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -7562,7 +7562,7 @@ v: {
   "version" : "2026",
   "code" : "I21.9",
   "display" : "Akuter Myokardinfarkt, nicht näher bezeichnet"
-}, "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm", "version": "2027.0.0", "langs":"de", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "externalSource":"StructureDefinition[https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-diagnose|2027.0.0-ballot]", "profile": {
+}, "url": "https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm", "version": "2027.0.0", "langs":"de", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "membershipOnly":"false", "displayWarningMode":"false", "versionFlexible":"true", "externalSource":"StructureDefinition[https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/StructureDefinition/mii-pr-kardio-diagnose|2027.0.0]", "profile": {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
@@ -7591,7 +7591,7 @@ v: {
   "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
   "version" : "2026",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Analysing https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0 for validation purposes\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Parameters: disp-lang=de, generate-narrative, default-to-latest\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Version Rules: default:http://snomed.info/sct#http://snomed.info/sct/11000274103/version/20261115, default:http://hl7.org/fhir/encounter-status#4.0.1, default:http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes#3.0.0, default:urn:iso:std:iso:11073:10101#2024-12-05\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[0]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[1]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2025\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[2]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2024\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[3]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2023\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[4]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2022\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[5]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2021\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[6]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2020\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[7]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2019\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[8]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2018\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[9]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n3ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2017\"\n3ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[10]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n3ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2016\"\n3ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[11]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n3ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2015\"\n3ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[12]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n3ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2014\"\n3ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[13]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n3ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2013\"\n3ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[14]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n3ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2012\"\n3ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[15]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n4ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2011\"\n4ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[16]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n4ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2010\"\n4ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[17]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n4ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2009\"\n4ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026#I21.9 (\"Akuter Myokardinfarkt, nicht näher bezeichnet\")]\"\n4ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026#I21.9\"\n4ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n4ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n4ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Code \"I21.9\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Analysing https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0 for validation purposes\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Parameters: disp-lang=de, generate-narrative, default-to-latest\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Version Rules: default:http://snomed.info/sct#http://snomed.info/sct/11000274103/version/20261115, default:http://hl7.org/fhir/encounter-status#4.0.1, default:http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes#3.0.0, default:urn:iso:std:iso:11073:10101#2024-12-05\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[0]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[1]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2025\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[2]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2024\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[3]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2023\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[4]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2022\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[5]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n1ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2021\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[6]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2020\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[7]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2019\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[8]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2018\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[9]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2017\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[10]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2016\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[11]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2015\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[12]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2014\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[13]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2013\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[14]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2012\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[15]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2011\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[16]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2010\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Prepare include[17]: \"(http://fhir.de/CodeSystem/bfarm/icd-10-gm)\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2009\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026#I21.9 (\"Akuter Myokardinfarkt, nicht näher bezeichnet\")]\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026#I21.9\"\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n2ms https://www.medizininformatik-initiative.de/fhir/core/modul-diagnose/ValueSet/mii-vs-diagnose-icd10gm|2027.0.0: Code \"I21.9\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome"
 }
@@ -7688,8 +7688,8 @@ e: {
     }]
   }],
   "expansion" : {
-    "identifier" : "urn:uuid:d9d9e381-7757-4887-a534-348abe2d57de",
-    "timestamp" : "2026-12-16T15:30:32.559Z",
+    "identifier" : "urn:uuid:96183527-cffb-4f5b-b342-f82731975f39",
+    "timestamp" : "2026-12-18T09:42:06.602Z",
     "offset" : 0,
     "parameter" : [{
       "name" : "displayLanguage",
@@ -13716,7 +13716,7 @@ e: {
   "error" : ""
 }
 -------------------------------------------------------------------------------------
-{"hierarchical" : false, "language": "de", "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd", "version": "2027.0.0-ballot", "parameters" : {
+{"hierarchical" : false, "language": "de", "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd", "version": "2027.0.0", "parameters" : {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
@@ -13769,7 +13769,7 @@ e: {
   "resourceType" : "ValueSet",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Klappenvitium_ICD",
   "title" : "MII VS Kardio Klappenvitium [ICD 10 GM]",
   "status" : "active",
@@ -13783,8 +13783,8 @@ e: {
     }]
   }],
   "expansion" : {
-    "identifier" : "urn:uuid:256c5de3-342f-452f-80bc-09200c1668c8",
-    "timestamp" : "2026-12-16T18:25:37.156Z",
+    "identifier" : "urn:uuid:f046b555-9b4f-4534-b72a-4fc0399052a9",
+    "timestamp" : "2026-12-18T09:42:31.935Z",
     "total" : 44,
     "offset" : 0,
     "parameter" : [{
@@ -14032,7 +14032,7 @@ e: {
   "error" : ""
 }
 -------------------------------------------------------------------------------------
-{"hierarchical" : true, "language": "de", "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd", "version": "2027.0.0-ballot", "parameters" : {
+{"hierarchical" : true, "language": "de", "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd", "version": "2027.0.0", "parameters" : {
   "resourceType" : "Parameters",
   "parameter" : [{
     "name" : "system-version",
@@ -14089,7 +14089,7 @@ e: {
   "resourceType" : "ValueSet",
   "language" : "de",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/ValueSet/mii-vs-kardio-klappenvitium-icd",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_VS_Kardio_Klappenvitium_ICD",
   "title" : "MII VS Kardio Klappenvitium [ICD 10 GM]",
   "status" : "active",
@@ -14103,8 +14103,8 @@ e: {
     }]
   }],
   "expansion" : {
-    "identifier" : "urn:uuid:038911ca-3d07-40ab-a43e-24a43a05de21",
-    "timestamp" : "2026-12-16T18:26:04.242Z",
+    "identifier" : "urn:uuid:3decc893-96d2-4ba2-819d-9ac0aa8b6511",
+    "timestamp" : "2026-12-18T09:42:54.702Z",
     "total" : 44,
     "offset" : 0,
     "parameter" : [{

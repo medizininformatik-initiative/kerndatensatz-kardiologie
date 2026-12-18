@@ -89,7 +89,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
 </table>
 
 == n/a ==
-WARNING: ImplementationGuide: The IG's repository has a script or program in sub-folders: scripts/seed-comparison-cache.sh. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+WARNING: ImplementationGuide: The IG's repository has 17 scripts or programs in sub-folders: scripts/build-local.sh, scripts/check-updates.mjs, scripts/convention-check.mjs, scripts/copy-localized-table-backgrounds.sh, scripts/fix-cloud-redirects.mjs, scripts/fix-ig-registry-entry.mjs, scripts/fix-publication-history-links.mjs, scripts/install-history-template.mjs, scripts/language-model-check.sh, scripts/merge-publication-webroot.mjs, .... The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
 ERROR: ImplementationGuide/mii-kerndatensatzmodul-kardiologie: This IG is for FHIR version 4.0.1, while the package 'hl7.fhir.uv.subscriptions-backport.r4#1.1.0' is for FHIR version 4.0.0
 WARNING: ImplementationGuide.id: The Implementation Guide Resource id should be de.medizininformatikinitiative.kerndatensatz.kardiologie
 ERROR: validate.html#/html/body/div/div/div/p/span/img at Line 161, column 4: The image source '../assets/images/deu.svg' cannot be resolved

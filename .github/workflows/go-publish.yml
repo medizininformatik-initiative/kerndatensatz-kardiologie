@@ -1,0 +1,1346 @@
+# =============================================================================
+# go-publish.yml — gated formal publication of a released module version
+#
+# Purpose:   Runs the HL7 IG Publisher `-go-publish` process for an immutable
+#            release tag: clean SUSHI + Publisher build, staging of the
+#            publication webroot, extensive validation, FHIR IG Registry
+#            handoff as a reviewable patch — and, ONLY when `publish: true`,
+#            a commit to `gh-pages` plus the GitHub Pages deployment.
+#            Adapted from medizininformatik-initiative/kerndatensatz-basis
+#            `.github/workflows/go-publish.yml` (main), parameterized for a
+#            module created from this template.
+#
+# Triggers:  workflow_dispatch ONLY. This workflow never runs automatically.
+#
+# Toggle:    none by design. Per the repo's pipeline-toggle convention this
+#            workflow is OFF by default through its manual trigger plus the
+#            `publish` input, whose default `false` performs a COMPLETE dry
+#            run (build + stage + validate, nothing written anywhere).
+#
+# Human-gated steps:
+#   1. Dispatching the workflow at all (a human decision per release).
+#   2. `publish: true` additionally requires approval of the `publication`
+#      environment and the repository variable PAGES_ACTIONS_ENABLED=true
+#      (set it only after Settings → Pages uses "GitHub Actions").
+#   3. The FHIR IG Registry change is exported as `ig-registry.patch` in the
+#      `publication-review` artifact for a HUMAN-submitted upstream PR — it is
+#      never pushed automatically.
+#
+# Terminology: the build prefers the MII terminology server (SU-TermServ)
+#   through a client-certificate nginx proxy when the repository secrets
+#   SU_TERMSERV_CLIENT_CERT / SU_TERMSERV_CLIENT_KEY /
+#   SU_TERMSERV_CLIENT_PASSWORD are configured, and otherwise falls back
+#   to the public HL7 server https://tx.fhir.org with a workflow notice (the
+#   build must not hard-fail without the certificate).
+#
+# ZTS packages: FHIR packages that exist only on the BfArM ZTS (e.g.
+#            kbv.all.terminology.allergyintolerance) are installed into the
+#            package cache by .github/actions/zts-packages before SUSHI runs,
+#            controlled by vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS and
+#            vars.ZTS_PACKAGES. A no-op without ZTS-only dependencies. See
+#            docs/workflows.md § FHIR packages from the BfArM ZTS (#55).
+#
+# Fixed versions: every action, tool, and support repository below is pinned
+#   (commit SHA / exact version + SHA-256). Deliberate deviation from the
+#   reference module — for example kerndatensatz-basis installs
+#   SUSHI and Jekyll unpinned, and whatever jar the IG Publisher's
+#   `latest` release redirect happens to serve,
+#   which resolves the current Publisher/SUSHI/Jekyll at run time — this
+#   repo's policy is reproducibility-first. The scheduled dependency check
+#   proposes bumps for the TOOLCHAIN pins in the env: block below (IG
+#   Publisher, SUSHI, Jekyll) and for the FHIR package dependencies; it does
+#   NOT watch the three support repositories checked out further down
+#   (HL7/fhir-ig-history-template, HL7/fhir-web-templates,
+#   kerndatensatz-meta). Re-resolve those by hand when preparing a release —
+#   the comment at each pin records when it was last resolved.
+#   Exception: FHIR/ig-registry is checked out at its moving
+#   default branch on purpose — the registry handoff patch must be generated
+#   against the LIVE registry data; it is publication input for a human PR,
+#   not a build dependency.
+#
+# Removed vs. the reference module: the one-time "import the existing
+#   publication history" machinery — for example kerndatensatz-basis carries a
+#   bootstrap for its own 2026.0.0 release, which is specific to that module.
+#   A fresh module publishes its FIRST
+#   version with `"first": true` in publication-request.json instead; this
+#   workflow seeds `publish-setup.json` for that case. Modules that migrate
+#   pre-existing published history can rebuild that import step from
+#   scripts/install-history-template.mjs + scripts/merge-publication-webroot.mjs
+#   (shipped and tested) plus the reference module's workflow as a model.
+#
+# Prerequisites: the `gh-pages` branch exists (the preview workflow creates it
+#   on the first push) and the CI preview advertised as `ci-build` in
+#   publication-request.json has been deployed.
+#
+# Placeholders to replace when creating a module: kardiologie,
+#   medizininformatik-initiative, kerndatensatz-kardiologie (see sushi-config.yaml for the full table).
+# =============================================================================
+name: Publish release with IG Publisher
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_ref:
+        description: "Immutable release tag to publish"
+        required: true
+        default: "v2027.0.0"
+        type: string
+      publication_date:
+        description: "Publication date (YYYY-MM-DD, must match sushi-config.yaml); blank uses the tagged commit date"
+        required: false
+        default: ""
+        type: string
+      publish:
+        description: "Commit gh-pages and deploy (false performs a complete dry run)"
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ inputs.publish && 'gh-pages-writes' || format('go-publish-dry-run-{0}', github.run_id) }}
+  queue: max
+
+env:
+  # The module's FHIR canonical (MII convention — for example,
+  # kerndatensatz-basis uses .../fhir/modul-base).
+  EXPECTED_CANONICAL: "https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio"
+  # The publication website: GitHub Pages under the creating org. Deliberately
+  # different from the canonical ("canonical-mismatch").
+  EXPECTED_PUBLICATION_BASE: "https://medizininformatik-initiative.github.io/kerndatensatz-kardiologie"
+  EXPECTED_PACKAGE_ID: "de.medizininformatikinitiative.kerndatensatz.kardiologie"
+  # Pinned toolchain (bumped by the scheduled dependency check, never floating).
+  # Must stay identical to ig-publisher.yml and module-release.yml —
+  # scripts/toolchain-pins.test.mjs fails the build if they drift apart.
+  PUBLISHER_VERSION: "3.0.11"
+  PUBLISHER_SHA256: "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b"
+  SUSHI_VERSION: "3.21.1"
+  JEKYLL_VERSION: "4.4.1"
+  JEKYLL_GEM_SHA256: "4c1144d857a5b2b80d45b8cf5138289579a9f8136aadfa6dd684b31fe2bc18c1"
+
+jobs:
+  authorize:
+    name: Authorize production publication
+    if: inputs.publish
+    runs-on: ubuntu-latest
+    environment: publication
+    steps:
+      - name: Confirm Pages Actions migration
+        env:
+          PAGES_ACTIONS_ENABLED: ${{ vars.PAGES_ACTIONS_ENABLED }}
+        run: |
+          set -euo pipefail
+          if [[ "${PAGES_ACTIONS_ENABLED}" != "true" ]]; then
+            echo "::error::Set the repository variable PAGES_ACTIONS_ENABLED=true only after Settings → Pages uses GitHub Actions."
+            exit 1
+          fi
+          echo "Production publication authorized."
+
+  prepare:
+    name: Build and stage publication
+    needs: authorize
+    if: ${{ always() && (needs.authorize.result == 'success' || needs.authorize.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      artifact_sha256: ${{ steps.candidate.outputs.artifact_sha256 }}
+      bootstrap: ${{ steps.release.outputs.bootstrap }}
+      canonical: ${{ steps.release.outputs.canonical }}
+      label: ${{ steps.release.outputs.label }}
+      publication_date: ${{ steps.release.outputs.publication_date }}
+      site_sha: ${{ steps.release.outputs.site_sha }}
+      version: ${{ steps.release.outputs.version }}
+
+    steps:
+      - name: Checkout publication automation
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: automation
+          persist-credentials: false
+
+      - name: Checkout tagged IG source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.release_ref }}
+          fetch-depth: 0
+          path: source
+          persist-credentials: false
+
+      - name: Checkout existing Pages tree
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: gh-pages
+          fetch-depth: 1
+          path: site
+          persist-credentials: false
+
+      - name: Checkout pinned history templates
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: HL7/fhir-ig-history-template
+          # master, resolved manually 2026-07-22 (NOT watched by the
+          # dependency check — see the Fixed-versions note in the header).
+          ref: 8a90b35a2d839cc463eaf3d1c04a02ea60abb998
+          path: publication/history
+          persist-credentials: false
+
+      - name: Checkout pinned web templates
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: HL7/fhir-web-templates
+          # main, resolved manually 2026-07-22 (NOT watched by the
+          # dependency check — see the Fixed-versions note in the header).
+          ref: 8991c4afe5cb8f1e439c4280863c3d0513430df1
+          path: publication/web-templates
+          persist-credentials: false
+
+      - name: Checkout current FHIR IG registry
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # Deliberately unpinned (default branch): the registry handoff patch
+          # must be generated against the LIVE registry — it is publication
+          # input for a human-submitted PR, not a build dependency.
+          repository: FHIR/ig-registry
+          path: publication/ig-registry
+          persist-credentials: false
+
+      - name: Checkout pinned terminology proxy configuration
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: medizininformatik-initiative/kerndatensatz-meta
+          # master, resolved manually 2026-07-22 (NOT watched by the
+          # dependency check — see the Fixed-versions note in the header).
+          ref: 1db2e534704d92e5ee0cde663ce3e7ccd8825fa7
+          path: publication/kerndatensatz-meta
+          persist-credentials: false
+
+      - name: Record publication support revisions
+        shell: bash
+        run: |
+          set -euo pipefail
+          history_sha="$(git -C publication/history rev-parse HEAD)"
+          web_templates_sha="$(git -C publication/web-templates rev-parse HEAD)"
+          registry_sha="$(git -C publication/ig-registry rev-parse HEAD)"
+          proxy_config_sha="$(git -C publication/kerndatensatz-meta rev-parse HEAD)"
+
+          {
+            echo "Publication dependencies used by this run"
+            echo
+            echo "FHIR IG history template (pinned): ${history_sha}"
+            echo "FHIR web templates (pinned): ${web_templates_sha}"
+            echo "FHIR IG registry (live): ${registry_sha}"
+            echo "Terminology proxy configuration (pinned): ${proxy_config_sha}"
+          } > "${RUNNER_TEMP}/publication-toolchain.txt"
+
+          {
+            echo "### Publication support repositories"
+            echo
+            printf -- '- FHIR IG history template (pinned): `%s`\n' "${history_sha}"
+            printf -- '- FHIR web templates (pinned): `%s`\n' "${web_templates_sha}"
+            printf -- '- FHIR IG registry (live): `%s`\n' "${registry_sha}"
+            printf -- '- Terminology proxy configuration (pinned): `%s`\n' "${proxy_config_sha}"
+          } >> "${GITHUB_STEP_SUMMARY}"
+
+      - name: Validate release input and publication request
+        id: release
+        shell: bash
+        env:
+          RELEASE_REF: ${{ inputs.release_ref }}
+          REQUESTED_DATE: ${{ inputs.publication_date }}
+        run: |
+          set -euo pipefail
+
+          git check-ref-format "refs/tags/${RELEASE_REF}" >/dev/null
+          tag_sha="$(git -C source rev-parse "refs/tags/${RELEASE_REF}^{commit}")"
+          source_sha="$(git -C source rev-parse HEAD)"
+          if [[ "${tag_sha}" != "${source_sha}" ]]; then
+            echo "::error::release_ref must identify an immutable tag, not a branch."
+            exit 1
+          fi
+
+          jq empty source/publication-request.json
+
+          # First formal publication (bootstrap) vs. follow-up release: the
+          # "first" flag in publication-request.json must match the state of
+          # the Pages webroot.
+          bootstrap=false
+          if [[ ! -e site/package-list.json ]]; then
+            bootstrap=true
+          fi
+          first="$(jq -r '.first // false' source/publication-request.json)"
+          if [[ "${bootstrap}" == "true" ]] && [[ "${first}" != "true" ]]; then
+            echo "::error::gh-pages has no package-list.json yet: the first formal publication must use \"first\": true in publication-request.json."
+            exit 1
+          fi
+          if [[ "${bootstrap}" == "false" ]] && [[ "${first}" != "false" ]]; then
+            echo "::error::package-list.json already exists on gh-pages: follow-up publications must use \"first\": false."
+            exit 1
+          fi
+
+          # Formal publication requires a pinned IG template. This is THIS
+          # template's fixed-versions policy, not an MII-wide rule: for example
+          # kerndatensatz-basis's own ig.ini reads
+          # `template = fhir2.base.template#current` (verified against `main` @
+          # f6c6878), which the check below would reject. Development, CI-build
+          # and floating references are all refused here. The label set mirrors
+          # M7 in scripts/convention-check.mjs (`FLOATING`) — deliberate defence
+          # in depth, so the two must be changed together.
+          if grep -Eq '^template[[:space:]]*=.*#(current|latest|dev|cibuild)[[:space:]]*$' source/ig.ini; then
+            echo "::error::Formal publication does not allow a development, CI-build, or floating IG template."
+            exit 1
+          fi
+          if grep -Eq '^template[[:space:]]*=[[:space:]]*TODO' source/ig.ini; then
+            echo "::error::ig.ini still contains the TODO template placeholder; wire the pinned IG template first."
+            exit 1
+          fi
+
+          version="$(jq -er '."version"' source/publication-request.json)"
+          package_id="$(jq -er '."package-id"' source/publication-request.json)"
+          publication_path="$(jq -er '.path' source/publication-request.json)"
+          ci_build="$(jq -er '."ci-build"' source/publication-request.json)"
+          label="${publication_path##*/}"
+          publication_base="${publication_path%/*}"
+          # Single source of truth for the canonical: sushi-config.yaml
+          # (deviation from the reference module — kerndatensatz-basis, for
+          # example, duplicates it in a root package.json).
+          canonical="$(sed -nE \
+            's/^canonical:[[:space:]]*"?([^"[:space:]]+)"?[[:space:]]*(#.*)?$/\1/p' \
+            source/sushi-config.yaml)"
+          publication_date="${REQUESTED_DATE}"
+          if [[ -z "${publication_date}" ]]; then
+            # Prefer the date sushi-config.yaml declares: the input contract says
+            # the publication date must match it, and the tagged commit date can
+            # lag behind it. The commit date stays the last resort.
+            publication_date="$(sed -nE \
+              's/^date:[[:space:]]*"?([0-9]{4}-[0-9]{2}-[0-9]{2})"?([[:space:]]*#.*)?$/\1/p' \
+              source/sushi-config.yaml)"
+          fi
+          if [[ -z "${publication_date}" ]]; then
+            publication_date="$(git -C source show -s --format=%cs HEAD)"
+          fi
+          ig_date="$(sed -nE \
+            's/^date:[[:space:]]*"?([0-9]{4}-[0-9]{2}-[0-9]{2})"?([[:space:]]*#.*)?$/\1/p' \
+            source/sushi-config.yaml)"
+
+          if [[ ! "${version}" =~ ^[0-9]+\.[0-9]+\.[0-9]+([-.][0-9A-Za-z.-]+)?$ ]]; then
+            echo "::error::Invalid publication version: ${version} (MII modules use CalVer YYYY.n.n)."
+            exit 1
+          fi
+          if [[ ! "${publication_date}" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            echo "::error::Invalid publication date: ${publication_date}"
+            exit 1
+          fi
+          if [[ ! "${ig_date}" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            echo "::error::sushi-config.yaml must contain one top-level ISO publication date."
+            exit 1
+          fi
+          if [[ "${ig_date}" != "${publication_date}" ]]; then
+            echo "::error::Publication date ${publication_date} does not match sushi-config.yaml date ${ig_date}."
+            exit 1
+          fi
+          if [[ -z "${label}" ]] || [[ "${publication_base}/${label}" != "${publication_path}" ]]; then
+            echo "::error::Invalid publication path: ${publication_path}"
+            exit 1
+          fi
+          if [[ "${package_id}" != "${EXPECTED_PACKAGE_ID}" ]]; then
+            echo "::error::Unexpected package id: ${package_id}"
+            exit 1
+          fi
+          if [[ "${canonical}" != "${EXPECTED_CANONICAL}" ]]; then
+            echo "::error::Unexpected canonical: ${canonical}"
+            exit 1
+          fi
+          if [[ "${publication_base}" != "${EXPECTED_PUBLICATION_BASE}" ]]; then
+            echo "::error::Unexpected publication base: ${publication_base}"
+            exit 1
+          fi
+          if [[ "${ci_build}" != "${publication_base}/branches/"*/ ]]; then
+            echo "::error::ci-build must point below ${publication_base}/branches/ and end with a slash: ${ci_build}"
+            exit 1
+          fi
+
+          if [[ "${bootstrap}" == "false" ]]; then
+            jq -e \
+              --arg canonical "${canonical}" \
+              --arg package_id "${package_id}" \
+              --arg publication_base "${publication_base}" \
+              '."canonical-mismatch" == true
+                and .website.url == $publication_base
+                and .website.server == "cloud"
+                and any(."layout-rules"[];
+                  .npm == $package_id
+                  and .canonical == $canonical
+                  and .destination == "/")' \
+              site/publish-setup.json >/dev/null || {
+              echo "::error::gh-pages publish-setup.json does not describe the Pages publication base and FHIR canonical."
+              exit 1
+            }
+            jq -e \
+              --arg canonical "${canonical}" \
+              --arg ci_build "${ci_build}" \
+              --arg package_id "${package_id}" \
+              --arg version "${version}" \
+              '.canonical == $canonical
+                and ."package-id" == $package_id
+                and any(.list[];
+                  .version == "current"
+                  and .status == "ci-build"
+                  and .path == $ci_build)
+                and all(.list[]; .version != $version)' \
+              site/package-list.json >/dev/null || {
+              echo "::error::Existing formal history is mismatched or already contains ${version}."
+              exit 1
+            }
+          fi
+
+          {
+            echo "bootstrap=${bootstrap}"
+            echo "canonical=${canonical}"
+            echo "ci_build=${ci_build}"
+            echo "label=${label}"
+            echo "publication_base=${publication_base}"
+            echo "publication_date=${publication_date}"
+            echo "publication_path=${publication_path}"
+            echo "site_sha=$(git -C site rev-parse HEAD)"
+            echo "version=${version}"
+          } >> "${GITHUB_OUTPUT}"
+
+          {
+            echo "### Publication input"
+            echo
+            echo "- Tag: \`${RELEASE_REF}\` (\`${source_sha}\`)"
+            echo "- Package: \`${package_id}#${version}\`"
+            echo "- Permanent path: ${publication_path}"
+            echo "- Date: ${publication_date}"
+            echo "- First formal publication (bootstrap): ${bootstrap}"
+          } >> "${GITHUB_STEP_SUMMARY}"
+
+      - name: Set up Java
+        uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5.7.0
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: "22"
+
+      - name: Test publication automation
+        shell: bash
+        # EXPLICIT LIST, not a glob. scripts/ holds every executable helper in
+        # the repository, so `scripts/*.test.mjs` would also pull in the
+        # convention checker and the dependency checker — neither of which has
+        # anything to do with publication, and both of which gate PRs already
+        # in convention-check.yml. A glob here is how the scaffold contract
+        # test ended up aborting this workflow once before. Add a line when you
+        # add a publication script; do not widen this back into a glob.
+        run: |
+          node --test \
+            automation/scripts/copy-localized-table-backgrounds.test.mjs \
+            automation/scripts/fix-cloud-redirects.test.mjs \
+            automation/scripts/fix-ig-registry-entry.test.mjs \
+            automation/scripts/fix-publication-history-links.test.mjs \
+            automation/scripts/install-history-template.test.mjs \
+            automation/scripts/merge-publication-webroot.test.mjs \
+            automation/scripts/verify-preview-preservation.test.mjs
+
+      - name: Snapshot existing preview deployments
+        shell: bash
+        run: |
+          set -euo pipefail
+          node automation/scripts/verify-preview-preservation.mjs \
+            snapshot \
+            "${GITHUB_WORKSPACE}/site" \
+            "${RUNNER_TEMP}/preview-preservation.json"
+
+      - name: Install pinned build tools
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y graphviz libxml2-utils unzip
+
+          # Jekyll, pinned + checksum-verified (deviation from the reference
+          # module — kerndatensatz-basis, for example,
+          # installs the latest at run time).
+          gem fetch jekyll --version "${JEKYLL_VERSION}"
+          echo "${JEKYLL_GEM_SHA256}  jekyll-${JEKYLL_VERSION}.gem" | sha256sum --check
+          sudo gem install --no-document "jekyll-${JEKYLL_VERSION}.gem"
+
+          # SUSHI, pinned — no @latest (deviation from the reference module;
+          # kerndatensatz-basis, for example, installs SUSHI unpinned).
+          npm install --global "fsh-sushi@${SUSHI_VERSION}"
+
+          # IG Publisher, pinned + checksum-verified (deviation from the
+          # reference module — kerndatensatz-basis, for example,
+          # no releases/latest).
+          publisher_url="https://github.com/HL7/fhir-ig-publisher/releases/download/${PUBLISHER_VERSION}/publisher.jar"
+          curl --fail --location --silent --show-error \
+            "${publisher_url}" \
+            --output "${RUNNER_TEMP}/publisher.jar"
+          echo "${PUBLISHER_SHA256}  ${RUNNER_TEMP}/publisher.jar" | sha256sum --check
+
+          sushi_version="$(sushi --version)"
+          jekyll_version="$(jekyll --version)"
+
+          {
+            echo
+            echo "Build tools (pinned)"
+            echo
+            echo "FHIR IG Publisher: ${PUBLISHER_VERSION}"
+            echo "FHIR IG Publisher URL: ${publisher_url}"
+            echo "FHIR IG Publisher SHA-256: ${PUBLISHER_SHA256}"
+            echo "SUSHI: ${sushi_version}"
+            echo "Jekyll: ${jekyll_version}"
+          } >> "${RUNNER_TEMP}/publication-toolchain.txt"
+
+          {
+            echo "### Pinned build tools"
+            echo
+            printf -- '- FHIR IG Publisher: `%s` (SHA-256 `%s`)\n' "${PUBLISHER_VERSION}" "${PUBLISHER_SHA256}"
+            printf -- '- SUSHI: `%s`\n' "${sushi_version}"
+            printf -- '- Jekyll: `%s`\n' "${jekyll_version}"
+          } >> "${GITHUB_STEP_SUMMARY}"
+
+      # FHIR packages that exist only on the BfArM ZTS (e.g.
+      # kbv.all.terminology.allergyintolerance) must be in the package cache
+      # before SUSHI and the IG Publisher (incl. -go-publish) need them.
+      # No-op without ZTS-only dependencies.
+      # See docs/workflows.md § FHIR packages from the BfArM ZTS (#55).
+      - name: Install ZTS-only FHIR packages
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c # mii-kds-module-template dev @ 2026-11-13 (#56)
+        with:
+          accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+          packages: ${{ vars.ZTS_PACKAGES }}
+          sushi-config: source/sushi-config.yaml
+
+      - name: Pre-install FHIR packages the IG Publisher 3.x refuses as published
+        # de.ihe-d.terminology#3.0.1 (a dependency of kerndatensatz medikation
+        # and dokument) ships a packed .git directory, so package/other/HEAD and
+        # package/other/v3.0 appear more than once. IG Publisher 3.0.x refuses
+        # such a tarball ("Refusing to load the package ... it has more than one
+        # file named package/other/HEAD"), which stops every module that depends
+        # on it, also transitively. The cleaned copy in the MII fhir-package-store
+        # (cache-store branch) is placed into the package cache, where the
+        # publisher loads it without the tarball check. The list is the variable
+        # FHIR_PACKAGES_PREINSTALL (name#version, space-separated). Each entry and
+        # its exit condition are recorded in docs/adr/0010; drop an entry once
+        # its upstream fix is in use.
+        shell: bash
+        env:
+          PACKAGES: ${{ vars.FHIR_PACKAGES_PREINSTALL || 'de.ihe-d.terminology#3.0.1' }}
+          STORE: https://github.com/medizininformatik-initiative/fhir-package-store.git
+          STORE_REF: cache-store
+        run: |
+          set -euo pipefail
+          store="${RUNNER_TEMP}/fhir-package-store"
+          missing=()
+          for spec in ${PACKAGES}; do
+            if [[ ! "${spec}" =~ ^[A-Za-z0-9._-]+#[A-Za-z0-9._-]+$ ]]; then
+              echo "::error::FHIR_PACKAGES_PREINSTALL entry '${spec}' is not name#version."; exit 1
+            fi
+            [[ -f "${HOME}/.fhir/packages/${spec}/package/package.json" ]] || missing+=("${spec}")
+          done
+          if [[ ${#missing[@]} -eq 0 ]]; then exit 0; fi
+          patterns=()
+          for spec in "${missing[@]}"; do patterns+=("/packages/${spec}/"); done
+          git clone --quiet --depth 1 --filter=blob:none --sparse --branch "${STORE_REF}" "${STORE}" "${store}"
+          git -C "${store}" sparse-checkout set --no-cone "${patterns[@]}"
+          mkdir -p "${HOME}/.fhir/packages"
+          for spec in "${missing[@]}"; do
+            if [[ ! -f "${store}/packages/${spec}/package/package.json" ]]; then
+              echo "::error::${spec} is not in the fhir-package-store (${STORE_REF}); add it there or remove it from FHIR_PACKAGES_PREINSTALL."; exit 1
+            fi
+            cp -R "${store}/packages/${spec}" "${HOME}/.fhir/packages/${spec}"
+            echo "Pre-installed ${spec} from the fhir-package-store."
+          done
+
+      - name: Select terminology server
+        id: terminology
+        shell: bash
+        env:
+          SU_TERMSERV_CLIENT_CERT: ${{ secrets.SU_TERMSERV_CLIENT_CERT }}
+          SU_TERMSERV_CLIENT_KEY: ${{ secrets.SU_TERMSERV_CLIENT_KEY }}
+          SU_TERMSERV_CLIENT_PASSWORD: ${{ secrets.SU_TERMSERV_CLIENT_PASSWORD }}
+          SU_TERMSERV_HOST: ${{ vars.SU_TERMSERV_HOST || 'ontoserver.mii-termserv.de' }}
+        run: |
+          set -euo pipefail
+          # Prefer the MII terminology server (SU-TermServ) through the
+          # client-certificate nginx proxy; otherwise fall back to the public
+          # HL7 server. The build must not hard-fail without the certificate.
+          if [[ -n "${SU_TERMSERV_CLIENT_CERT}" ]] && [[ -n "${SU_TERMSERV_CLIENT_KEY}" ]] && [[ -n "${SU_TERMSERV_CLIENT_PASSWORD}" ]]; then
+            nginx_dir="${RUNNER_TEMP}/nginx"
+            mkdir -p "${nginx_dir}/certs"
+            cp \
+              publication/kerndatensatz-meta/.github/workflows/nginx.conf \
+              "${nginx_dir}/nginx.conf"
+            printf '%s' "${SU_TERMSERV_CLIENT_CERT}" | base64 --decode > "${nginx_dir}/certs/client-cert.pem"
+            printf '%s' "${SU_TERMSERV_CLIENT_KEY}" | base64 --decode > "${nginx_dir}/certs/client-key-encrypted.key"
+            openssl rsa \
+              -in "${nginx_dir}/certs/client-key-encrypted.key" \
+              -out "${nginx_dir}/certs/client-key.key" \
+              -passin env:SU_TERMSERV_CLIENT_PASSWORD
+            chmod 600 "${nginx_dir}/certs/"*
+            # Upstream host from vars.SU_TERMSERV_HOST (default production), so the org can
+            # switch every module, e.g. to ontoserver-staging.su-termserv.de (docs/adr/0009).
+            if [[ ! "${SU_TERMSERV_HOST}" =~ ^[A-Za-z0-9.-]+$ ]]; then
+              echo "::error::SU_TERMSERV_HOST '${SU_TERMSERV_HOST}' is not a host name."; exit 1
+            fi
+            sed -i "s#proxy_pass https://ontoserver.mii-termserv.de;#proxy_pass https://${SU_TERMSERV_HOST};#" "${nginx_dir}/nginx.conf"
+            grep -q "proxy_pass https://${SU_TERMSERV_HOST};" "${nginx_dir}/nginx.conf"
+
+            docker run --detach --name publication-nginx \
+              --volume "${nginx_dir}/nginx.conf:/etc/nginx/nginx.conf:ro" \
+              --volume "${nginx_dir}/certs:/etc/nginx/certs:ro" \
+              --publish 8090:80 \
+              nginx:1.30.4-alpine@sha256:97d490c12ba55b4946b01546d1c3ed324e8d41ab1c9fcb2a616aa470620e5b46
+
+            ready=false
+            for attempt in {1..10}; do
+              if curl --silent --fail --max-time 20 --output /dev/null http://127.0.0.1:8090/fhir/metadata; then
+                ready=true
+                break
+              fi
+              sleep 2
+            done
+            if [[ "${ready}" != "true" ]]; then
+              echo "::error::SU-TermServ is not reachable through the proxy (GET /fhir/metadata failed). Check the client certificate and the host, or switch the host with SU_TERMSERV_HOST (docs/adr/0009)."
+              docker logs publication-nginx
+              exit 1
+            fi
+            echo "tx_url=http://127.0.0.1:8090/fhir" >> "${GITHUB_OUTPUT}"
+            echo "Terminology: SU-TermServ via client-certificate proxy" >> "${GITHUB_STEP_SUMMARY}"
+          else
+            echo "::notice::SU-TermServ client-certificate secrets are not configured; falling back to the public HL7 terminology server https://tx.fhir.org. Some MII-specific value sets may not fully expand — review the QA report (QA note, not a failure)."
+            echo "tx_url=https://tx.fhir.org" >> "${GITHUB_OUTPUT}"
+            echo "Terminology: public HL7 fallback (https://tx.fhir.org)" >> "${GITHUB_STEP_SUMMARY}"
+          fi
+
+      - name: Seed the comparison cache (previous-version packages)
+        # No-op unless the module's sushi-config.yaml activates
+        # `version-comparison`. The go-publish checkout lives in source/;
+        # warn-not-fail like the build workflows.
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: bash source/scripts/seed-comparison-cache.sh
+
+      - name: Disable the version comparison when toggled off
+        if: ${{ vars.ENABLE_VERSION_COMPARISON == 'false' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Comment out any explicit versions, then set the publisher's NATIVE
+          # off-value: the ig-parameters registry documents that an ABSENT
+          # version-comparison defaults to {last} (the comparator still runs),
+          # while the value n/a means "don't do any comparison".
+          sed -i -E 's/^(  version-comparison(-master)?:)/  # (disabled by ENABLE_VERSION_COMPARISON) \1/' source/sushi-config.yaml
+          sed -i '/^parameters:/a\  version-comparison: n/a' source/sushi-config.yaml
+          echo "::notice::version comparison disabled via ENABLE_VERSION_COMPARISON (set to the publisher-native n/a)."
+
+      - name: Effective FHIR settings (module file + template trust and proxy)
+        # The module's .github/fhir-settings.json is a copy made when the module
+        # was created and is never updated. IG Publisher 3.0.5+ stops on the MII
+        # IG template unless it is listed under trustedTemplates, and 2.3.1+
+        # refuses the plain-HTTP local SU-TermServ proxy unless it is allowed.
+        # This step adds both when the module's file lacks them, keeps
+        # everything else the module set, never adds "all", and hands the
+        # result to the publisher. A module with an old settings file builds
+        # with any publisher from 2.3.1 on.
+        shell: bash
+        env:
+          MODULE_SETTINGS: ${{ github.workspace }}/source/.github/fhir-settings.json
+        run: |
+          set -euo pipefail
+          out="${RUNNER_TEMP}/fhir-settings.json"
+          base='{}'
+          if [ -s "${MODULE_SETTINGS}" ]; then base="$(cat "${MODULE_SETTINGS}")"; fi
+          jq -n --argjson base "${base}" '
+            $base
+            | .servers = ((.servers // []) as $s
+                | if any($s[]; .url == "http://127.0.0.1:8090/fhir") then $s
+                  else $s + [{"url": "http://127.0.0.1:8090/fhir", "type": "fhir",
+                              "authenticationType": "none", "allowHttp": true,
+                              "allowPrivateNetwork": true}] end)
+            | .trustedTemplates = ((.trustedTemplates // [])
+                + ["https://github.com/medizininformatik-initiative/ig-template-mii-kds", "#ig-template"]
+                | unique)
+          ' > "${out}"
+          echo "FHIR settings: $(jq -c '{servers: [.servers[].url], trustedTemplates}' "${out}")"
+
+      - name: Run clean release build
+        shell: bash
+        env:
+          TX_URL: ${{ steps.terminology.outputs.tx_url }}
+        run: |
+          set -euo pipefail
+          rm -rf source/fsh-generated source/output source/temp source/template
+          (
+            cd source
+            sushi .
+            # -fhir-settings: see .github/fhir-settings.json — allowlists the
+            # local SU-TermServ proxy against publisher 2.3.1+ SSRF hardening
+            # (basis idiom). It also trusts the MII IG template, which
+            # publisher 3.0.5+ requires (trustedTemplates). Path is workspace-absolute because this build runs
+            # inside the source/ checkout.
+            java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" \
+              -ig ig.ini \
+              -tx "${TX_URL}" \
+              -fhir-settings "${RUNNER_TEMP}/fhir-settings.json"
+          )
+
+          jq empty source/output/qa.json
+          test -s source/output/package.tgz
+
+          errors="$(jq -er '.errs' source/output/qa.json)"
+          warnings="$(jq -er '.warnings' source/output/qa.json)"
+          hints="$(jq -er '.hints' source/output/qa.json)"
+
+          {
+            echo "### Release build QA"
+            echo
+            echo "| Errors | Warnings | Hints |"
+            echo "| ---: | ---: | ---: |"
+            echo "| ${errors} | ${warnings} | ${hints} |"
+            echo
+            echo "QA counts are reported for review and are not required to be zero."
+            echo "Known expected messages are documented in \`input/ignoreWarnings.txt\`;"
+            echo "IG Publisher \`-go-publish\` performs its own comparison with the previous publication."
+          } >> "${GITHUB_STEP_SUMMARY}"
+
+          if [[ "${errors}" != "0" ]]; then
+            echo "::warning::Release QA contains ${errors} error(s). Review source/output/qa.html and input/ignoreWarnings.txt. The workflow does not require zero QA errors."
+          fi
+
+      - name: Restore localized table backgrounds in the release build
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash automation/scripts/copy-localized-table-backgrounds.sh \
+            source/output
+
+      - name: Seed the publication webroot for the first formal publication
+        if: steps.release.outputs.bootstrap == 'true'
+        shell: bash
+        env:
+          CANONICAL: ${{ steps.release.outputs.canonical }}
+          PUBLICATION_BASE: ${{ steps.release.outputs.publication_base }}
+          # The seed step runs under set -u and builds the RSS dates from this.
+          PUBLICATION_DATE: ${{ steps.release.outputs.publication_date }}
+        run: |
+          set -euo pipefail
+          # The very first -go-publish needs the webroot configuration that
+          # tells the Publisher this Pages site hosts the module under a
+          # mismatched canonical. Same shape as the reference module — for
+          # example kerndatensatz-basis
+          # publication/webroot/publish-setup.json.
+          jq -n \
+            --arg canonical "${CANONICAL}" \
+            --arg package_id "${EXPECTED_PACKAGE_ID}" \
+            --arg publication_base "${PUBLICATION_BASE}" \
+            '{
+              "canonical-mismatch": true,
+              "website": {
+                "style": "fhir.layout",
+                "url": $publication_base,
+                "server": "cloud",
+                "org": "Medical Informatics Initiative (MII)",
+                "clone-xml-json": false
+              },
+              "feeds": {
+                "package": "package-feed.xml",
+                "publication": "publication-feed.xml"
+              },
+              "layout-rules": [
+                {
+                  "npm": $package_id,
+                  "canonical": $canonical,
+                  "destination": "/"
+                }
+              ]
+            }' > site/publish-setup.json
+          touch site/.nojekyll
+
+          # package-feed.xml / publication-feed.xml — the two RSS feeds that the
+          # publish-setup.json written just above DECLARES under "feeds", but that
+          # nothing here creates. -go-publish reads the declaration, looks for the
+          # files and dies:
+          #   java.lang.Error: Attempt to copy .../site/package-feed.xml but it
+          #   doesn't exist   (PublicationProcess.updateFeed)
+          # The reference module keeps them as checked-in files under
+          # publication/webroot/; a generated module has no such folder, so they are
+          # seeded here in the same shape: an empty channel the Publisher fills.
+          # First publication only — afterwards the feeds live on in the webroot.
+          # LC_ALL=C: RFC-822 dates in RSS need English day and month abbreviations.
+          # Without it a localised runner writes "Do., 03 Sep. 2026" instead of
+          # "Wed, 02 Sep 2026". Caught by running this block on a German-locale machine,
+          # where the GNU -d form also silently fell through to the fallback and used
+          # today instead of the publication date.
+          feed_date="$(LC_ALL=C date -u -d "${PUBLICATION_DATE}" '+%a, %d %b %Y 00:00:00 GMT')"
+          seed_feed() {
+            local file="$1" title="$2" description="$3"
+            [[ -e "site/${file}" ]] && return 0
+            cat > "site/${file}" <<XML
+          <?xml version="1.0" encoding="UTF-8"?>
+          <rss xmlns:dc="http://purl.org/dc/elements/1.1/"
+               xmlns:content="http://purl.org/rss/1.0/modules/content/"
+               xmlns:fhir="http://hl7.org/fhir/feed"
+               xmlns:atom="http://www.w3.org/2005/Atom"
+               version="2.0">
+            <channel>
+              <title>${title}</title>
+              <description>${description}</description>
+              <link>${PUBLICATION_BASE}</link>
+              <generator>Medical Informatics Initiative (MII)</generator>
+              <lastBuildDate>${feed_date}</lastBuildDate>
+              <atom:link href="${PUBLICATION_BASE}/${file}"
+                         rel="self"
+                         type="application/rss+xml"/>
+              <pubDate>${feed_date}</pubDate>
+              <language>en</language>
+              <ttl>600</ttl>
+            </channel>
+          </rss>
+          XML
+            test -s "site/${file}"
+          }
+          seed_feed package-feed.xml \
+            "${EXPECTED_PACKAGE_ID} FHIR packages" \
+            "FHIR packages published by the Medical Informatics Initiative"
+          seed_feed publication-feed.xml \
+            "${EXPECTED_PACKAGE_ID} FHIR publications" \
+            "FHIR Implementation Guide releases published by the Medical Informatics Initiative"
+
+
+          # package-registry.json — REQUIRED by -go-publish, and not created by
+          # anything above. Without it the Publisher stops before doing any work:
+          #   "ERROR @ parameters: There is no package-registry.json file. Create
+          #    one by running the publisher -generate-package-registry {folder}"
+          # Only the FIRST publication hits this: every follow-up finds the file
+          # already in the webroot, which is why it stayed unnoticed. The command
+          # is the one the Publisher's own error message prescribes.
+          if [[ ! -e site/package-registry.json ]]; then
+            java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" \
+              -generate-package-registry "${GITHUB_WORKSPACE}/site"
+            test -s site/package-registry.json
+          fi
+
+          {
+            echo "### First-publication webroot seeded"
+            echo
+            echo "- Generated publish-setup.json for ${PUBLICATION_BASE}"
+            echo "- Generated package-registry.json (required by -go-publish)"
+            echo "- Generated package-feed.xml and publication-feed.xml (declared in publish-setup.json)"
+          } >> "${GITHUB_STEP_SUMMARY}"
+
+      - name: Prepare publication workspace
+        shell: bash
+        env:
+          BOOTSTRAP: ${{ steps.release.outputs.bootstrap }}
+        run: |
+          set -euo pipefail
+          mkdir -p publication/templates "${RUNNER_TEMP}/publication-zips"
+          find publication/web-templates \
+            -maxdepth 1 \
+            -type f \
+            -name '*template*' \
+            -exec cp '{}' publication/templates/ ';'
+          test -s publication/templates/header.template
+          test -s publication/templates/preamble.template
+          test -s publication/templates/postamble.template
+
+          test -s site/publish-setup.json
+          if [[ "${BOOTSTRAP}" != "true" ]]; then
+            test -s site/package-list.json
+            test -s site/package-registry.json
+            test -s site/history.css
+            test -s site/assets-hist/js/jquery.js
+            test -s site/dist-hist/js/bootstrap.min.js
+          fi
+
+      - name: Run Publisher -go-publish
+        shell: bash
+        env:
+          PUBLICATION_DATE: ${{ steps.release.outputs.publication_date }}
+          TX_URL: ${{ steps.terminology.outputs.tx_url }}
+        run: |
+          set -euo pipefail
+          # -fhir-settings: the build -go-publish runs internally
+          # (PublicationProcess.runBuild -> Publisher.main) keeps the settings
+          # path the outer call sets. It needs the trust entry for the MII IG
+          # template (publisher 3.0.5+) and the proxy allowlist for -tx (#62).
+          java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" -go-publish \
+            -fhir-settings "${RUNNER_TEMP}/fhir-settings.json" \
+            -source "${GITHUB_WORKSPACE}/source" \
+            -web "${GITHUB_WORKSPACE}/site" \
+            -history "${GITHUB_WORKSPACE}/publication/history" \
+            -registry "${GITHUB_WORKSPACE}/publication/ig-registry/fhir-ig-list.json" \
+            -temp "${RUNNER_TEMP}/publication-temp" \
+            -templates "${GITHUB_WORKSPACE}/publication/templates" \
+            -zips "${RUNNER_TEMP}/publication-zips" \
+            -date "${PUBLICATION_DATE}" \
+            -tx "${TX_URL}" \
+            2>&1 | tee "${RUNNER_TEMP}/go-publish.log"
+
+      - name: Correct and validate FHIR IG registry entry
+        shell: bash
+        env:
+          CANONICAL: ${{ steps.release.outputs.canonical }}
+          PUBLICATION_BASE: ${{ steps.release.outputs.publication_base }}
+        run: |
+          set -euo pipefail
+          # Package metadata comes from the built package (deviation from
+          # the reference module; kerndatensatz-basis, for example, keeps a
+          # duplicate root package.json).
+          tar -xOzf source/output/package.tgz package/package.json \
+            > "${RUNNER_TEMP}/built-package.json"
+          # Registry languages: English first (the IG's default rendering
+          # language, i18n-default-lang: en), German second.
+          node automation/scripts/fix-ig-registry-entry.mjs \
+            publication/ig-registry/fhir-ig-list.json \
+            source/publication-request.json \
+            "${RUNNER_TEMP}/built-package.json" \
+            "${CANONICAL}" \
+            "${PUBLICATION_BASE}/history.html" \
+            en \
+            de
+
+          {
+            echo "### FHIR IG Registry handoff"
+            echo
+            echo "- History: ${PUBLICATION_BASE}/history.html"
+            echo "- Languages: en, de"
+            echo "- Entry metadata and placeholders: validated"
+          } >> "${GITHUB_STEP_SUMMARY}"
+
+      - name: Restore and verify localized table backgrounds in the staged publication
+        shell: bash
+        env:
+          LABEL: ${{ steps.release.outputs.label }}
+        run: |
+          set -euo pipefail
+          for publication_directory in site "site/${LABEL}"; do
+            bash automation/scripts/copy-localized-table-backgrounds.sh \
+              "${publication_directory}"
+            bash automation/scripts/copy-localized-table-backgrounds.sh \
+              "${publication_directory}" \
+              --check
+          done
+
+      - name: Apply static-host redirect compatibility fix
+        shell: bash
+        run: |
+          set -euo pipefail
+          node automation/scripts/fix-cloud-redirects.mjs "${GITHUB_WORKSPACE}/site"
+
+      - name: Point publication history links to GitHub Pages
+        shell: bash
+        env:
+          CANONICAL: ${{ steps.release.outputs.canonical }}
+          PUBLICATION_BASE: ${{ steps.release.outputs.publication_base }}
+        run: |
+          set -euo pipefail
+          node automation/scripts/fix-publication-history-links.mjs \
+            "${GITHUB_WORKSPACE}/site" \
+            "${CANONICAL}" \
+            "${PUBLICATION_BASE}"
+
+      - name: Verify preview deployments were preserved
+        shell: bash
+        run: |
+          set -euo pipefail
+          node automation/scripts/verify-preview-preservation.mjs \
+            verify \
+            "${GITHUB_WORKSPACE}/site" \
+            "${RUNNER_TEMP}/preview-preservation.json"
+
+      - name: Validate staged publication
+        shell: bash
+        env:
+          CANONICAL: ${{ steps.release.outputs.canonical }}
+          CI_BUILD: ${{ steps.release.outputs.ci_build }}
+          LABEL: ${{ steps.release.outputs.label }}
+          PUBLICATION_BASE: ${{ steps.release.outputs.publication_base }}
+          PUBLICATION_PATH: ${{ steps.release.outputs.publication_path }}
+          PUBLISH: ${{ inputs.publish }}
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          set -euo pipefail
+          # If a check fails on the module's FIRST publication, compare the
+          # staged site with the publication/webroot seeds the reference module
+          # uses — for example those of kerndatensatz-basis
+          # and the release recipe before changing this workflow.
+
+          test -s site/index.html
+          test -s site/history.html
+          test -s site/history.css
+          test -s site/assets-hist/js/jquery.js
+          test -s site/dist-hist/js/bootstrap.min.js
+          test -s site/package-list.json
+          test -s site/package-registry.json
+          test -s site/package-feed.xml
+          test -s site/publication-feed.xml
+          test -s "site/${LABEL}/index.html"
+          test -s "site/${LABEL}/package.tgz"
+
+          jq -e \
+            --arg canonical "${CANONICAL}" \
+            --arg publication_base "${PUBLICATION_BASE}" \
+            '."canonical-mismatch" == true
+              and .website.url == $publication_base
+              and .website.server == "cloud"
+              and any(."layout-rules"[];
+                .canonical == $canonical
+                and .destination == "/")' \
+            site/publish-setup.json >/dev/null
+
+          jq -e \
+            --arg canonical "${CANONICAL}" \
+            --arg ci_build "${CI_BUILD}" \
+            --arg publication_path "${PUBLICATION_PATH}" \
+            --arg version "${VERSION}" \
+            '.canonical == $canonical
+              and any(.list[];
+                .version == "current"
+                and .status == "ci-build"
+                and .path == $ci_build)
+              and any(.list[];
+                .version == $version
+                and .path == $publication_path
+                and .current == true)' \
+            site/package-list.json >/dev/null
+          jq -e \
+            --arg canonical "${CANONICAL}" \
+            --arg ci_build "${CI_BUILD}" \
+            --arg package_id "${EXPECTED_PACKAGE_ID}" \
+            --arg publication_path "${PUBLICATION_PATH}" \
+            --arg version "${VERSION}" \
+            'any(.packages[];
+              ."package-id" == $package_id
+              and .canonical == $canonical
+              and ."ci-build" == $ci_build
+              and .latest.version == $version
+              and .latest.path == $publication_path
+              and .milestone.version == $version
+              and .milestone.path == $publication_path)' \
+            site/package-registry.json >/dev/null
+          xmllint --noout site/package-feed.xml site/publication-feed.xml
+          package_feed_link="$(xmllint --xpath \
+            'string(/*[local-name()="rss"]/*[local-name()="channel"]/*[local-name()="link" and namespace-uri()=""][1])' \
+            site/package-feed.xml)"
+          package_feed_self="$(xmllint --xpath \
+            'string(/*[local-name()="rss"]/*[local-name()="channel"]/*[local-name()="link" and namespace-uri()="http://www.w3.org/2005/Atom"]/@href)' \
+            site/package-feed.xml)"
+          publication_feed_link="$(xmllint --xpath \
+            'string(/*[local-name()="rss"]/*[local-name()="channel"]/*[local-name()="link" and namespace-uri()=""][1])' \
+            site/publication-feed.xml)"
+          publication_feed_self="$(xmllint --xpath \
+            'string(/*[local-name()="rss"]/*[local-name()="channel"]/*[local-name()="link" and namespace-uri()="http://www.w3.org/2005/Atom"]/@href)' \
+            site/publication-feed.xml)"
+          if [[ "${package_feed_link}" != "${PUBLICATION_BASE}" ]] ||
+            [[ "${package_feed_self}" != "${PUBLICATION_BASE}/package-feed.xml" ]] ||
+            [[ "${publication_feed_link}" != "${PUBLICATION_BASE}" ]] ||
+            [[ "${publication_feed_self}" != "${PUBLICATION_BASE}/publication-feed.xml" ]]; then
+            echo "::error::Generated feed website URLs do not match the Pages publication base."
+            exit 1
+          fi
+          grep -Fq "${PUBLICATION_PATH}/package.tgz" site/package-feed.xml
+          grep -Fq "${PUBLICATION_PATH}" site/publication-feed.xml
+          grep -Fq 'id="history-data"' site/history.html
+          grep -Fq 'var pageJSON =' site/history.html
+          grep -Fq "${VERSION}" site/history.html
+          grep -Fq "${PUBLICATION_BASE}/history.html" site/index.html
+          grep -Fq "${PUBLICATION_BASE}/history.html" "site/${LABEL}/index.html"
+
+          validate_package_manifest() {
+            local archive="$1"
+            local expected_version="$2"
+            local manifest
+            manifest="$(tar -xOzf "${archive}" package/package.json)"
+            jq -e \
+              --arg package_id "${EXPECTED_PACKAGE_ID}" \
+              --arg canonical "${CANONICAL}" \
+              --arg version "${expected_version}" \
+              '.name == $package_id
+                and .version == $version
+                and ((.canonical // $canonical) == $canonical)
+                and ((.notForPublication // false) == false)' \
+              <<< "${manifest}" >/dev/null || {
+              echo "::error::Invalid publishable package metadata in ${archive}."
+              jq '{name, version, canonical, notForPublication}' \
+                <<< "${manifest}"
+              exit 1
+            }
+          }
+          validate_package_manifest "site/${LABEL}/package.tgz" "${VERSION}"
+
+          ci_build_relative="${CI_BUILD#"${PUBLICATION_BASE}"/}"
+          if [[ "${PUBLISH}" == "true" ]] &&
+            [[ ! -s "site/${ci_build_relative}index.html" ]]; then
+            echo "::error::The advertised CI build is missing at ${ci_build_relative}. Let the branch preview workflow finish before production publication."
+            exit 1
+          fi
+
+          if find site -type l -print -quit | grep -q .; then
+            echo "::error::GitHub Pages artifacts must not contain symbolic links."
+            find site -type l -print
+            exit 1
+          fi
+          if find site -type f -name '*.php' -print -quit | grep -q .; then
+            echo "::error::Static publication still contains PHP files."
+            find site -type f -name '*.php' -print
+            exit 1
+          fi
+
+          bytes="$(du --bytes --summarize --exclude=.git site | cut -f1)"
+          supported_max_bytes="1000000000"
+          within_supported_limit=true
+          if (( bytes > supported_max_bytes )); then
+            within_supported_limit=false
+            message="Publication webroot is ${bytes} bytes, above GitHub Pages' 1 GB officially supported maximum (${supported_max_bytes} bytes)."
+            echo "::warning::${message} Publication will continue, but Pages does not guarantee deployments above 1 GB."
+          fi
+          {
+            echo "### Staged webroot"
+            echo
+            echo "- Size: ${bytes} bytes"
+            echo "- GitHub Pages supported maximum: ${supported_max_bytes} bytes"
+            echo "- Within supported maximum: ${within_supported_limit}"
+          } >> "${GITHUB_STEP_SUMMARY}"
+
+      - name: Stop terminology proxy
+        if: always()
+        shell: bash
+        run: |
+          docker rm --force publication-nginx >/dev/null 2>&1 || true
+
+      - name: Package exact publication candidate
+        id: candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          # deploy-pages expects one uncompressed tar named artifact.tar inside
+          # the Actions artifact. upload-artifact compresses it for transport.
+          tar \
+            --dereference \
+            --hard-dereference \
+            --exclude='.git' \
+            -cf "${RUNNER_TEMP}/artifact.tar" \
+            -C site \
+            .
+          artifact_sha256="$(sha256sum "${RUNNER_TEMP}/artifact.tar" | cut -d ' ' -f1)"
+          echo "${artifact_sha256}  artifact.tar" \
+            > "${RUNNER_TEMP}/artifact.tar.sha256"
+          echo "artifact_sha256=${artifact_sha256}" >> "${GITHUB_OUTPUT}"
+
+          if git -C publication/ig-registry diff --quiet -- fhir-ig-list.json; then
+            echo "::error::Publisher produced no FHIR IG Registry change for this release."
+            exit 1
+          fi
+          git -C publication/ig-registry diff --check -- fhir-ig-list.json
+          git -C publication/ig-registry diff -- fhir-ig-list.json \
+            > "${RUNNER_TEMP}/ig-registry.patch"
+          test -s "${RUNNER_TEMP}/ig-registry.patch"
+          git -C source diff \
+            > "${RUNNER_TEMP}/source-publication.patch"
+          cp "${RUNNER_TEMP}/go-publish.log" "${RUNNER_TEMP}/publication-process.log"
+
+      - name: Upload exact publication candidate
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Upload publication review material
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: publication-review
+          path: |
+            ${{ runner.temp }}/ig-registry.patch
+            ${{ runner.temp }}/source-publication.patch
+            ${{ runner.temp }}/publication-process.log
+            ${{ runner.temp }}/publication-toolchain.txt
+            ${{ runner.temp }}/artifact.tar.sha256
+            site/${{ steps.release.outputs.label }}/package.tgz
+            source/output/qa.html
+            source/output/qa.json
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    name: Commit publication and prepare Pages artifact
+    if: inputs.publish
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    outputs:
+      commit_sha: ${{ steps.commit.outputs.commit_sha }}
+
+    steps:
+      - name: Download publication candidate
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        with:
+          name: github-pages
+          path: candidate
+
+      - name: Verify publication candidate
+        shell: bash
+        env:
+          ARTIFACT_SHA256: ${{ needs.prepare.outputs.artifact_sha256 }}
+        run: |
+          set -euo pipefail
+          echo "${ARTIFACT_SHA256}  candidate/artifact.tar" | sha256sum --check
+
+      - name: Checkout current gh-pages branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: gh-pages
+          fetch-depth: 1
+          path: site
+
+      - name: Commit exact candidate to gh-pages
+        id: commit
+        shell: bash
+        env:
+          BASE_SHA: ${{ needs.prepare.outputs.site_sha }}
+          LABEL: ${{ needs.prepare.outputs.label }}
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: |
+          set -euo pipefail
+          current_sha="$(git -C site rev-parse HEAD)"
+          if [[ "${current_sha}" != "${BASE_SHA}" ]]; then
+            echo "::error::gh-pages changed after the publication candidate was built; rerun the workflow."
+            exit 1
+          fi
+
+          find site \
+            -mindepth 1 \
+            -maxdepth 1 \
+            ! -name '.git' \
+            -exec rm -rf '{}' +
+          tar -xf candidate/artifact.tar -C site
+
+          git -C site config user.name "github-actions[bot]"
+          git -C site config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C site add --all
+          if git -C site diff --cached --quiet; then
+            echo "::error::The publication candidate contains no gh-pages changes."
+            exit 1
+          fi
+          git -C site commit -m "publish: ${VERSION} (${LABEL})"
+
+          git -C site fetch origin gh-pages --depth=1
+          remote_sha="$(git -C site rev-parse origin/gh-pages)"
+          if [[ "${remote_sha}" != "${BASE_SHA}" ]]; then
+            echo "::error::gh-pages advanced before push; rerun the workflow."
+            exit 1
+          fi
+          git -C site push origin HEAD:gh-pages
+          echo "commit_sha=$(git -C site rev-parse HEAD)" >> "${GITHUB_OUTPUT}"
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+  deploy:
+    name: Deploy GitHub Pages
+    if: inputs.publish
+    needs:
+      - prepare
+      - publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+
+    steps:
+      # When Pages still serves the gh-pages BRANCH directly (legacy mode), the
+      # branch push in the publish job has already deployed the site, and
+      # actions/deploy-pages fails ("Pages not configured for Actions"). Detect
+      # the mode, request a fresh branch build in legacy mode, and run the
+      # Actions deployment only in workflow mode. The verification below runs
+      # in both modes.
+      - name: Detect Pages serving mode
+        id: pagesmode
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          bt="$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq .build_type)"
+          echo "build_type=${bt}" >> "${GITHUB_OUTPUT}"
+          if [[ "${bt}" == "legacy" ]]; then
+            echo "Pages serves the gh-pages branch directly; the branch push already deployed. Requested a fresh branch build." >> "${GITHUB_STEP_SUMMARY}"
+            gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null || true
+          fi
+
+      - name: Deploy exact Pages artifact
+        id: deployment
+        if: steps.pagesmode.outputs.build_type == 'workflow'
+        uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5.0.0
+
+      - name: Verify Pages publication
+        shell: bash
+        env:
+          CANONICAL: ${{ needs.prepare.outputs.canonical }}
+          LABEL: ${{ needs.prepare.outputs.label }}
+          PAGES_URL: ${{ steps.deployment.outputs.page_url || format('{0}/', env.EXPECTED_PUBLICATION_BASE) }}
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: |
+          set -euo pipefail
+          pages_base="${PAGES_URL%/}"
+          publication_base="${EXPECTED_PUBLICATION_BASE%/}"
+          publication_path="${publication_base}/${LABEL}"
+          if [[ "${pages_base}" != "${publication_base}" ]]; then
+            echo "::error::Pages deployed at ${pages_base}, expected ${publication_base}."
+            exit 1
+          fi
+          for attempt in {1..60}; do  # legacy branch builds need a generous window
+            if package_list="$(curl --fail --location --silent --show-error \
+              --max-time 30 "${publication_base}/package-list.json")" &&
+              jq -e \
+                --arg canonical "${CANONICAL}" \
+                --arg publication_path "${publication_path}" \
+                --arg version "${VERSION}" \
+                '.canonical == $canonical
+                  and any(.list[];
+                    .version == $version
+                    and .path == $publication_path
+                    and .current == true)' \
+                <<< "${package_list}" >/dev/null &&
+              history="$(curl --fail --location --silent --show-error \
+                --max-time 30 "${publication_base}/history.html")" &&
+              grep -Fq "${VERSION}" <<< "${history}" &&
+              curl --fail --location --silent --show-error \
+                --max-time 30 "${publication_path}/index.html" \
+                --output /dev/null &&
+              curl --fail --location --silent --show-error \
+                --max-time 30 "${publication_path}/package.tgz" \
+                --output /dev/null; then
+              {
+                echo "### Publication deployed"
+                echo
+                echo "- Publication root: ${publication_base}/"
+                echo "- Version: ${publication_path}/"
+                echo "- FHIR canonical: ${CANONICAL}"
+                echo "- gh-pages commit: \`${{ needs.publish.outputs.commit_sha }}\`"
+              } >> "${GITHUB_STEP_SUMMARY}"
+              exit 0
+            fi
+            sleep 10
+          done
+
+          echo "::error::Pages deployed, but the publication files were not available at ${publication_base}."
+          exit 1

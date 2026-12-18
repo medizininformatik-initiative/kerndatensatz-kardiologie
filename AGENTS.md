@@ -44,7 +44,7 @@ information-model/          # UML-Klassendiagramm (PlantUML-Quelle + SVG)
 input-cache/txcache/        # Terminologie-Cache des IG Publishers (wird committet, siehe unten)
 qc/custom.rules.yaml        # QC-Regeln (u. a. Namenskonventionen)
 scripts/                    # Hilfsskripte für die CI
-.github/workflows/          # CI: Validierung/Release (main.yml), IG-Build + Preview (ig-publisher.yml)
+.github/workflows/          # CI: IG-Build + Preview, Validierung, Release, Publikation, Template-Sync
 template/                   # IG-Template (git-ignored)
 output/, temp/              # Build-Artefakte (git-ignored)
 ```
@@ -81,8 +81,11 @@ sushi .
 
 | Workflow | Auslöser | Funktion |
 |----------|----------|----------|
-| `ig-publisher.yml` | Push auf jeden Branch außer `main`, `gh-pages`, `fsh-generated` | SUSHI + IG Publisher; Vorschau unter `https://medizininformatik-initiative.github.io/kerndatensatz-kardiologie/branches/<branch>/` |
-| `main.yml` | Push/PR auf `main`, Tags `v*`, Releases | FHIR-Validierung (.NET + Java, Workflows aus `kerndatensatz-meta`) und Release |
+| `ig-publisher.yml` | Push auf jeden Branch außer `gh-pages`, `fsh-generated` | SUSHI + IG Publisher; Vorschau unter `https://medizininformatik-initiative.github.io/kerndatensatz-kardiologie/branches/<branch>/` |
+| `validation.yml` | Push auf `main`, Pull Requests | FHIR-Validierung (.NET + Java, Workflows aus `mii-kds-module-template`) |
+| `module-release.yml` | Tags `v*`, Releases | Release-Build mit IG Publisher, Release-Entwurf auf GitHub |
+| `go-publish.yml` | nur manuell | Formale Publikation eines Release-Tags nach GitHub Pages (Standard: Probelauf) |
+| `sync-scripts.yml` | montags, manuell, Pull Requests | Hält `scripts/`, `.github/dependabot.yml` und `.devcontainer/` auf dem Stand des Modul-Templates |
 
 Terminologieserver im IG-Build: bevorzugt SU-TermServ (über Client-Zertifikat aus den Repo-Secrets), sonst Fallback auf `https://tx.fhir.org` (dann ggf. unvollständige Expansionen MII-spezifischer ValueSets – QA-Hinweis, kein Fehler).
 
@@ -249,7 +252,7 @@ Versionen werden bewusst fest gepinnt (keine `.x`-Wildcards), um reproduzierbare
 - Zeilenenden (CRLF/LF) werden von git behandelt
 
 ### Branches
-- `main`: stabiler Stand, Validierung + Release über `main.yml`
+- `main`: stabiler Stand, Validierung über `validation.yml`, Release über `module-release.yml` und `go-publish.yml`
 - Feature-Branches (`feature/...`) und `ci/gh-pages-preview`: Entwicklung, IG-Preview über `ig-publisher.yml`
 - `gh-pages`: wird von der CI befüllt, nicht manuell bearbeiten
 

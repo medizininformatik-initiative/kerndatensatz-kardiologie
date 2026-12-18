@@ -43,7 +43,7 @@ Description: "Profil zur Erfassung der Art und des Datums des ersten atheroskler
 * component.code.coding.system = $sct
 
 * component[erkrankung] ^comment = "Welches Ereignis war das erste atherosklerotische Ereignis?"
-* component[erkrankung].code = $sct#439401001 // Diagnosis (observable entity)
+* component[erkrankung].code = $sct#439401001 // "Diagnose"
 * component[erkrankung].value[x] only CodeableConcept
 * component[erkrankung].valueCodeableConcept from MII_VS_Kardio_Atherosklerotisches_Ereignis_SNOMEDCT (required)
 

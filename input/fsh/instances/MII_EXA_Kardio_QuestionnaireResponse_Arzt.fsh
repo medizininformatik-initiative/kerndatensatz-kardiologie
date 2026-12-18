@@ -194,7 +194,7 @@ Usage: #example
 * item[2].item[6].item[0].answer[0].item[0].answer[0].item[0].linkId = "o_10b"
 * item[2].item[6].item[0].answer[0].item[0].answer[0].item[0].text = "Wann wurde diese Erkrankung diagnostiziert?"
 * item[2].item[6].item[0].answer[0].item[0].answer[0].item[0].answer[0].valueDate = "2025-12-02"
-* item[2].item[6].item[0].answer[0].item[0].answer[1].valueCoding = $sct-with-version#307409006 "Ischemic finger"
+* item[2].item[6].item[0].answer[0].item[0].answer[1].valueCoding = $sct-with-version#307409006 "Ischämischer Finger"
 * item[2].item[6].item[0].answer[0].item[0].answer[1].item[0].linkId = "o_10b"
 * item[2].item[6].item[0].answer[0].item[0].answer[1].item[0].text = "Wann wurde diese Erkrankung diagnostiziert?"
 * item[2].item[6].item[0].answer[0].item[0].answer[1].item[0].answer[0].valueDate = "2025-06-17"

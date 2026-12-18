@@ -9,7 +9,7 @@ Usage: #example
 * extension[Dokumentationsdatum].url = "http://fhir.de/StructureDefinition/ProzedurDokumentationsdatum"
 * extension[Dokumentationsdatum].valueDateTime = "2025-05-16T16:23:12+02:00"
 * extension[durchfuehrungsabsicht].url = "https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht"
-* extension[durchfuehrungsabsicht].valueCoding = $sct#262202000 "Therapeutic"
+* extension[durchfuehrungsabsicht].valueCoding = $sct-with-version#262202000 "Therapeutic"
 * status = #completed
 * category.coding[sct] = $sct-with-version#387713003 "Chirurgische Prozedur"
 * code.coding[sct] = $sct-with-version#395218007 "Implantation eines internen Herzdefibrillators"

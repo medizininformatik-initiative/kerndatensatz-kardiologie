@@ -18,7 +18,7 @@ Usage: #example
 * category[vs-cat].coding = $observation-category-with-version#imaging "Imaging"
 
 * code.coding[sct] = $sct-with-version#250908004 "Linksventrikuläre Ejektionsfraktion"
-* code.coding[loinc] = $loinc-with-version#10230-1 "Left ventricular ejection fraction"
+* code.coding[loinc] = $loinc-with-version#10230-1 "Left ventricular Ejection fraction"
 * code.text = "Linksventrikuläre Ejektionsfraktion"
 
 * subject = Reference(Beispielpatient)

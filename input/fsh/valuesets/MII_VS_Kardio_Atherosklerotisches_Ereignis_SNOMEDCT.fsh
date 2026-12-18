@@ -24,12 +24,12 @@ Description: "ValueSet for Relevant Codes for Atherosclerotic Events"
 
 * include codes from system MII_CS_Kardio_Atherosklerotisches_Ereignis
 
-* codes from system $sct where concept is-a #53741008 // Coronary arteriosclerosis (disorder)
-* codes from system $sct where concept is-a #88032003 // Amaurosis fugax (disorder)
-* codes from system $sct where concept is-a #422504002 // Ischemic stroke (disorder)
-* codes from system $sct where concept is-a #232035005 // Retinal artery occlusion (disorder)
-* codes from system $sct where concept is-a #399957001 // Peripheral arterial occlusive disease (disorder)
-* codes from system $sct where concept is-a #233985008 // Abdominal aortic aneurysm (disorder)
-* codes from system $sct where concept is-a #266257000 // Transient ischemic attack (disorder)
+* codes from system $sct-with-version where concept is-a #53741008 // Coronary arteriosclerosis (disorder)
+* codes from system $sct-with-version where concept is-a #88032003 // Amaurosis fugax (disorder)
+* codes from system $sct-with-version where concept is-a #422504002 // Ischemic stroke (disorder)
+* codes from system $sct-with-version where concept is-a #232035005 // Retinal artery occlusion (disorder)
+* codes from system $sct-with-version where concept is-a #399957001 // Peripheral arterial occlusive disease (disorder)
+* codes from system $sct-with-version where concept is-a #233985008 // Abdominal aortic aneurysm (disorder)
+* codes from system $sct-with-version where concept is-a #266257000 // Transient ischemic attack (disorder)
 // Achtung, beim Folgenden handelt es sich um eine Prozedur, keine Diagnose
-* codes from system $sct where concept is-a #1287902001 // Operation on carotid artery (procedure)
+* codes from system $sct-with-version where concept is-a #1287902001 // Operation on carotid artery (procedure)

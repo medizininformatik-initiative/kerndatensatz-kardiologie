@@ -11,5 +11,5 @@ Description: "SNOMED CT Codes für den Grad Klappenerkrankungen"
 * ^experimental = false
 * ^date = "2025-09-18"
 
-* include codes from system $sct where concept descendent-of #1157272001 //  Numeric grade on a scale of 1 to 4 (qualifier value)
-* include codes from system $sct where concept descendent-of #422892001 //  Numeric grade on a scale of 1 to 3 (qualifier value)
+* include codes from system $sct-with-version where concept descendent-of #1157272001 //  Numeric grade on a scale of 1 to 4 (qualifier value)
+* include codes from system $sct-with-version where concept descendent-of #422892001 //  Numeric grade on a scale of 1 to 3 (qualifier value)

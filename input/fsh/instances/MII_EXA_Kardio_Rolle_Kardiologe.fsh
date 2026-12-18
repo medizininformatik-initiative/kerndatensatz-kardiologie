@@ -7,4 +7,4 @@ Usage: #example
 * language = #de
 * organization.display = "Klinikum Musterstadt"
 * code = $sct-with-version#17561000 "Cardiologist"
-* specialty = $sct-with-version#394579002 "Cardiology"
+* specialty = $sct-with-version#394579002 "Kardiologie"

@@ -14,7 +14,7 @@ Description: "Beschreibung von Gewichtsveränderungen"
 * ^copyright = "This value set includes content from SNOMED CT, which is copyright © 2002+ International Health Terminology Standards Development Organisation (IHTSDO), and distributed by agreement between IHTSDO and HL7. Implementer use of SNOMED CT is not covered by this agreement."
 
 // Gewichtsveraenderung
-* $sct#11717701000119108 // Slow weight gain
-* $sct#161833006         // Abnormal weight gain
-* $sct#416528001         // Intentional weight loss
-* $sct#448765001         // Unintentional weight loss
+* $sct-with-version#11717701000119108 // Slow weight gain
+* $sct-with-version#161833006         // Abnormal weight gain
+* $sct-with-version#416528001         // Intentional weight loss
+* $sct-with-version#448765001         // Unintentional weight loss

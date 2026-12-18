@@ -11,7 +11,7 @@ Description: "Dieses Value Set bildet die Gerätetypen implantierter Kardioverte
 * ^experimental = false
 * ^date = "2025-09-05"
 
-* include codes from system $sct where concept is-a #72506001 // Implantable defibrillator, device (physical object)
-* include codes from system $sct where concept is-a #706004007 // Implantable cardiac pacemaker (physical object)
-* include codes from system $sct where concept descendent-of #360064003 // Ventricular assist device (physical object)
+* include codes from system $sct-with-version where concept is-a #72506001 // Implantable defibrillator, device (physical object)
+* include codes from system $sct-with-version where concept is-a #706004007 // Implantable cardiac pacemaker (physical object)
+* include codes from system $sct-with-version where concept descendent-of #360064003 // Ventricular assist device (physical object)
 * $data-absent-reason#asked-unknown // http://terminology.hl7.org/CodeSystem/data-absent-reason

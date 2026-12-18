@@ -11,4 +11,4 @@ Description: "SNOMED CT Codes für verschieden EKG-Prozeduren."
 * ^experimental = true
 * ^date = "2025-09-30"
 
-* include codes from system $sct where concept is-a #29303009 // Electrocardiographic procedure (procedure)
+* include codes from system $sct-with-version where concept is-a #29303009 // Electrocardiographic procedure (procedure)

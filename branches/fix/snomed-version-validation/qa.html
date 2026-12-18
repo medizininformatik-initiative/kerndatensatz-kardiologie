@@ -1,6 +1,6 @@
 <!DOCTYPE HTML>
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
-<!-- broken links = 1, errors = 1, warn = 4, info = 1-->
+<!-- broken links = 1, errors = 1, warn = 4, info = 2-->
 <head>
   <title>MII_IG_MODUL_KARDIO_DE : Validation Results</title>
   <link href="fhir.css" rel="stylesheet"/>
@@ -18,7 +18,7 @@
 </head>
 <body style="margin: 20px; background-color: #ffffff">
  <h1>Validation Results for MII_IG_MODUL_KARDIO_DE</h1>
- <p>Generated Fri Dec 18 11:43:15 UTC 2026, FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0 (canonical = <a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio</a> (<a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/history.html">history</a>)). See <a href="qa.min.html">Errors Only</a> &amp; <a href="qa-ipreview.html">IP</a></p>
+ <p>Generated Fri Dec 18 11:50:33 UTC 2026, FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.kardiologie#2027.0.0 (canonical = <a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio">https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio</a> (<a href="https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio/history.html">history</a>)). See <a href="qa.min.html">Errors Only</a> &amp; <a href="qa-ipreview.html">IP</a></p>
 <table class="grid"> <tr><td colspan=2><b>Quality Checks</b></td></tr>
  <tr><td>Publisher Version:</td><td><span>IG Publisher Version: v3.0.11</span></td></tr>
  <tr><td>Publication Code:</td><td>n/a<span style="color: maroon; font-weight: bold"> </span>. PackageId = de.medizininformatikinitiative.kerndatensatz.kardiologie, Canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio</td></tr>
@@ -223,7 +223,7 @@ hl7.fhir.r4.core#4.0.1:     <a href="http://hl7.org/fhir/R4/codesystem-guide-par
  <tr><td>IPA Comparison:</td><td> n/a</td></tr>
  <tr><td>IPS Comparison:</td><td> n/a</td></tr>
  <tr><td>Validation Flags:</td><td> On: autoLoad; Off: hintAboutNonMustSupport, anyExtensionsAllowed, checkAggregation, showReferenceMessages, noExperimentalContent, displayWarnings</td></tr>
- <tr><td>Summary:</td><td> errors = 1, warn = 4, info = 1, broken links = 1, pinned = 2168 (all).  <button data-fhir-action="qa-codes">Show Message Ids</button></td></tr>
+ <tr><td>Summary:</td><td> errors = 1, warn = 4, info = 2, broken links = 1, pinned = 2168 (all).  <button data-fhir-action="qa-codes">Show Message Ids</button></td></tr>
 </table>
  <table class="grid">
    <tr>
@@ -329,7 +329,7 @@ hl7.fhir.r4.core#4.0.1:     <a href="http://hl7.org/fhir/R4/codesystem-guide-par
      <td><a href="#_home_runner_work_kerndatensatz-kardiologie_kerndatensatz-kardiologie_fsh-generated_resources_Observation-mii-exa-kardio-score-nyha-ii"><b>/home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-score-nyha-ii</b></a></td><td><b>0</b></td><td><b>0</b></td><td><b>0</b></td>
    </tr>
    <tr style="background-color: #EFFFEF">
-     <td><a href="#_home_runner_work_kerndatensatz-kardiologie_kerndatensatz-kardiologie_fsh-generated_resources_PractitionerRole-mii-exa-kardio-rolle-kardiologe"><b>/home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/PractitionerRole-mii-exa-kardio-rolle-kardiologe</b></a></td><td><b>0</b></td><td><b>0</b></td><td><b>0</b></td>
+     <td><a href="#_home_runner_work_kerndatensatz-kardiologie_kerndatensatz-kardiologie_fsh-generated_resources_PractitionerRole-mii-exa-kardio-rolle-kardiologe"><b>/home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/PractitionerRole-mii-exa-kardio-rolle-kardiologe</b></a></td><td><b>0</b></td><td><b>0</b></td><td><b>1</b></td>
    </tr>
    <tr style="background-color: #EFFFEF">
      <td><a href="#_home_runner_work_kerndatensatz-kardiologie_kerndatensatz-kardiologie_fsh-generated_resources_Procedure-mii-exa-kardio-ekg-durchfuehrung"><b>/home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-ekg-durchfuehrung</b></a></td><td><b>0</b></td><td><b>0</b></td><td><b>0</b></td>
@@ -888,7 +888,10 @@ hl7.fhir.r4.core#4.0.1:     <a href="http://hl7.org/fhir/R4/codesystem-guide-par
 </div>
  <table class="grid">
    <tr>
-     <td>&check;</td>
+     <td><b>Path</b></td><td><b>Severity</b></td><td><b>Message</b></td><td><b>Validating</b></td>
+   </tr>
+   <tr style="background-color: #ffffe6">
+     <td><b>PractitionerRole.specialty[0] (l20/c6)</b></td><td><b>information</b></td><td><b>Reference to draft ValueSet http://hl7.org/fhir/ValueSet/c80-practice-codes|4.0.1</b> (from <a href="qa-txservers.html#http://127.0.0.1:8090/fhir">http://127.0.0.1:8090/fhir</a>, see <a href="qa-tx.html#l128">log</a>) <span class="code-value code-hidden" style="font-size: 8px; color: navy"></span></td><td><a href="http://hl7.org/fhir/R4/practitionerrole.html">PractitionerRole</a></td>
    </tr>
 </table>
 <hr/>
@@ -1314,7 +1317,7 @@ hl7.fhir.r4.core#4.0.1:     <a href="http://hl7.org/fhir/R4/codesystem-guide-par
      <td><b>Path</b></td><td><b>Severity</b></td><td><b>Message</b></td><td><b>Validating</b></td>
    </tr>
    <tr style="background-color: #ffebcc">
-     <td><b>ValueSet&#8203;.compose&#8203;.include[4]&#8203;.concept[0]&#8203;.version (l1&#8203;/c5946)</b></td><td><b>warning</b></td><td><b>The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version</b> (from <a href="qa-txservers.html#https://localhost/fhir">https://localhost/fhir</a> - see <a href="#vmi6" data-fhir-action="show" data-fhir-target="vmi6">the servers logic</a>) <span class="code-value code-hidden" style="font-size: 8px; color: navy">CODESYSTEM_VERSION_NEEDED</span><div id="vmi6" style="display:none"><br/><pre>0ms tx-op
+     <td><b>ValueSet&#8203;.compose&#8203;.include[4]&#8203;.concept[0]&#8203;.version (l1&#8203;/c5946)</b></td><td><b>warning</b></td><td><b>The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version</b> (from <a href="qa-txservers.html#https://localhost/fhir">https://localhost/fhir</a> - see <a href="#vmi7" data-fhir-action="show" data-fhir-target="vmi7">the servers logic</a>) <span class="code-value code-hidden" style="font-size: 8px; color: navy">CODESYSTEM_VERSION_NEEDED</span><div id="vmi7" style="display:none"><br/><pre>0ms tx-op
 1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate "[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I09.8 ("undefined")]"
 1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check "http://fhir.de/CodeSystem/bfarm/icd-10-gm#I09.8"
 1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026

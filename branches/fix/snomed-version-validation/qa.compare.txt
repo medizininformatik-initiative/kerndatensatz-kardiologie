@@ -1,7 +1,7 @@
 MII_IG_MODUL_KARDIO_DE : Validation Results
 =========================================
 
-err = 1, warn = 108, info = 2340, broken links = 1
+err = 1, warn = 108, info = 2341, broken links = 1
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.kardiologie#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-kardio)
  Build Errors : 2 / 2 / 0
@@ -35,7 +35,7 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-pci-nein : 0 / 0 / 3
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-raucherstatus : 0 / 4 / 5
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Observation-mii-exa-kardio-score-nyha-ii : 0 / 1 / 4
- /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/PractitionerRole-mii-exa-kardio-rolle-kardiologe : 0 / 0 / 2
+ /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/PractitionerRole-mii-exa-kardio-rolle-kardiologe : 0 / 0 / 3
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-ekg-durchfuehrung : 0 / 3 / 5
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Procedure-mii-exa-kardio-kardiale-deviceimplantation-icd : 0 / 3 / 5
  /home/runner/work/kerndatensatz-kardiologie/kerndatensatz-kardiologie/fsh-generated/resources/Questionnaire-mii-qst-kardio-acribis-study-followup : 0 / 21 / 48
@@ -261,6 +261,7 @@ INFORMATION: Observation/mii-exa-kardio-score-nyha-ii: Observation.code.coding[0
 
 == fsh-generated/resources/PractitionerRole-mii-exa-kardio-rolle-kardiologe.json ==
 INFORMATION: PractitionerRole/mii-exa-kardio-rolle-kardiologe: PractitionerRole.code[0].coding[0].display: There are no valid display names found for the code http://snomed.info/sct#17561000 for language(s) 'de'. The display is 'Cardiologist' which is a valid display for the default language
+INFORMATION: PractitionerRole/mii-exa-kardio-rolle-kardiologe: PractitionerRole.specialty[0]: Reference to draft ValueSet http://hl7.org/fhir/ValueSet/c80-practice-codes|4.0.1
 
 
 == fsh-generated/resources/Procedure-mii-exa-kardio-ekg-durchfuehrung.json ==

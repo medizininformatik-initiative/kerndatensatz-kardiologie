@@ -1,52 +1,47 @@
 {
-  "date" : "Fri, 18 Dec, 2026 11:46:58 +0000",
+  "date" : "Fri, 18 Dec, 2026 12:05:16 +0000",
   "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
   "files" : [{
     "name" : "/fsh-generated/resources/ImplementationGuide-mii-kerndatensatzmodul-kardiologie.json",
     "size" : 34827,
     "processes" : [{
       "activity" : "load",
-      "start" : 54,
-      "length" : 159
+      "start" : 39,
+      "length" : 98
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 12
+      "start" : 41,
+      "length" : 8
     },
     {
       "activity" : "generateNarratives",
-      "start" : 57,
-      "length" : 56
+      "start" : 41,
+      "length" : 34
     },
     {
       "activity" : "validate",
-      "start" : 111,
-      "length" : 7275
-    },
-    {
-      "activity" : "scanForUsageStats",
-      "start" : 126,
-      "length" : 1
+      "start" : 89,
+      "length" : 11496
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 92
+      "start" : 113,
+      "length" : 64
     },
     {
       "activity" : "generate2",
-      "start" : 137,
-      "length" : 158
+      "start" : 116,
+      "length" : 112
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 6
+      "start" : 154,
+      "length" : 3
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 214,
+      "start" : 171,
       "length" : 1
     }]
   },
@@ -55,87 +50,82 @@
     "size" : 1695,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 4
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 54,
+      "start" : 38,
       "length" : 5
     },
     {
       "activity" : "load-configure",
-      "start" : 57,
-      "length" : 3
+      "start" : 41,
+      "length" : 2
     },
     {
-      "activity" : "generateNarratives",
-      "start" : 57,
-      "length" : 7
-    },
-    {
-      "activity" : "validate",
-      "start" : 81,
-      "length" : 74
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 126,
+      "activity" : "checkR4R4B",
+      "start" : 41,
       "length" : 1
     },
     {
+      "activity" : "generateNarratives",
+      "start" : 41,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 62,
+      "length" : 34
+    },
+    {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 13
+      "start" : 113,
+      "length" : 12
     },
     {
       "activity" : "generate2",
-      "start" : 137,
-      "length" : 118
+      "start" : 116,
+      "length" : 72
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 154,
+      "length" : 1
     }]
   },
   {
     "name" : "fsh-generated/resources/CodeSystem-mii-cs-kardio-atherosklerotisches-ereignis.json",
     "size" : 1011,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
       "activity" : "load",
-      "start" : 54,
+      "start" : 38,
       "length" : 4
     },
     {
-      "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 57,
-      "length" : 3
+      "start" : 41,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 81,
-      "length" : 7
+      "start" : 62,
+      "length" : 5
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 107,
+      "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 10
+      "start" : 113,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 137,
-      "length" : 76
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 1
+      "start" : 117,
+      "length" : 51
     }]
   },
   {
@@ -143,72 +133,62 @@
     "size" : 1056,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 3
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 57,
+      "start" : 38,
       "length" : 2
     },
     {
+      "activity" : "generateNarratives",
+      "start" : 41,
+      "length" : 1
+    },
+    {
       "activity" : "validate",
-      "start" : 81,
-      "length" : 8
+      "start" : 62,
+      "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 8
+      "start" : 113,
+      "length" : 10
     },
     {
       "activity" : "generate2",
-      "start" : 137,
-      "length" : 61
+      "start" : 117,
+      "length" : 40
     }]
   },
   {
     "name" : "fsh-generated/resources/CodeSystem-mii-cs-kardio-modifizierte-rankin-skala.json",
     "size" : 2595,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
       "activity" : "load",
-      "start" : 54,
-      "length" : 4
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 57,
-      "length" : 3
+      "start" : 41,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 81,
-      "length" : 13
+      "start" : 62,
+      "length" : 8
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 11
+      "start" : 113,
+      "length" : 10
     },
     {
       "activity" : "generate2",
-      "start" : 137,
-      "length" : 65
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 1
+      "start" : 117,
+      "length" : 44
     }]
   },
   {
@@ -216,67 +196,67 @@
     "size" : 1579,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 3
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 1
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 57,
-      "length" : 4
+      "start" : 41,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 81,
-      "length" : 9
+      "start" : 62,
+      "length" : 7
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 8
+      "start" : 113,
+      "length" : 10
     },
     {
       "activity" : "generate2",
-      "start" : 137,
-      "length" : 59
+      "start" : 117,
+      "length" : 37
     }]
   },
   {
     "name" : "fsh-generated/resources/Condition-mii-exa-kardio-diagnose-myokardinfarkt.json",
     "size" : 2504,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
+      "activity" : "checkR4R4B",
+      "start" : 41,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 57,
-      "length" : 688
+      "start" : 41,
+      "length" : 511
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 63
+      "start" : 89,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 107,
+      "length" : 44
     },
     {
       "activity" : "generate1",
-      "start" : 133,
+      "start" : 113,
       "length" : 11
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 20
+      "start" : 117,
+      "length" : 12
     }]
   },
   {
@@ -284,33 +264,28 @@
     "size" : 2394,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 3
+      "start" : 41,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 8
+      "start" : 107,
+      "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 133,
+      "start" : 113,
       "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 11
+      "start" : 117,
+      "length" : 6
     }]
   },
   {
@@ -318,86 +293,76 @@
     "size" : 2913,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 58,
+      "start" : 41,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 14
+      "start" : 107,
+      "length" : 8
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 10
+      "start" : 113,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 11
+      "start" : 117,
+      "length" : 7
     }]
   },
   {
     "name" : "fsh-generated/resources/Device-mii-exa-kardio-device-icd.json",
     "size" : 601,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 13
+      "start" : 41,
+      "length" : 4
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 3
+      "start" : 107,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 7
+      "start" : 113,
+      "length" : 8
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 13
+      "start" : 117,
+      "length" : 9
     }]
   },
   {
     "name" : "fsh-generated/resources/Device-mii-exa-kardio-ekg-geraet-mortara.json",
     "size" : 874,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 5
-    },
-    {
-      "activity" : "validate",
-      "start" : 126,
+      "start" : 41,
       "length" : 4
     },
     {
+      "activity" : "validate",
+      "start" : 107,
+      "length" : 3
+    },
+    {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 7
+      "start" : 113,
+      "length" : 8
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 9
+      "start" : 117,
+      "length" : 6
     }]
   },
   {
@@ -405,62 +370,57 @@
     "size" : 1109,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 41,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 2
+      "start" : 41,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 6
+      "start" : 107,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 8
+      "start" : 114,
+      "length" : 7
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 9
+      "start" : 117,
+      "length" : 6
     }]
   },
   {
     "name" : "fsh-generated/resources/Device-mii-exa-kardio-ekg-kanal-ii.json",
     "size" : 1111,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 2
+      "start" : 41,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 126,
+      "start" : 107,
       "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 7
+      "start" : 114,
+      "length" : 6
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 8
+      "start" : 117,
+      "length" : 6
     }]
   },
   {
@@ -468,61 +428,61 @@
     "size" : 1113,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
+      "length" : 1
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 41,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 2
+      "start" : 41,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 4
+      "start" : 107,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 8
+      "start" : 114,
+      "length" : 5
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 9
+      "start" : 117,
+      "length" : 5
     }]
   },
   {
     "name" : "fsh-generated/resources/DeviceDefinition-mii-exa-kardio-ekg-geraetedefinition-mortara.json",
     "size" : 1125,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 44
+      "start" : 41,
+      "length" : 38
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 3
+      "start" : 107,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 8
+      "start" : 114,
+      "length" : 6
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 20
+      "start" : 117,
+      "length" : 12
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
+      "start" : 154,
       "length" : 1
     }]
   },
@@ -531,28 +491,28 @@
     "size" : 648,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
+      "start" : 38,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 58,
+      "start" : 41,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 3
+      "start" : 107,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 7
+      "start" : 114,
+      "length" : 6
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 11
+      "start" : 117,
+      "length" : 6
     }]
   },
   {
@@ -560,62 +520,57 @@
     "size" : 1806,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 6
+      "start" : 41,
+      "length" : 4
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 6
+      "start" : 107,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 9
+      "start" : 114,
+      "length" : 7
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 17
+      "start" : 117,
+      "length" : 10
     }]
   },
   {
     "name" : "fsh-generated/resources/Observation-mii-exa-kardio-anzahl-kh-aufenthalte-wg-hf.json",
     "size" : 2360,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 58,
+      "start" : 41,
       "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 11
+      "start" : 107,
+      "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 10
+      "start" : 114,
+      "length" : 7
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 17
+      "start" : 117,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 135,
+      "length" : 1
     }]
   },
   {
@@ -623,57 +578,57 @@
     "size" : 2560,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 3
+      "start" : 38,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 41,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 2
+      "start" : 41,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 8
+      "start" : 107,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 9
+      "start" : 114,
+      "length" : 6
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 10
+      "start" : 117,
+      "length" : 7
     }]
   },
   {
     "name" : "fsh-generated/resources/Observation-mii-exa-kardio-atherosklerotisches-erstereignis.json",
     "size" : 2750,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
+      "activity" : "generateNarratives",
+      "start" : 41,
       "length" : 1
     },
     {
-      "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 2
-    },
-    {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 8
+      "start" : 107,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 9
+      "start" : 114,
+      "length" : 7
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 10
+      "start" : 117,
+      "length" : 6
     }]
   },
   {
@@ -681,62 +636,52 @@
     "size" : 2247,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 3
+      "start" : 41,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 8
+      "start" : 107,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 10
+      "start" : 114,
+      "length" : 6
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 12
+      "start" : 117,
+      "length" : 7
     }]
   },
   {
     "name" : "fsh-generated/resources/Observation-mii-exa-kardio-geraeteprogrammierung-vvi.json",
     "size" : 1092,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 58,
+      "start" : 41,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 5
+      "start" : 107,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 8
+      "start" : 114,
+      "length" : 6
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 9
+      "start" : 117,
+      "length" : 5
     }]
   },
   {
@@ -744,33 +689,28 @@
     "size" : 2528,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
-      "activity" : "load-configure",
-      "start" : 57,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 5
+      "start" : 41,
+      "length" : 4
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 6
+      "start" : 107,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 9
+      "start" : 114,
+      "length" : 7
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 11
+      "start" : 117,
+      "length" : 7
     }]
   },
   {
@@ -778,62 +718,57 @@
     "size" : 3096,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
+      "start" : 38,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 41,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 2
+      "start" : 41,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 6
+      "start" : 107,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 9
+      "start" : 114,
+      "length" : 8
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 10
+      "start" : 117,
+      "length" : 6
     }]
   },
   {
     "name" : "fsh-generated/resources/Observation-mii-exa-kardio-kein-device.json",
     "size" : 2503,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 2
+      "start" : 41,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 6
+      "start" : 107,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 9
+      "start" : 114,
+      "length" : 8
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 10
+      "start" : 117,
+      "length" : 6
     }]
   },
   {
@@ -841,33 +776,28 @@
     "size" : 4402,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 58,
-      "length" : 488
-    },
-    {
-      "activity" : "scanForUsageStats",
-      "start" : 126,
+      "start" : 38,
       "length" : 1
     },
     {
+      "activity" : "generateNarratives",
+      "start" : 41,
+      "length" : 310
+    },
+    {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 462
+      "start" : 107,
+      "length" : 427
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 11
+      "start" : 114,
+      "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 21
+      "start" : 117,
+      "length" : 12
     }]
   },
   {
@@ -875,38 +805,28 @@
     "size" : 3232,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
-    },
-    {
-      "activity" : "loadDepInfo",
-      "start" : 57,
-      "length" : 1
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 4
+      "start" : 42,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 126,
-      "length" : 11
+      "start" : 108,
+      "length" : 6
     },
     {
       "activity" : "generate1",
-      "start" : 133,
+      "start" : 114,
       "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 13
+      "start" : 117,
+      "length" : 8
     }]
   },
   {
@@ -914,28 +834,33 @@
     "size" : 2551,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 41,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 59,
+      "start" : 42,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 127,
-      "length" : 7
+      "start" : 108,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 133,
+      "start" : 114,
       "length" : 9
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 11
+      "start" : 117,
+      "length" : 5
     }]
   },
   {
@@ -943,62 +868,52 @@
     "size" : 4552,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
+      "start" : 38,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 4
+      "start" : 42,
+      "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 127,
-      "length" : 19
-    },
-    {
-      "activity" : "generate1",
-      "start" : 133,
+      "start" : 108,
       "length" : 11
     },
     {
+      "activity" : "generate1",
+      "start" : 114,
+      "length" : 9
+    },
+    {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 14
+      "start" : 117,
+      "length" : 8
     }]
   },
   {
     "name" : "fsh-generated/resources/Observation-mii-exa-kardio-score-nyha-ii.json",
     "size" : 3031,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 4
+      "start" : 42,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 127,
-      "length" : 8
+      "start" : 108,
+      "length" : 6
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 9
+      "start" : 114,
+      "length" : 8
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 12
+      "start" : 117,
+      "length" : 6
     }]
   },
   {
@@ -1006,23 +921,23 @@
     "size" : 698,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 127,
-      "length" : 560
+      "start" : 108,
+      "length" : 521
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 8
+      "start" : 114,
+      "length" : 6
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 10
+      "start" : 117,
+      "length" : 8
     }]
   },
   {
@@ -1030,115 +945,105 @@
     "size" : 2870,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
+      "start" : 38,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 5
+      "start" : 42,
+      "length" : 3
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 107,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 127,
-      "length" : 1634
+      "start" : 108,
+      "length" : 1436
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 9
+      "start" : 114,
+      "length" : 7
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 17
+      "start" : 117,
+      "length" : 9
     }]
   },
   {
     "name" : "fsh-generated/resources/Procedure-mii-exa-kardio-kardiale-deviceimplantation-icd.json",
     "size" : 3176,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 59,
+      "start" : 42,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 129,
-      "length" : 1570
+      "start" : 110,
+      "length" : 1445
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 10
+      "start" : 114,
+      "length" : 7
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 12
+      "start" : 117,
+      "length" : 6
     }]
   },
   {
     "name" : "fsh-generated/resources/Questionnaire-mii-qst-kardio-acribis-study-followup.json",
-    "size" : 81791,
+    "size" : 81820,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 7
+      "start" : 38,
+      "length" : 6
     },
     {
       "activity" : "load",
-      "start" : 55,
-      "length" : 47
+      "start" : 39,
+      "length" : 31
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 5
+      "start" : 41,
+      "length" : 4
     },
     {
       "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 551
+      "start" : 42,
+      "length" : 597
     },
     {
       "activity" : "validate",
-      "start" : 118,
-      "length" : 7364
+      "start" : 100,
+      "length" : 6805
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 66
+      "start" : 114,
+      "length" : 95
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 190
-    },
-    {
-      "activity" : "makeDependencies",
-      "start" : 165,
-      "length" : 1
+      "start" : 117,
+      "length" : 150
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 10
+      "start" : 154,
+      "length" : 39
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 214,
+      "start" : 171,
       "length" : 1
     }]
   },
@@ -1147,33 +1052,33 @@
     "size" : 27887,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 3
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 57,
+      "start" : 41,
       "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 14
+      "start" : 42,
+      "length" : 12
     },
     {
       "activity" : "validate",
-      "start" : 130,
-      "length" : 2061
+      "start" : 111,
+      "length" : 1867
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 32
+      "start" : 114,
+      "length" : 24
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 46
+      "start" : 117,
+      "length" : 24
     }]
   },
   {
@@ -1181,38 +1086,28 @@
     "size" : 16659,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 3
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 1
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 4
-    },
-    {
-      "activity" : "scanForUsageStats",
-      "start" : 126,
-      "length" : 1
+      "start" : 42,
+      "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 132,
-      "length" : 28
+      "start" : 113,
+      "length" : 16
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 23
+      "start" : 114,
+      "length" : 19
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 27
+      "start" : 117,
+      "length" : 14
     }]
   },
   {
@@ -1220,33 +1115,38 @@
     "size" : 24772,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 4
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
+      "start" : 38,
       "length" : 2
     },
     {
+      "activity" : "checkR4R4B",
+      "start" : 41,
+      "length" : 1
+    },
+    {
       "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 6
+      "start" : 42,
+      "length" : 4
     },
     {
       "activity" : "validate",
-      "start" : 132,
-      "length" : 42
+      "start" : 113,
+      "length" : 25
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 29
+      "start" : 114,
+      "length" : 19
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 35
+      "start" : 117,
+      "length" : 17
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 153,
+      "length" : 1
     }]
   },
   {
@@ -1254,33 +1154,33 @@
     "size" : 14572,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 3
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 57,
+      "start" : 41,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 59,
+      "start" : 42,
       "length" : 3
     },
     {
       "activity" : "validate",
-      "start" : 132,
-      "length" : 23
+      "start" : 113,
+      "length" : 15
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 21
+      "start" : 114,
+      "length" : 14
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 24
+      "start" : 117,
+      "length" : 11
     }]
   },
   {
@@ -1288,62 +1188,62 @@
     "size" : 5852,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 4
+      "start" : 38,
+      "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 54,
+      "start" : 39,
       "length" : 9
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 51
+      "start" : 39,
+      "length" : 39
     },
     {
-      "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 53
-    },
-    {
-      "activity" : "validate",
-      "start" : 81,
+      "activity" : "loadInfo",
+      "start" : 41,
       "length" : 1
     },
     {
+      "activity" : "generateNarratives",
+      "start" : 42,
+      "length" : 47
+    },
+    {
       "activity" : "validate",
-      "start" : 106,
-      "length" : 279
+      "start" : 85,
+      "length" : 283
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 126,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 87
+      "start" : 114,
+      "length" : 52
     },
     {
       "activity" : "generate2",
-      "start" : 138,
-      "length" : 1686
+      "start" : 117,
+      "length" : 1188
     },
     {
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 1032
+      "start" : 135,
+      "length" : 1333
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 13
+      "start" : 154,
+      "length" : 8
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 214,
+      "start" : 171,
       "length" : 1
     }]
   },
@@ -1352,57 +1252,57 @@
     "size" : 5890,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 5
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 8
+      "start" : 39,
+      "length" : 10
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 55
+      "start" : 39,
+      "length" : 40
     },
     {
       "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 38
+      "start" : 42,
+      "length" : 28
     },
     {
       "activity" : "validate",
-      "start" : 106,
-      "length" : 767
+      "start" : 86,
+      "length" : 701
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 126,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 133,
-      "length" : 90
+      "start" : 114,
+      "length" : 42
     },
     {
       "activity" : "generate2",
-      "start" : 140,
-      "length" : 6024
+      "start" : 118,
+      "length" : 5514
     },
     {
       "activity" : "generate2",
-      "start" : 161,
-      "length" : 177
+      "start" : 136,
+      "length" : 116
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 14
+      "start" : 154,
+      "length" : 10
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 214,
+      "start" : 171,
       "length" : 1
     }]
   },
@@ -1411,63 +1311,58 @@
     "size" : 3543,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 3
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 54,
+      "start" : 39,
       "length" : 4
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 44
+      "start" : 39,
+      "length" : 28
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 41,
+      "length" : 25
     },
     {
       "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 32
+      "start" : 42,
+      "length" : 17
     },
     {
       "activity" : "validate",
-      "start" : 107,
-      "length" : 161
+      "start" : 86,
+      "length" : 95
     },
     {
-      "activity" : "scanForUsageStats",
-      "start" : 126,
+      "activity" : "checkConformanceResources",
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 134,
-      "length" : 61
+      "start" : 114,
+      "length" : 26
     },
     {
       "activity" : "generate2",
-      "start" : 146,
-      "length" : 645
+      "start" : 124,
+      "length" : 383
     },
     {
       "activity" : "generate2",
-      "start" : 162,
-      "length" : 157
+      "start" : 136,
+      "length" : 88
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 6
-    },
-    {
-      "activity" : "scanProfilesForR5",
-      "start" : 214,
-      "length" : 1
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 214,
-      "length" : 1
+      "start" : 155,
+      "length" : 4
     }]
   },
   {
@@ -1475,67 +1370,67 @@
     "size" : 7070,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 4
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 5
+      "start" : 39,
+      "length" : 7
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 50
+      "start" : 39,
+      "length" : 45
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 41,
+      "length" : 1
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 57,
+      "start" : 41,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 48
+      "start" : 42,
+      "length" : 26
     },
     {
       "activity" : "validate",
-      "start" : 107,
-      "length" : 222
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 126,
-      "length" : 1
+      "start" : 87,
+      "length" : 141
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 126,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 134,
-      "length" : 84
+      "start" : 114,
+      "length" : 35
     },
     {
       "activity" : "generate2",
-      "start" : 147,
-      "length" : 761
+      "start" : 124,
+      "length" : 531
     },
     {
       "activity" : "generate2",
-      "start" : 162,
-      "length" : 134
+      "start" : 137,
+      "length" : 82
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 9
+      "start" : 155,
+      "length" : 5
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 214,
+      "start" : 171,
       "length" : 1
     }]
   },
@@ -1544,57 +1439,62 @@
     "size" : 8724,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 5
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 6
+      "start" : 39,
+      "length" : 9
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 111
+      "start" : 39,
+      "length" : 75
     },
     {
       "activity" : "generateNarratives",
-      "start" : 59,
-      "length" : 48
+      "start" : 42,
+      "length" : 45
     },
     {
       "activity" : "validate",
-      "start" : 107,
-      "length" : 808
+      "start" : 87,
+      "length" : 425
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 126,
+      "start" : 107,
       "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 134,
-      "length" : 176
+      "start" : 114,
+      "length" : 74
     },
     {
       "activity" : "generate2",
-      "start" : 147,
-      "length" : 1832
+      "start" : 125,
+      "length" : 1150
     },
     {
       "activity" : "generate2",
-      "start" : 162,
-      "length" : 341
+      "start" : 137,
+      "length" : 205
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 16
+      "start" : 155,
+      "length" : 11
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 171,
+      "length" : 1
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 214,
+      "start" : 171,
       "length" : 2
     }]
   },
@@ -1603,53 +1503,58 @@
     "size" : 3879,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 3
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 5
+      "start" : 39,
+      "length" : 11
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 33
+      "start" : 39,
+      "length" : 27
     },
     {
       "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 16
+      "start" : 42,
+      "length" : 17
     },
     {
       "activity" : "validate",
-      "start" : 108,
-      "length" : 139
+      "start" : 87,
+      "length" : 88
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 126,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 134,
-      "length" : 59
+      "start" : 114,
+      "length" : 26
     },
     {
       "activity" : "generate2",
-      "start" : 149,
-      "length" : 505
+      "start" : 126,
+      "length" : 388
     },
     {
       "activity" : "generate2",
-      "start" : 162,
-      "length" : 76
+      "start" : 137,
+      "length" : 46
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 6
+      "start" : 155,
+      "length" : 4
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 171,
+      "length" : 1
     }]
   },
   {
@@ -1657,67 +1562,57 @@
     "size" : 6900,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 3
+      "start" : 38,
+      "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 5
+      "start" : 39,
+      "length" : 9
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 71
-    },
-    {
-      "activity" : "load-configure",
-      "start" : 57,
-      "length" : 1
+      "start" : 39,
+      "length" : 54
     },
     {
       "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 35
+      "start" : 42,
+      "length" : 32
     },
     {
       "activity" : "validate",
-      "start" : 108,
-      "length" : 426
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 126,
-      "length" : 1
+      "start" : 87,
+      "length" : 264
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 126,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 134,
-      "length" : 117
+      "start" : 114,
+      "length" : 52
     },
     {
       "activity" : "generate2",
-      "start" : 150,
-      "length" : 816
+      "start" : 126,
+      "length" : 718
     },
     {
       "activity" : "generate2",
-      "start" : 162,
-      "length" : 188
+      "start" : 137,
+      "length" : 116
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 18
+      "start" : 155,
+      "length" : 8
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 214,
+      "start" : 171,
       "length" : 1
     }]
   },
@@ -1726,57 +1621,57 @@
     "size" : 2202,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 5
+      "start" : 39,
+      "length" : 6
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 27
+      "start" : 39,
+      "length" : 23
     },
     {
       "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 18
+      "start" : 43,
+      "length" : 17
     },
     {
       "activity" : "validate",
-      "start" : 109,
-      "length" : 125
+      "start" : 87,
+      "length" : 80
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 126,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 134,
-      "length" : 53
+      "start" : 114,
+      "length" : 30
     },
     {
       "activity" : "generate2",
-      "start" : 150,
-      "length" : 413
+      "start" : 127,
+      "length" : 329
     },
     {
       "activity" : "generate2",
-      "start" : 163,
-      "length" : 95
+      "start" : 137,
+      "length" : 54
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 7
+      "start" : 155,
+      "length" : 3
     },
     {
-      "activity" : "scanProfilesForR5",
-      "start" : 214,
+      "activity" : "scanExamplesForR5",
+      "start" : 171,
       "length" : 1
     }]
   },
@@ -1785,48 +1680,53 @@
     "size" : 1302,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 2
+      "start" : 39,
+      "length" : 3
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 28
+      "start" : 39,
+      "length" : 17
     },
     {
       "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 19
+      "start" : 43,
+      "length" : 12
     },
     {
       "activity" : "validate",
-      "start" : 109,
-      "length" : 98
+      "start" : 88,
+      "length" : 65
     },
     {
       "activity" : "generate1",
-      "start" : 134,
-      "length" : 40
+      "start" : 114,
+      "length" : 30
     },
     {
       "activity" : "generate2",
-      "start" : 151,
-      "length" : 264
+      "start" : 127,
+      "length" : 223
     },
     {
       "activity" : "generate2",
-      "start" : 163,
-      "length" : 77
+      "start" : 137,
+      "length" : 49
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 139,
+      "length" : 1
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 5
+      "start" : 155,
+      "length" : 3
     }]
   },
   {
@@ -1834,62 +1734,62 @@
     "size" : 5360,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 3
+      "start" : 38,
+      "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 5
+      "start" : 39,
+      "length" : 6
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 56
+      "start" : 39,
+      "length" : 23
     },
     {
       "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 40
+      "start" : 43,
+      "length" : 25
     },
     {
       "activity" : "validate",
-      "start" : 109,
-      "length" : 239
+      "start" : 88,
+      "length" : 109
     },
     {
-      "activity" : "validate",
-      "start" : 126,
+      "activity" : "checkConformanceResources",
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 126,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 134,
-      "length" : 68
+      "start" : 114,
+      "length" : 31
     },
     {
       "activity" : "generate2",
-      "start" : 151,
-      "length" : 500
+      "start" : 128,
+      "length" : 293
     },
     {
       "activity" : "generate2",
-      "start" : 163,
-      "length" : 104
+      "start" : 137,
+      "length" : 62
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 9
+      "start" : 155,
+      "length" : 5
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 214,
+      "start" : 171,
       "length" : 1
     }]
   },
@@ -1898,53 +1798,53 @@
     "size" : 2929,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
+      "start" : 38,
+      "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 4
+      "start" : 39,
+      "length" : 6
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 40
+      "start" : 39,
+      "length" : 19
     },
     {
       "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 25
+      "start" : 43,
+      "length" : 16
     },
     {
       "activity" : "validate",
-      "start" : 109,
-      "length" : 172
+      "start" : 88,
+      "length" : 89
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 126,
+      "start" : 107,
       "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 134,
-      "length" : 53
+      "start" : 114,
+      "length" : 25
     },
     {
       "activity" : "generate2",
-      "start" : 152,
-      "length" : 383
+      "start" : 128,
+      "length" : 488
     },
     {
       "activity" : "generate2",
-      "start" : 163,
-      "length" : 120
+      "start" : 137,
+      "length" : 63
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 6
+      "start" : 155,
+      "length" : 4
     }]
   },
   {
@@ -1952,53 +1852,53 @@
     "size" : 4598,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 54,
-      "length" : 4
-    },
-    {
-      "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 43
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 29
-    },
-    {
-      "activity" : "validate",
-      "start" : 109,
-      "length" : 210
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 126,
+      "start" : 38,
       "length" : 1
     },
     {
+      "activity" : "load",
+      "start" : 39,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 39,
+      "length" : 18
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 43,
+      "length" : 19
+    },
+    {
+      "activity" : "validate",
+      "start" : 88,
+      "length" : 100
+    },
+    {
       "activity" : "generate1",
-      "start" : 134,
-      "length" : 44
+      "start" : 114,
+      "length" : 28
     },
     {
       "activity" : "generate2",
-      "start" : 152,
-      "length" : 383
+      "start" : 128,
+      "length" : 409
     },
     {
       "activity" : "generate2",
-      "start" : 163,
-      "length" : 82
+      "start" : 137,
+      "length" : 50
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 7
+      "start" : 155,
+      "length" : 5
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 171,
+      "length" : 1
     }]
   },
   {
@@ -2006,62 +1906,57 @@
     "size" : 9601,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 3
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 1
-    },
-    {
-      "activity" : "load",
-      "start" : 54,
+      "start" : 39,
       "length" : 6
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 185
+      "start" : 39,
+      "length" : 190
     },
     {
       "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 52
+      "start" : 43,
+      "length" : 31
     },
     {
       "activity" : "validate",
-      "start" : 110,
-      "length" : 400
+      "start" : 88,
+      "length" : 247
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 126,
+      "start" : 107,
       "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 134,
-      "length" : 73
+      "start" : 114,
+      "length" : 48
     },
     {
       "activity" : "generate2",
-      "start" : 152,
-      "length" : 758
+      "start" : 129,
+      "length" : 610
     },
     {
       "activity" : "generate2",
-      "start" : 163,
-      "length" : 204
+      "start" : 137,
+      "length" : 125
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 13
+      "start" : 155,
+      "length" : 9
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 214,
+      "start" : 171,
       "length" : 1
     }]
   },
@@ -2070,58 +1965,63 @@
     "size" : 6406,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 54,
-      "length" : 4
-    },
-    {
-      "activity" : "generateSnapshots",
-      "start" : 55,
-      "length" : 107
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 62
-    },
-    {
-      "activity" : "validate",
-      "start" : 110,
-      "length" : 506
-    },
-    {
-      "activity" : "scanForUsageStats",
-      "start" : 126,
+      "start" : 38,
       "length" : 1
     },
     {
+      "activity" : "load",
+      "start" : 39,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 39,
+      "length" : 56
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 43,
+      "length" : 39
+    },
+    {
+      "activity" : "validate",
+      "start" : 88,
+      "length" : 348
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 107,
+      "length" : 2
+    },
+    {
       "activity" : "generate1",
-      "start" : 134,
-      "length" : 148
+      "start" : 114,
+      "length" : 57
     },
     {
       "activity" : "generate2",
-      "start" : 153,
-      "length" : 1287
+      "start" : 129,
+      "length" : 731
     },
     {
       "activity" : "generate2",
-      "start" : 163,
-      "length" : 213
+      "start" : 137,
+      "length" : 128
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 14
+      "start" : 155,
+      "length" : 10
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 171,
+      "length" : 1
     },
     {
       "activity" : "scanExamplesForR5",
-      "start" : 214,
-      "length" : 2
+      "start" : 171,
+      "length" : 1
     }]
   },
   {
@@ -2129,53 +2029,48 @@
     "size" : 7718,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 3
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 6
+      "start" : 39,
+      "length" : 5
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 56,
-      "length" : 38
+      "start" : 39,
+      "length" : 26
     },
     {
       "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 36
+      "start" : 43,
+      "length" : 25
     },
     {
       "activity" : "validate",
-      "start" : 111,
-      "length" : 164
-    },
-    {
-      "activity" : "scanForUsageStats",
-      "start" : 126,
-      "length" : 1
+      "start" : 88,
+      "length" : 100
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 48
+      "start" : 114,
+      "length" : 34
     },
     {
       "activity" : "generate2",
-      "start" : 154,
-      "length" : 558
+      "start" : 130,
+      "length" : 382
     },
     {
       "activity" : "generate2",
-      "start" : 163,
-      "length" : 59
+      "start" : 138,
+      "length" : 41
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 8
+      "start" : 155,
+      "length" : 5
     }]
   },
   {
@@ -2183,57 +2078,52 @@
     "size" : 2561,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
-    },
-    {
-      "activity" : "load",
-      "start" : 54,
-      "length" : 3
-    },
-    {
-      "activity" : "generateSnapshots",
-      "start" : 56,
-      "length" : 19
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 14
-    },
-    {
-      "activity" : "validate",
-      "start" : 111,
-      "length" : 66
-    },
-    {
-      "activity" : "checkConformanceResources",
-      "start" : 126,
+      "start" : 38,
       "length" : 1
     },
     {
-      "activity" : "generate1",
-      "start" : 135,
-      "length" : 23
-    },
-    {
-      "activity" : "generate2",
-      "start" : 155,
-      "length" : 239
-    },
-    {
-      "activity" : "generate2",
-      "start" : 164,
-      "length" : 30
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 188,
+      "activity" : "load",
+      "start" : 39,
       "length" : 4
     },
     {
-      "activity" : "scanProfilesForR5",
-      "start" : 214,
+      "activity" : "generateSnapshots",
+      "start" : 39,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 43,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 89,
+      "length" : 30
+    },
+    {
+      "activity" : "generate1",
+      "start" : 114,
+      "length" : 14
+    },
+    {
+      "activity" : "generate2",
+      "start" : 130,
+      "length" : 183
+    },
+    {
+      "activity" : "generate2",
+      "start" : 138,
+      "length" : 51
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 155,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 171,
       "length" : 1
     }]
   },
@@ -2242,63 +2132,53 @@
     "size" : 12183,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 5
+      "start" : 38,
+      "length" : 3
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 9
+      "start" : 39,
+      "length" : 7
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 56,
-      "length" : 91
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 1
+      "start" : 39,
+      "length" : 167
     },
     {
       "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 67
+      "start" : 43,
+      "length" : 41
     },
     {
       "activity" : "validate",
-      "start" : 111,
-      "length" : 234
+      "start" : 89,
+      "length" : 120
     },
     {
       "activity" : "scanForUsageStats",
-      "start" : 126,
-      "length" : 2
+      "start" : 107,
+      "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 81
+      "start" : 114,
+      "length" : 49
     },
     {
       "activity" : "generate2",
-      "start" : 155,
-      "length" : 814
+      "start" : 131,
+      "length" : 492
     },
     {
       "activity" : "generate2",
-      "start" : 164,
-      "length" : 88
+      "start" : 138,
+      "length" : 86
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 15
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 214,
-      "length" : 1
+      "start" : 155,
+      "length" : 9
     }]
   },
   {
@@ -2306,48 +2186,58 @@
     "size" : 4239,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
+      "start" : 38,
+      "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 6
+      "start" : 39,
+      "length" : 4
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 56,
+      "start" : 40,
       "length" : 30
     },
     {
       "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 25
+      "start" : 43,
+      "length" : 17
     },
     {
       "activity" : "validate",
-      "start" : 111,
-      "length" : 75
+      "start" : 89,
+      "length" : 50
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 107,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 107,
+      "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 41
+      "start" : 114,
+      "length" : 24
     },
     {
       "activity" : "generate2",
-      "start" : 156,
-      "length" : 379
+      "start" : 131,
+      "length" : 374
     },
     {
       "activity" : "generate2",
-      "start" : 164,
-      "length" : 43
+      "start" : 138,
+      "length" : 42
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 7
+      "start" : 155,
+      "length" : 4
     }]
   },
   {
@@ -2355,58 +2245,53 @@
     "size" : 4164,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
-      "length" : 2
+      "start" : 38,
+      "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 7
+      "start" : 39,
+      "length" : 3
     },
     {
       "activity" : "generateSnapshots",
-      "start" : 56,
-      "length" : 30
+      "start" : 40,
+      "length" : 21
     },
     {
       "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 24
+      "start" : 43,
+      "length" : 15
     },
     {
       "activity" : "validate",
-      "start" : 111,
-      "length" : 84
-    },
-    {
-      "activity" : "validate",
-      "start" : 111,
-      "length" : 1
-    },
-    {
-      "activity" : "scanForUsageStats",
-      "start" : 126,
-      "length" : 1
+      "start" : 89,
+      "length" : 58
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 39
+      "start" : 115,
+      "length" : 22
     },
     {
       "activity" : "generate2",
-      "start" : 156,
-      "length" : 360
+      "start" : 132,
+      "length" : 269
     },
     {
       "activity" : "generate2",
-      "start" : 164,
-      "length" : 45
+      "start" : 138,
+      "length" : 42
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 7
+      "start" : 155,
+      "length" : 5
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 171,
+      "length" : 1
     }]
   },
   {
@@ -2414,47 +2299,42 @@
     "size" : 7637,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 5
+      "start" : 38,
+      "length" : 4
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 57,
+      "start" : 41,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 60,
-      "length" : 10234
+      "start" : 43,
+      "length" : 9416
     },
     {
       "activity" : "validate",
-      "start" : 81,
-      "length" : 10130
+      "start" : 62,
+      "length" : 9439
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 9
+      "start" : 115,
+      "length" : 7
     },
     {
       "activity" : "generate2",
-      "start" : 157,
-      "length" : 328
-    },
-    {
-      "activity" : "makeDependencies",
-      "start" : 165,
-      "length" : 1
+      "start" : 132,
+      "length" : 232
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
+      "start" : 155,
       "length" : 1
     }]
   },
@@ -2463,76 +2343,81 @@
     "size" : 3240,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 4
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 70,
-      "length" : 3356
+      "start" : 52,
+      "length" : 3145
     },
     {
       "activity" : "validate",
-      "start" : 91,
-      "length" : 3353
+      "start" : 72,
+      "length" : 3142
+    },
+    {
+      "activity" : "loadLists",
+      "start" : 107,
+      "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 7
+      "start" : 115,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 157,
-      "length" : 124
+      "start" : 132,
+      "length" : 106
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 2
+      "start" : 155,
+      "length" : 1
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-ekg-kanaele-mdc.json",
     "size" : 996,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
       "activity" : "load",
-      "start" : 54,
-      "length" : 4
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 74,
+      "start" : 55,
       "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 95,
-      "length" : 12
+      "start" : 75,
+      "length" : 7
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 107,
+      "length" : 1
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 4
+      "start" : 115,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 157,
-      "length" : 77
+      "start" : 132,
+      "length" : 72
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
+      "start" : 155,
       "length" : 1
     }]
   },
@@ -2540,257 +2425,222 @@
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-ekg-prozedur-snomedct.json",
     "size" : 1030,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
       "activity" : "load",
-      "start" : 54,
-      "length" : 3
+      "start" : 38,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 74,
-      "length" : 403
+      "start" : 55,
+      "length" : 394
     },
     {
       "activity" : "validate",
-      "start" : 95,
-      "length" : 413
+      "start" : 75,
+      "length" : 398
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 4
+      "start" : 115,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 157,
-      "length" : 65
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 1
+      "start" : 132,
+      "length" : 71
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-ethnie-snomedct.json",
     "size" : 1115,
     "processes" : [{
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 1
+    },
+    {
       "activity" : "load",
-      "start" : 54,
-      "length" : 3
+      "start" : 38,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 74,
-      "length" : 571
+      "start" : 56,
+      "length" : 521
     },
     {
       "activity" : "validate",
-      "start" : 95,
-      "length" : 1269
+      "start" : 75,
+      "length" : 1171
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 4
+      "start" : 115,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 157,
-      "length" : 55
+      "start" : 132,
+      "length" : 57
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-extended-condition-severity-snomedct.json",
     "size" : 1282,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
+      "activity" : "load",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 41,
       "length" : 1
     },
     {
-      "activity" : "load",
-      "start" : 54,
-      "length" : 3
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 75,
-      "length" : 582
+      "start" : 56,
+      "length" : 527
     },
     {
       "activity" : "validate",
-      "start" : 96,
-      "length" : 2113
+      "start" : 76,
+      "length" : 1968
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 5
+      "start" : 115,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 157,
-      "length" : 54
+      "start" : 132,
+      "length" : 52
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 155,
+      "length" : 1
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-extended-mii-diagnosecodes-snomed.json",
     "size" : 1777,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
       "activity" : "load",
-      "start" : 54,
+      "start" : 38,
       "length" : 3
     },
     {
-      "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 1
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 75,
-      "length" : 4
+      "start" : 57,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 98,
-      "length" : 22
+      "start" : 78,
+      "length" : 11
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 5
+      "start" : 115,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 157,
-      "length" : 47
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 1
+      "start" : 132,
+      "length" : 51
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-geraeteprogrammierung-mdc.json",
     "size" : 1347,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
+      "activity" : "load",
+      "start" : 38,
       "length" : 1
     },
     {
-      "activity" : "load",
-      "start" : 54,
-      "length" : 2
-    },
-    {
-      "activity" : "generateNarratives",
-      "start" : 75,
-      "length" : 2
-    },
-    {
       "activity" : "validate",
-      "start" : 98,
-      "length" : 8
+      "start" : 78,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 5
+      "start" : 115,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 158,
-      "length" : 48
+      "start" : 132,
+      "length" : 53
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-geraetetyp-snomedct.json",
     "size" : 1882,
     "processes" : [{
-      "activity" : "load",
-      "start" : 54,
-      "length" : 2
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 1
     },
     {
-      "activity" : "load-configure",
-      "start" : 57,
-      "length" : 1
+      "activity" : "load",
+      "start" : 38,
+      "length" : 3
     },
     {
       "activity" : "generateNarratives",
-      "start" : 75,
-      "length" : 1283
+      "start" : 57,
+      "length" : 1175
     },
     {
       "activity" : "validate",
-      "start" : 98,
-      "length" : 1222
+      "start" : 78,
+      "length" : 1167
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 5
+      "start" : 115,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 158,
-      "length" : 1780
-    },
-    {
-      "activity" : "scanExamplesForR5",
-      "start" : 214,
-      "length" : 1
+      "start" : 132,
+      "length" : 1629
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-gewichtsveraenderung-snomedct.json",
     "size" : 1460,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
       "activity" : "load",
-      "start" : 54,
+      "start" : 38,
       "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 76,
-      "length" : 569
+      "start" : 58,
+      "length" : 511
     },
     {
       "activity" : "validate",
-      "start" : 100,
-      "length" : 1665
+      "start" : 80,
+      "length" : 1571
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 4
+      "start" : 115,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 159,
-      "length" : 65
+      "start" : 134,
+      "length" : 44
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
+      "start" : 155,
       "length" : 1
     }]
   },
@@ -2798,34 +2648,29 @@
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-kardiale-deviceimplantation-koerperstelle-snomedct.json",
     "size" : 1424,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
       "activity" : "load",
-      "start" : 54,
+      "start" : 38,
       "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 77,
-      "length" : 553
+      "start" : 58,
+      "length" : 526
     },
     {
       "activity" : "validate",
-      "start" : 101,
-      "length" : 1271
+      "start" : 81,
+      "length" : 1169
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 4
+      "start" : 115,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 159,
-      "length" : 61
+      "start" : 134,
+      "length" : 41
     }]
   },
   {
@@ -2833,38 +2678,33 @@
     "size" : 1717,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 2
+      "start" : 38,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 78,
-      "length" : 3
+      "start" : 59,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 103,
+      "start" : 82,
       "length" : 5
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 5
+      "start" : 115,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 159,
-      "length" : 75
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 1
+      "start" : 134,
+      "length" : 52
     }]
   },
   {
@@ -2872,37 +2712,32 @@
     "size" : 2533,
     "processes" : [{
       "activity" : "load",
-      "start" : 54,
-      "length" : 3
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
-      "length" : 1
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 78,
-      "length" : 2101
+      "start" : 59,
+      "length" : 1951
     },
     {
       "activity" : "validate",
-      "start" : 103,
-      "length" : 2103
+      "start" : 82,
+      "length" : 1939
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 5
+      "start" : 115,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 68
+      "start" : 134,
+      "length" : 44
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
+      "start" : 155,
       "length" : 1
     }]
   },
@@ -2910,39 +2745,39 @@
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-klappenvitium-alphaid.json",
     "size" : 3004,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
+      "activity" : "load",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 41,
       "length" : 1
     },
     {
-      "activity" : "load",
-      "start" : 54,
-      "length" : 2
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 80,
-      "length" : 3
+      "start" : 61,
+      "length" : 2
     },
     {
       "activity" : "validate",
-      "start" : 105,
-      "length" : 15
+      "start" : 84,
+      "length" : 9
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 5
+      "start" : 115,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 96
+      "start" : 134,
+      "length" : 90
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 2
+      "start" : 155,
+      "length" : 1
     }]
   },
   {
@@ -2950,222 +2785,207 @@
     "size" : 1360,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 3
+      "start" : 38,
+      "length" : 2
     },
     {
       "activity" : "generateNarratives",
-      "start" : 80,
-      "length" : 814
+      "start" : 61,
+      "length" : 787
     },
     {
       "activity" : "validate",
-      "start" : 105,
-      "length" : 843
+      "start" : 84,
+      "length" : 789
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 4
+      "start" : 115,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 59
-    },
-    {
-      "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 1
+      "start" : 134,
+      "length" : 40
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-klappenvitium-icd.json",
     "size" : 2736,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
+      "activity" : "load",
+      "start" : 38,
+      "length" : 2
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 41,
       "length" : 1
     },
     {
-      "activity" : "load",
-      "start" : 54,
+      "activity" : "generateNarratives",
+      "start" : 62,
       "length" : 3
     },
     {
-      "activity" : "generateNarratives",
-      "start" : 80,
-      "length" : 68
-    },
-    {
       "activity" : "validate",
-      "start" : 106,
-      "length" : 11
+      "start" : 85,
+      "length" : 7
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 5
+      "start" : 115,
+      "length" : 4
     },
     {
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 76
+      "start" : 134,
+      "length" : 48
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 155,
+      "length" : 1
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-klappenvitium-snomedct.json",
     "size" : 1553,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
-      "length" : 1
-    },
-    {
       "activity" : "load",
-      "start" : 54,
+      "start" : 39,
       "length" : 2
     },
     {
-      "activity" : "checkR4R4B",
-      "start" : 57,
+      "activity" : "generateNarratives",
+      "start" : 62,
       "length" : 1
     },
     {
-      "activity" : "generateNarratives",
-      "start" : 81,
-      "length" : 4
-    },
-    {
       "activity" : "validate",
-      "start" : 106,
-      "length" : 8
-    },
-    {
-      "activity" : "generate1",
-      "start" : 135,
+      "start" : 85,
       "length" : 5
     },
     {
+      "activity" : "generate1",
+      "start" : 115,
+      "length" : 2
+    },
+    {
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 118
+      "start" : 134,
+      "length" : 87
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 4
+      "start" : 155,
+      "length" : 3
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-lebensmittelpunkt-m49.json",
     "size" : 1545,
     "processes" : [{
+      "activity" : "loadResources",
+      "start" : 38,
+      "length" : 1
+    },
+    {
       "activity" : "load",
-      "start" : 54,
-      "length" : 3
+      "start" : 39,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 39,
+      "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 81,
-      "length" : 3
+      "start" : 62,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 106,
-      "length" : 6
-    },
-    {
-      "activity" : "generate1",
-      "start" : 135,
+      "start" : 85,
       "length" : 5
     },
     {
-      "activity" : "generate2",
-      "start" : 160,
-      "length" : 71
+      "activity" : "generate1",
+      "start" : 115,
+      "length" : 4
     },
     {
-      "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 1
+      "activity" : "generate2",
+      "start" : 135,
+      "length" : 59
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-metriken-ekg-annotationen-mdc.json",
     "size" : 1216,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
+      "activity" : "load",
+      "start" : 39,
       "length" : 1
     },
     {
-      "activity" : "load",
-      "start" : 54,
-      "length" : 2
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 81,
-      "length" : 2
+      "start" : 62,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 106,
-      "length" : 4
+      "start" : 85,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 4
+      "start" : 115,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 122
+      "start" : 135,
+      "length" : 137
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 6
+      "start" : 155,
+      "length" : 4
     }]
   },
   {
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-modifizierte-rankin-skala.json",
     "size" : 938,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
+      "activity" : "load",
+      "start" : 39,
       "length" : 1
     },
     {
-      "activity" : "load",
-      "start" : 54,
-      "length" : 2
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 81,
-      "length" : 2
+      "start" : 62,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 106,
-      "length" : 5
+      "start" : 85,
+      "length" : 2
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 4
+      "start" : 115,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 160,
+      "start" : 135,
       "length" : 44
     }]
   },
@@ -3174,38 +2994,33 @@
     "size" : 1112,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
       "length" : 1
     },
     {
       "activity" : "load",
-      "start" : 54,
-      "length" : 2
-    },
-    {
-      "activity" : "checkR4R4B",
-      "start" : 57,
+      "start" : 39,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 81,
-      "length" : 8
-    },
-    {
-      "activity" : "validate",
-      "start" : 106,
-      "length" : 5
-    },
-    {
-      "activity" : "generate1",
-      "start" : 135,
+      "start" : 62,
       "length" : 4
     },
     {
+      "activity" : "validate",
+      "start" : 85,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 115,
+      "length" : 2
+    },
+    {
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 43
+      "start" : 135,
+      "length" : 40
     }]
   },
   {
@@ -3213,37 +3028,37 @@
     "size" : 1335,
     "processes" : [{
       "activity" : "load",
-      "start" : 54,
-      "length" : 2
+      "start" : 39,
+      "length" : 1
     },
     {
       "activity" : "checkR4R4B",
-      "start" : 57,
+      "start" : 41,
       "length" : 1
     },
     {
       "activity" : "generateNarratives",
-      "start" : 81,
-      "length" : 407
+      "start" : 62,
+      "length" : 394
     },
     {
       "activity" : "validate",
-      "start" : 106,
-      "length" : 431
+      "start" : 85,
+      "length" : 394
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 5
+      "start" : 115,
+      "length" : 3
     },
     {
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 40
+      "start" : 135,
+      "length" : 39
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
+      "start" : 155,
       "length" : 1
     }]
   },
@@ -3251,39 +3066,34 @@
     "name" : "fsh-generated/resources/ValueSet-mii-vs-kardio-objekte-geraete-mdc.json",
     "size" : 965,
     "processes" : [{
-      "activity" : "loadResources",
-      "start" : 54,
+      "activity" : "load",
+      "start" : 39,
       "length" : 1
     },
     {
-      "activity" : "load",
-      "start" : 54,
-      "length" : 2
-    },
-    {
       "activity" : "generateNarratives",
-      "start" : 81,
-      "length" : 2
+      "start" : 62,
+      "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 106,
-      "length" : 4
+      "start" : 85,
+      "length" : 3
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 4
+      "start" : 115,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 109
+      "start" : 135,
+      "length" : 85
     },
     {
       "activity" : "generateValidationPack",
-      "start" : 188,
-      "length" : 6
+      "start" : 155,
+      "length" : 3
     }]
   },
   {
@@ -3291,23 +3101,28 @@
     "size" : 774,
     "processes" : [{
       "activity" : "loadResources",
-      "start" : 54,
+      "start" : 38,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 39,
       "length" : 1
     },
     {
       "activity" : "validate",
-      "start" : 132,
-      "length" : 6
+      "start" : 113,
+      "length" : 4
     },
     {
       "activity" : "generate1",
-      "start" : 135,
-      "length" : 3
+      "start" : 115,
+      "length" : 2
     },
     {
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 10
+      "start" : 135,
+      "length" : 6
     }]
   },
   {
@@ -3315,39 +3130,39 @@
     "size" : 7582,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
+      "start" : 135,
       "length" : 1
     }]
   },
   {
     "name" : "/fsh-generated/includes/menu.xml",
-    "size" : 2901,
-    "processes" : [{
-      "activity" : "scanForUsageStats",
-      "start" : 126,
-      "length" : 1
-    }]
+    "size" : 2901
   },
   {
     "name" : "/input/pagecontent/profiles-diagnostik.md",
     "size" : 1946,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 3
+      "start" : 135,
+      "length" : 1
     }]
   },
   {
     "name" : "/input/pagecontent/scenarios.md",
-    "size" : 3185
+    "size" : 3185,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 135,
+      "length" : 1
+    }]
   },
   {
     "name" : "/input/pagecontent/module-description.md",
     "size" : 7934,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 2
+      "start" : 135,
+      "length" : 1
     }]
   },
   {
@@ -3355,7 +3170,7 @@
     "size" : 1247,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
+      "start" : 135,
       "length" : 1
     }]
   },
@@ -3364,7 +3179,7 @@
     "size" : 3874,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
+      "start" : 135,
       "length" : 1
     }]
   },
@@ -3373,8 +3188,8 @@
     "size" : 3258,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 2
+      "start" : 135,
+      "length" : 1
     }]
   },
   {
@@ -3386,7 +3201,7 @@
     "size" : 3363,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
+      "start" : 135,
       "length" : 1
     }]
   },
@@ -3395,25 +3210,20 @@
     "size" : 3416,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
+      "start" : 135,
       "length" : 1
     }]
   },
   {
     "name" : "/input/pagecontent/profiles-overview.md",
-    "size" : 131,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 160,
-      "length" : 1
-    }]
+    "size" : 131
   },
   {
     "name" : "/input/pagecontent/profiles-kardiodevices.md",
     "size" : 2446,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
+      "start" : 135,
       "length" : 1
     }]
   },
@@ -3422,35 +3232,25 @@
     "size" : 6850,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
+      "start" : 135,
       "length" : 1
     }]
   },
   {
     "name" : "/input/pagecontent/information-model.md",
-    "size" : 1242,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 160,
-      "length" : 1
-    }]
+    "size" : 1242
   },
   {
     "name" : "/input/pagecontent/profiles-risikofaktoren.md",
-    "size" : 1417,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 160,
-      "length" : 1
-    }]
+    "size" : 1417
   },
   {
     "name" : "/input/pagecontent/datasets.md",
     "size" : 9495,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
-      "length" : 2
+      "start" : 135,
+      "length" : 1
     }]
   },
   {
@@ -3458,18 +3258,13 @@
     "size" : 4305,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
+      "start" : 135,
       "length" : 1
     }]
   },
   {
     "name" : "/input/images",
-    "size" : 0,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 160,
-      "length" : 1
-    }]
+    "size" : 0
   },
   {
     "name" : "/input/images/Klassendiagramm.svg",
@@ -3480,7 +3275,7 @@
     "size" : 157636,
     "processes" : [{
       "activity" : "generate2",
-      "start" : 160,
+      "start" : 135,
       "length" : 1
     }]
   },
@@ -3490,16 +3285,6 @@
   },
   {
     "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
-    "size" : 4240,
-    "processes" : [{
-      "activity" : "generate2",
-      "start" : 160,
-      "length" : 1
-    },
-    {
-      "activity" : "generateExampleZip",
-      "start" : 186,
-      "length" : 1
-    }]
+    "size" : 4240
   }]
 }

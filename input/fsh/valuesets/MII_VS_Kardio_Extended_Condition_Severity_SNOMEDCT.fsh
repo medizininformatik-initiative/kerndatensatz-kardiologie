@@ -10,8 +10,8 @@ Description: "An extended ValueSet including standard condition severity and SNO
 * ^status = #active
 * ^experimental = false
 
-* $sct#24484000 // Severe (severity modifier) (qualifier value)
-* $sct#6736007 // Moderate (severity modifier) (qualifier value)
-* $sct#255604002 // Mild (qualifier value)
-* $sct#42796001 //  End-stage (qualifier value)
-* $sct#261665006 // Unknown (qualifier value)
+* $sct-with-version#24484000 // Severe (severity modifier) (qualifier value)
+* $sct-with-version#6736007 // Moderate (severity modifier) (qualifier value)
+* $sct-with-version#255604002 // Mild (qualifier value)
+* $sct-with-version#42796001 //  End-stage (qualifier value)
+* $sct-with-version#261665006 // Unknown (qualifier value)

@@ -11,6 +11,6 @@ Description: "SNOMED CT Codes für die Ethnie (in SNOMED CT derzeit als \"racial
 * ^experimental = true
 * ^date = "2025-08-12"
 
-* $sct#413773004 // "Caucasian"
-* $sct#413464008 // "African"
-* $sct#74964007  // "Other"
+* $sct-with-version#413773004 // "Caucasian"
+* $sct-with-version#413464008 // "African"
+* $sct-with-version#74964007  // "Other"

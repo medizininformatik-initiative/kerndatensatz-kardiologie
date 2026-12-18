@@ -16,7 +16,7 @@ Usage: #definition
 * description = "Follow-Up-Fragebogen im Rahmen der Acribis-Studie."     // Beschreibung
 * purpose = "Follow-Up-Fragebogen im Rahmen der Acribis-Studie."
 * useContext[0].code = http://terminology.hl7.org/CodeSystem/usage-context-type#focus
-* useContext[0].valueCodeableConcept = $sct#110465008 "Clinical trial" // Optionaler Anwendungskontext
+* useContext[0].valueCodeableConcept = $sct-with-version#110465008 "Clinical trial" // Optionaler Anwendungskontext
 * subjectType[0] = #Patient                                              // #Patient | #Practitioner | #Group | #Location
 
 // Details zur Codierung der Med. Items sowie verwendeten Vorlagen im zugehörigen Issue unter https://github.com/medizininformatik-initiative/kerndatensatz-kardiologie/issues/18
@@ -66,7 +66,7 @@ Usage: #definition
 * item[0].item[0].prefix = "Ausfüllende Person"
 * item[0].item[0].text = "Wer füllt den Fragebogen aus?"
 * item[0].item[0].repeats = false
-* item[0].item[1].item[0].item[0].item[0].code[0] = $sct#385668008 "Success of action"
+* item[0].item[1].item[0].item[0].item[0].code[0] = $sct-with-version#385668008 "Success of action"
 * item[0].item[1].item[0].item[0].item[0].enableWhen[0].question = "first_telefon_datum"
 * item[0].item[1].item[0].item[0].item[0].enableWhen[0].operator = #exists
 * item[0].item[1].item[0].item[0].item[0].enableWhen[0].answerBoolean = true
@@ -79,7 +79,7 @@ Usage: #definition
 * item[0].item[1].item[0].item[0].linkId = "first_telefon_datum"
 * item[0].item[1].item[0].item[0].text = "Telefonat 1. Versuch (Tag 0 bis 7)"
 * item[0].item[1].item[0].item[0].repeats = false
-* item[0].item[1].item[0].item[1].item[0].code[0] = $sct#385668008 "Success of action"
+* item[0].item[1].item[0].item[1].item[0].code[0] = $sct-with-version#385668008 "Success of action"
 * item[0].item[1].item[0].item[1].item[0].enableWhen[0].question = "second_telefon_datum"
 * item[0].item[1].item[0].item[1].item[0].enableWhen[0].operator = #exists
 * item[0].item[1].item[0].item[1].item[0].enableWhen[0].answerBoolean = true
@@ -96,7 +96,7 @@ Usage: #definition
 * item[0].item[1].item[0].item[1].text = "Telefonat 2. Versuch (Tag 0 bis 7)"
 * item[0].item[1].item[0].item[1].enableBehavior = #all
 * item[0].item[1].item[0].item[1].repeats = false
-* item[0].item[1].item[0].item[2].item[0].code[0] = $sct#385668008 "Success of action"
+* item[0].item[1].item[0].item[2].item[0].code[0] = $sct-with-version#385668008 "Success of action"
 * item[0].item[1].item[0].item[2].item[0].enableWhen[0].question = "third_telefon_datum"
 * item[0].item[1].item[0].item[2].item[0].enableWhen[0].operator = #exists
 * item[0].item[1].item[0].item[2].item[0].enableWhen[0].answerBoolean = true
@@ -120,7 +120,7 @@ Usage: #definition
 * item[0].item[1].item[0].item[3].linkId = "259984180805"
 * item[0].item[1].item[0].item[3].text = "ggf. Versand schriftlicher Information (Tag 7 bis 21)"
 * item[0].item[1].item[0].item[3].repeats = false
-* item[0].item[1].item[0].item[4].item[0].code[0] = $sct#385668008 "Success of action"
+* item[0].item[1].item[0].item[4].item[0].code[0] = $sct-with-version#385668008 "Success of action"
 * item[0].item[1].item[0].item[4].item[0].enableWhen[0].question = "fourth_telefon_datum"
 * item[0].item[1].item[0].item[4].item[0].enableWhen[0].operator = #exists
 * item[0].item[1].item[0].item[4].item[0].enableWhen[0].answerBoolean = true
@@ -137,7 +137,7 @@ Usage: #definition
 * item[0].item[1].item[0].item[4].text = "Telefonat 4. Versuch (Tag 21 bis 28)"
 * item[0].item[1].item[0].item[4].enableBehavior = #all
 * item[0].item[1].item[0].item[4].repeats = false
-* item[0].item[1].item[0].item[5].item[0].code[0] = $sct#385668008 "Success of action"
+* item[0].item[1].item[0].item[5].item[0].code[0] = $sct-with-version#385668008 "Success of action"
 * item[0].item[1].item[0].item[5].item[0].enableWhen[0].question = "fifth_telefon_datum"
 * item[0].item[1].item[0].item[5].item[0].enableWhen[0].operator = #exists
 * item[0].item[1].item[0].item[5].item[0].enableWhen[0].answerBoolean = true
@@ -154,7 +154,7 @@ Usage: #definition
 * item[0].item[1].item[0].item[5].text = "Telefonat 5. Versuch (Tag 21 bis 28)"
 * item[0].item[1].item[0].item[5].enableBehavior = #all
 * item[0].item[1].item[0].item[5].repeats = false
-* item[0].item[1].item[0].item[6].item[0].code[0] = $sct#385668008 "Success of action"
+* item[0].item[1].item[0].item[6].item[0].code[0] = $sct-with-version#385668008 "Success of action"
 * item[0].item[1].item[0].item[6].item[0].enableWhen[0].question = "sixth_telefon_datum"
 * item[0].item[1].item[0].item[6].item[0].enableWhen[0].operator = #exists
 * item[0].item[1].item[0].item[6].item[0].enableWhen[0].answerBoolean = true
@@ -178,7 +178,7 @@ Usage: #definition
 * item[0].item[1].item[0].item[7].linkId = "430864563593"
 * item[0].item[1].item[0].item[7].text = "ggf. Versand schriftlicher Information (Tag 28 bis 42)"
 * item[0].item[1].item[0].item[7].repeats = false
-* item[0].item[1].item[0].item[8].item[0].code[0] = $sct#385668008 "Success of action"
+* item[0].item[1].item[0].item[8].item[0].code[0] = $sct-with-version#385668008 "Success of action"
 * item[0].item[1].item[0].item[8].item[0].enableWhen[0].question = "seventh_telefon_datum"
 * item[0].item[1].item[0].item[8].item[0].enableWhen[0].operator = #exists
 * item[0].item[1].item[0].item[8].item[0].enableWhen[0].answerBoolean = true
@@ -195,7 +195,7 @@ Usage: #definition
 * item[0].item[1].item[0].item[8].text = "Telefonat 7. Versuch (Tag 42 bis 49)"
 * item[0].item[1].item[0].item[8].enableBehavior = #all
 * item[0].item[1].item[0].item[8].repeats = false
-* item[0].item[1].item[0].item[9].item[0].code[0] = $sct#385668008 "Success of action"
+* item[0].item[1].item[0].item[9].item[0].code[0] = $sct-with-version#385668008 "Success of action"
 * item[0].item[1].item[0].item[9].item[0].enableWhen[0].question = "eighth_telefon_datum"
 * item[0].item[1].item[0].item[9].item[0].enableWhen[0].operator = #exists
 * item[0].item[1].item[0].item[9].item[0].enableWhen[0].answerBoolean = true
@@ -212,7 +212,7 @@ Usage: #definition
 * item[0].item[1].item[0].item[9].text = "Telefonat 8. Versuch (Tag 42 bis 49)"
 * item[0].item[1].item[0].item[9].enableBehavior = #all
 * item[0].item[1].item[0].item[9].repeats = false
-* item[0].item[1].item[0].item[10].item[0].code[0] = $sct#385668008 "Success of action"
+* item[0].item[1].item[0].item[10].item[0].code[0] = $sct-with-version#385668008 "Success of action"
 * item[0].item[1].item[0].item[10].item[0].enableWhen[0].question = "ninth_telefon_datum"
 * item[0].item[1].item[0].item[10].item[0].enableWhen[0].operator = #exists
 * item[0].item[1].item[0].item[10].item[0].enableWhen[0].answerBoolean = true
@@ -376,7 +376,7 @@ Usage: #definition
 * item[0].repeats = false
 * item[1].item[0].item[0].type = #date
 * item[1].item[0].item[0].linkId = "o_2a"
-* item[1].item[0].item[0].code[0] = $sct#399753006 "Date of death"
+* item[1].item[0].item[0].code[0] = $sct-with-version#399753006 "Date of death"
 * item[1].item[0].item[0].text = "Wann ist die Patientin/der Patient verstorben?"
 * item[1].item[0].item[0].enableWhen[0].question = "o_2"
 * item[1].item[0].item[0].enableWhen[0].operator = #=
@@ -393,7 +393,7 @@ Usage: #definition
 * item[1].item[0].item[1].item[0].extension[1].valueCodeableConcept.coding[0].code = #drop-down
 * item[1].item[0].item[1].item[0].extension[1].valueCodeableConcept.coding[0].display = "Drop down"
 * item[1].item[0].item[1].item[0].linkId = "o_2c"
-* item[1].item[0].item[1].item[0].code[0] = $sct#184305005 "Cause of death"
+* item[1].item[0].item[1].item[0].code[0] = $sct-with-version#184305005 "Cause of death"
 * item[1].item[0].item[1].item[0].text = "Welche der im Antwortschema aufgeführten Herz-Kreislauf-bedingten Todesursachen lag vor?"
 * item[1].item[0].item[1].item[0].enableWhen[0].question = "o_2b"
 * item[1].item[0].item[1].item[0].enableWhen[0].operator = #=
@@ -402,10 +402,10 @@ Usage: #definition
 * item[1].item[0].item[1].item[0].enableWhen[0].answerCoding.display = "Yes"
 * item[1].item[0].item[1].item[0].enableBehavior = #all
 * item[1].item[0].item[1].item[0].repeats = false
-* item[1].item[0].item[1].item[0].answerOption[0].valueCoding = $sct#22298006 "Myokardinfarkt"
-* item[1].item[0].item[1].item[0].answerOption[1].valueCoding = $sct#422504002 "Ischämischer Schlaganfall"
-* item[1].item[0].item[1].item[0].answerOption[2].valueCoding = $sct#274100004 "Intrazerebrale Blutung"
-* item[1].item[0].item[1].item[0].answerOption[3].valueCoding = $sct#21454007 "Subarachnoidalblutung"
+* item[1].item[0].item[1].item[0].answerOption[0].valueCoding = $sct-with-version#22298006 "Myokardinfarkt"
+* item[1].item[0].item[1].item[0].answerOption[1].valueCoding = $sct-with-version#422504002 "Ischämischer Schlaganfall"
+* item[1].item[0].item[1].item[0].answerOption[2].valueCoding = $sct-with-version#274100004 "Intrazerebrale Blutung"
+* item[1].item[0].item[1].item[0].answerOption[3].valueCoding = $sct-with-version#21454007 "Subarachnoidalblutung"
 * item[1].item[0].item[1].item[0].answerOption[4].valueCoding = MII_CS_Kardio_Acribis_Questionnaire_Answer#cerebral_hemorrhage_intracerebral_or_subarachnoid "Hirnblutung (intrazerebral oder subarachnoidal)"
 * item[1].item[0].item[1].item[0].answerOption[5].valueCoding = MII_CS_Kardio_Acribis_Questionnaire_Answer#other_cardiovascular_cause "Andere Herz-Kreislauf bedingte Ursache"
 * item[1].item[0].item[1].item[0].answerOption[6].valueCoding = $v2-0532#ASKU "asked but unknown"
@@ -430,7 +430,7 @@ Usage: #definition
 * item[1].item[0].extension[0].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl"
 * item[1].item[0].extension[0].valueCodeableConcept.coding[0] = http://hl7.org/fhir/questionnaire-item-control#radio-button "Radio Button"
 * item[1].item[0].linkId = "o_2"
-* item[1].item[0].code[0] = $sct#419099009 "Tot"
+* item[1].item[0].code[0] = $sct-with-version#419099009 "Tot"
 * item[1].item[0].text = "Ist die Patientin/der Patient verstorben?"
 * item[1].item[0].enableWhen[0].question = "o_1"
 * item[1].item[0].enableWhen[0].operator = #=
@@ -467,7 +467,7 @@ Usage: #definition
 * item[2].text = "Sehr geehrte Teilnehmende, die folgenden Fragen beziehen sich auf Diagnosen, Krankenhausaufenthalte oder auch Behandlungen die seit Ihrer Teilnahme an der ACRIBiS Studie vor einem Jahr stattfanden. Diese Nachfolgebefragung dient dem Zweck festzustellen in wie weit sich der Gesundheitszustand des/der Probanden/in geändert hat und in wie weit diese Veränderungen Ihr Wohlbefinden beeinflusst haben. Die Teilnahme an der Studie fand am \"Datum Einschluß\" statt."
 * item[3].item[0].item[0].item[0].type = #date
 * item[3].item[0].item[0].item[0].linkId = "o_3a"
-* item[3].item[0].item[0].item[0].code[0] = $sct#432213005 "Date of diagnosis"
+* item[3].item[0].item[0].item[0].code[0] = $sct-with-version#432213005 "Date of diagnosis"
 * item[3].item[0].item[0].item[0].text = "Wann wurde der Herzinfarkt diagnostiziert?"
 * item[3].item[0].item[0].item[0].enableWhen[0].question = "o_3"
 * item[3].item[0].item[0].item[0].enableWhen[0].operator = #=
@@ -482,7 +482,7 @@ Usage: #definition
 * item[3].item[0].item[0].extension[0].valueCodeableConcept.coding[0].code = #radio-button
 * item[3].item[0].item[0].extension[0].valueCodeableConcept.coding[0].display = "Radio Button"
 * item[3].item[0].item[0].linkId = "o_3"
-* item[3].item[0].item[0].code[0] = $sct#22298006 "Myokardinfarkt"
+* item[3].item[0].item[0].code[0] = $sct-with-version#22298006 "Myokardinfarkt"
 * item[3].item[0].item[0].text = "Wurde ein Herzinfarkt diagnostiziert?"
 * item[3].item[0].item[0].repeats = false
 * item[3].item[0].item[0].answerOption[0].valueCoding.system = "http://terminology.hl7.org/CodeSystem/v2-0532"
@@ -516,16 +516,16 @@ Usage: #definition
 * item[3].item[1].item[0].item[0].item[0].enableWhen[0].answerCoding.display = "Yes"
 * item[3].item[1].item[0].item[0].item[0].enableBehavior = #all
 * item[3].item[1].item[0].item[0].item[0].repeats = false
-* item[3].item[1].item[0].item[0].item[0].answerOption[0].valueCoding = $sct#422504002 "Ischämischer Schlaganfall"
-* item[3].item[1].item[0].item[0].item[0].answerOption[1].valueCoding = $sct#274100004 "Intrazerebrale Blutung"
-* item[3].item[1].item[0].item[0].item[0].answerOption[2].valueCoding = $sct#21454007 "Subarachnoidalblutung"
+* item[3].item[1].item[0].item[0].item[0].answerOption[0].valueCoding = $sct-with-version#422504002 "Ischämischer Schlaganfall"
+* item[3].item[1].item[0].item[0].item[0].answerOption[1].valueCoding = $sct-with-version#274100004 "Intrazerebrale Blutung"
+* item[3].item[1].item[0].item[0].item[0].answerOption[2].valueCoding = $sct-with-version#21454007 "Subarachnoidalblutung"
 * item[3].item[1].item[0].item[0].item[0].answerOption[3].valueCoding = MII_CS_Kardio_Acribis_Questionnaire_Answer#cerebral_hemorrhage_intracerebral_or_subarachnoid "Hirnblutung (intrazerebral oder subarachnoidal)"
 * item[3].item[1].item[0].item[0].item[0].answerOption[4].valueCoding = $v2-0532#ASKU "asked but unknown"
 * item[3].item[1].item[0].item[0].item[0].answerOption[5].valueCoding = $v2-0532#NI "No Information"
 * item[3].item[1].item[0].item[0].item[0].answerOption[5].initialSelected = true
 * item[3].item[1].item[0].item[0].type = #date
 * item[3].item[1].item[0].item[0].linkId = "o_4a"
-* item[3].item[1].item[0].item[0].code[0] = $sct#432213005 "Date of diagnosis"
+* item[3].item[1].item[0].item[0].code[0] = $sct-with-version#432213005 "Date of diagnosis"
 * item[3].item[1].item[0].item[0].text = "Wann wurde der Schlaganfall / die Erkrankung der Hirngefäße diagnostiziert?"
 * item[3].item[1].item[0].item[0].enableWhen[0].question = "o_4"
 * item[3].item[1].item[0].item[0].enableWhen[0].operator = #=
@@ -561,7 +561,7 @@ Usage: #definition
 * item[3].item[1].repeats = false
 * item[3].item[2].item[0].item[0].type = #date
 * item[3].item[2].item[0].item[0].linkId = "o_5a"
-* item[3].item[2].item[0].item[0].code[0] = $sct#432213005 "Date of diagnosis"
+* item[3].item[2].item[0].item[0].code[0] = $sct-with-version#432213005 "Date of diagnosis"
 * item[3].item[2].item[0].item[0].text = "Wann trat(en) diese starke Blutung(en) auf?"
 * item[3].item[2].item[0].item[0].enableWhen[0].question = "o_5"
 * item[3].item[2].item[0].item[0].enableWhen[0].operator = #=
@@ -576,7 +576,7 @@ Usage: #definition
 * item[3].item[2].item[0].extension[0].valueCodeableConcept.coding[0].code = #radio-button
 * item[3].item[2].item[0].extension[0].valueCodeableConcept.coding[0].display = "Radio Button"
 * item[3].item[2].item[0].linkId = "o_5"
-* item[3].item[2].item[0].code[0] = $sct#131148009:{42752001=789750003,246112005=24484000} "131148009|Bleeding|:{42752001|Due to|=789750003|Spontaneous event|,246112005|Severity|=24484000|Severe|}"
+* item[3].item[2].item[0].code[0] = $sct-with-version#131148009:{42752001=789750003,246112005=24484000} "131148009|Bleeding|:{42752001|Due to|=789750003|Spontaneous event|,246112005|Severity|=24484000|Severe|}"
 * item[3].item[2].item[0].text = "Trat eine starke spontane Blutung (Starke Blutung, siehe Infobox) auf, die diagnostiziert wurde und ärztlch behandelt werden musste?"
 * item[3].item[2].item[0].repeats = false
 * item[3].item[2].item[0].answerOption[0].valueCoding.system = "http://terminology.hl7.org/CodeSystem/v2-0532"
@@ -606,7 +606,7 @@ Usage: #definition
 * item[3].item[2].repeats = false
 * item[3].item[3].item[0].item[0].type = #date
 * item[3].item[3].item[0].item[0].linkId = "o_6a"
-* item[3].item[3].item[0].item[0].code[0] = $sct#432213005 "Date of diagnosis"
+* item[3].item[3].item[0].item[0].code[0] = $sct-with-version#432213005 "Date of diagnosis"
 * item[3].item[3].item[0].item[0].text = "Wann wurde die Transiente Ischämische Attacke (TIA) diagnostiziert?"
 * item[3].item[3].item[0].item[0].enableWhen[0].question = "o_6"
 * item[3].item[3].item[0].item[0].enableWhen[0].operator = #=
@@ -621,7 +621,7 @@ Usage: #definition
 * item[3].item[3].item[0].extension[0].valueCodeableConcept.coding[0].code = #radio-button
 * item[3].item[3].item[0].extension[0].valueCodeableConcept.coding[0].display = "Radio Button"
 * item[3].item[3].item[0].linkId = "o_6"
-* item[3].item[3].item[0].code[0] = $sct#266257000 "TIA - Transitorische ischämische Attacke"
+* item[3].item[3].item[0].code[0] = $sct-with-version#266257000 "TIA - Transitorische ischämische Attacke"
 * item[3].item[3].item[0].text = "Wurde eine Transiente Ischämische Attacke (TIA, siehe Infobox) diagnostiziert?"
 * item[3].item[3].item[0].repeats = false
 * item[3].item[3].item[0].answerOption[0].valueCoding.system = "http://terminology.hl7.org/CodeSystem/v2-0532"
@@ -651,7 +651,7 @@ Usage: #definition
 * item[3].item[3].repeats = false
 * item[3].item[4].item[0].item[0].type = #date
 * item[3].item[4].item[0].item[0].linkId = "o_7a"
-* item[3].item[4].item[0].item[0].code[0] = $sct#432213005 "Date of diagnosis"
+* item[3].item[4].item[0].item[0].code[0] = $sct-with-version#432213005 "Date of diagnosis"
 * item[3].item[4].item[0].item[0].text = "Wann wurde das Vorhofflimmern diagnostiziert?"
 * item[3].item[4].item[0].item[0].enableWhen[0].question = "o_7"
 * item[3].item[4].item[0].item[0].enableWhen[0].operator = #=
@@ -666,7 +666,7 @@ Usage: #definition
 * item[3].item[4].item[0].extension[0].valueCodeableConcept.coding[0].code = #radio-button
 * item[3].item[4].item[0].extension[0].valueCodeableConcept.coding[0].display = "Radio Button"
 * item[3].item[4].item[0].linkId = "o_7"
-* item[3].item[4].item[0].code[0] = $sct#49436004 "Vorhofflimmern"
+* item[3].item[4].item[0].code[0] = $sct-with-version#49436004 "Vorhofflimmern"
 * item[3].item[4].item[0].text = "Wurde ein Vorhofflimmern (dauerhaft oder anfallsartig) diagnostiziert?"
 * item[3].item[4].item[0].repeats = false
 * item[3].item[4].item[0].answerOption[0].valueCoding.system = "http://terminology.hl7.org/CodeSystem/v2-0532"
@@ -688,7 +688,7 @@ Usage: #definition
 * item[3].item[4].repeats = false
 * item[3].item[5].item[0].item[0].type = #date
 * item[3].item[5].item[0].item[0].linkId = "o_8a"
-* item[3].item[5].item[0].item[0].code[0] = $sct#432213005 "Date of diagnosis"
+* item[3].item[5].item[0].item[0].code[0] = $sct-with-version#432213005 "Date of diagnosis"
 * item[3].item[5].item[0].item[0].text = "Wann wurde die Herzinsuffizienz diagnostiziert?"
 * item[3].item[5].item[0].item[0].enableWhen[0].question = "o_8"
 * item[3].item[5].item[0].item[0].enableWhen[0].operator = #=
@@ -703,7 +703,7 @@ Usage: #definition
 * item[3].item[5].item[0].extension[0].valueCodeableConcept.coding[0].code = #radio-button
 * item[3].item[5].item[0].extension[0].valueCodeableConcept.coding[0].display = "Radio Button"
 * item[3].item[5].item[0].linkId = "o_8"
-* item[3].item[5].item[0].code[0] = $sct#48447003 "Chronische Herzinsuffizienz"
+* item[3].item[5].item[0].code[0] = $sct-with-version#48447003 "Chronische Herzinsuffizienz"
 * item[3].item[5].item[0].text = "Wurde eine Herzinsuffizienz (Herzschwäche, siehe Infobox) diagnostiziert?"
 * item[3].item[5].item[0].repeats = false
 * item[3].item[5].item[0].answerOption[0].valueCoding.system = "http://terminology.hl7.org/CodeSystem/v2-0532"
@@ -721,7 +721,7 @@ Usage: #definition
 * item[3].item[5].item[0].answerOption[3].initialSelected = true
 * item[3].item[5].item[1].item[0].type = #integer
 * item[3].item[5].item[1].item[0].linkId = "o_9a"
-* item[3].item[5].item[1].item[0].code[0] = $sct#298060002 "Number of admissions"
+* item[3].item[5].item[1].item[0].code[0] = $sct-with-version#298060002 "Number of admissions"
 * item[3].item[5].item[1].item[0].text = "Wie häufig war aus diesem Grund im letzten Jahr im Krankenhaus notwendig?"
 * item[3].item[5].item[1].item[0].enableWhen[0].question = "o_9"
 * item[3].item[5].item[1].item[0].enableWhen[0].operator = #=
@@ -732,7 +732,7 @@ Usage: #definition
 * item[3].item[5].item[1].item[0].repeats = false
 * item[3].item[5].item[1].item[1].type = #date
 * item[3].item[5].item[1].item[1].linkId = "o_9b"
-* item[3].item[5].item[1].item[1].code[0] = $sct#399423000 "Aufnahmedatum"
+* item[3].item[5].item[1].item[1].code[0] = $sct-with-version#399423000 "Aufnahmedatum"
 * item[3].item[5].item[1].item[1].text = "Wann kam es wegen eine Verschlechterung der Herzinsuffizienz zu einer stationären Aufnahme im Krankenhaus?"
 * item[3].item[5].item[1].item[1].enableWhen[0].question = "o_9"
 * item[3].item[5].item[1].item[1].enableWhen[0].operator = #=
@@ -776,7 +776,7 @@ Usage: #definition
 * item[3].item[5].repeats = false
 * item[3].item[6].item[0].item[0].item[0].type = #date
 * item[3].item[6].item[0].item[0].item[0].linkId = "o_10b"
-* item[3].item[6].item[0].item[0].item[0].code[0] = $sct#432213005 "Date of diagnosis"
+* item[3].item[6].item[0].item[0].item[0].code[0] = $sct-with-version#432213005 "Date of diagnosis"
 * item[3].item[6].item[0].item[0].item[0].text = "Wann wurde diese Erkrankung diagnostiziert?"
 * item[3].item[6].item[0].item[0].item[0].enableWhen[0].question = "o_10a"
 * item[3].item[6].item[0].item[0].item[0].enableWhen[0].operator = #exists
@@ -799,7 +799,7 @@ Usage: #definition
 * item[3].item[6].item[0].item[0].extension[1].valueCodeableConcept.coding[0].code = #autocomplete
 * item[3].item[6].item[0].item[0].extension[1].valueCodeableConcept.coding[0].display = "Auto-complete"
 * item[3].item[6].item[0].item[0].linkId = "o_10a"
-* item[3].item[6].item[0].item[0].code[0] = $sct#439401001 "Diagnose"
+* item[3].item[6].item[0].item[0].code[0] = $sct-with-version#439401001 "Diagnose"
 * item[3].item[6].item[0].item[0].text = "Um welche weitere Herz-Kreislauf-Erkrankung handelt es sich?"
 * item[3].item[6].item[0].item[0].enableWhen[0].question = "o_10"
 * item[3].item[6].item[0].item[0].enableWhen[0].operator = #=
@@ -808,7 +808,7 @@ Usage: #definition
 * item[3].item[6].item[0].item[0].enableWhen[0].answerCoding.display = "Yes"
 * item[3].item[6].item[0].item[0].enableBehavior = #all
 * item[3].item[6].item[0].item[0].repeats = true
-* item[3].item[6].item[0].item[0].answerValueSet = "http://snomed.info/sct?fhir_vs=isa/49601007"
+* item[3].item[6].item[0].item[0].answerValueSet = "http://snomed.info/sct/11000274103/version/20261115?fhir_vs=isa/49601007"
 * item[3].item[6].item[0].type = #choice
 * item[3].item[6].item[0].extension[0].url = "http://hl7.org/fhir/StructureDefinition/questionnaire-itemControl"
 * item[3].item[6].item[0].extension[0].valueCodeableConcept.coding[0].system = "http://hl7.org/fhir/questionnaire-item-control"

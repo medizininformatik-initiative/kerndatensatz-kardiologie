@@ -17,4 +17,4 @@ Description: "Klassen der New York Heart Association Classification"
 // * $sct#421704003 "New York Heart Association Classification - Class II"
 // * $sct#420913000 "New York Heart Association Classification - Class III"
 // * $sct#422293003 "New York Heart Association Classification - Class IV"
-* include codes from system $sct where concept descendent-of $sct#421518007 // New York Heart Classification finding (finding)
+* include codes from system $sct-with-version where concept descendent-of $sct#421518007 // New York Heart Classification finding (finding)

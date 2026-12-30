@@ -1,3 +1,4 @@
+[mii-cps-kardio-capabilitystatement]: CapabilityStatement-mii-cps-kardio-capabilitystatement.html
 [MII_CS_Kardio_Acribis_Questionnaire_Answer]: CodeSystem-mii-cs-kardio-acribis-questionnaire-answer.html
 [MII_CS_Kardio_Atherosklerotisches_Ereignis]: CodeSystem-mii-cs-kardio-atherosklerotisches-ereignis.html
 [MII_CS_Kardio_Lebensmittelpunkt]: CodeSystem-mii-cs-kardio-lebensmittelpunkt.html
